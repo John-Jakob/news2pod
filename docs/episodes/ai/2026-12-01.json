@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 1. Dezember 2026: Zwei Labs treten auf die Bremse",
+  "teaser": "Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI per Gesetz, OpenAI zieht nach mit eigenen Grenzen für Superintelligenz. Dazu: Nvidia rüstet vor Kongressanhörungen auf, und Google DeepMind spricht offen über selbstverbessernde KI.",
+  "pubDate": "2026-12-01T06:00:00+01:00",
+  "duration_seconds": 418,
+  "size_bytes": 3345388,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-01/2026-12-01.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 61769,
+    "output_tokens": 4770
+  },
+  "sources": [
+    {
+      "headline": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "source": "techcrunch.com (via Yahoo Tech syndication)",
+      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-delays-next-ai-model-155945082.html",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Anthropic delays pretraining of next AI model until January: Amodei",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Google DeepMind: Are the Gemini 4 Models the Result of RSI?",
+      "source": "ft.com (zitiert via aimagazine.com)",
+      "url": "https://aimagazine.com/news/google-deepmind-are-the-gemini-4-models-the-result-of-rsi",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Nvidia adds GPU tracking and a compliance chief before Huang faces Congress",
+      "source": "thenextweb.com",
+      "url": "https://thenextweb.com/news/nvidia-export-compliance-fleet-intelligence-huang-congress",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Nvidia expands chip tracking and security leadership before congressional hearings",
+      "source": "investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/nvidia-expands-chip-tracking-and-security-leadership-before-congressional-hearings-5009118",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Google decouples search history from AI training opt-out",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/ai-news-today",
+      "published": "2026-11-30"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Dienstag, den 1. Dezember 2026.\n\nDer mit Abstand größte Aufreger der letzten vierundzwanzig Stunden kommt aus dem Hause Anthropic. Firmenchef Dario Amodei hat am Montag einen langen Essay veröffentlicht mit dem Titel \"We Must Pace the Frontier, Part 2\". Darin steckt eine handfeste Nachricht: \nAnthropic hat die Pretrainingsphase seines nächsten Modells bis Januar verschoben, um die angestrebten Sicherheitsziele zu erreichen.\n Wichtig dabei: \nKein Sicherheits- oder Zwischenfall hat die Verzögerung ausgelöst.\n Amodei betont selbst, wie ungewöhnlich dieser Schritt ist. \nEine Verzögerung von sechs Wochen sei sehr substanziell in einem Wettrennen, in dem US-Unternehmen selten mehr als ein paar Monate auseinanderliegen.\n Neben der konkreten Verzögerung legt Amodei auch gleich Regeln für die eigene Forschung vor. \nVierzehn Tage lang nach dem Training eines Modells, das die Fähigkeitsgrenze verschiebt, will Anthropic dieses Modell nicht für Forschung nutzen, die künftige Modelle verbessern soll.\n Langfristig schwebt ihm sogar eine gesetzliche Wartezeit vor. \nAmodei schlägt eine Wartephase von vielleicht sechzig bis neunzig Tagen vor, bevor ein deutlich leistungsfähigeres Modell helfen darf, das nächste zu verbessern.\n\n\n===\n\nDie Replik aus San Francisco ließ nicht lange auf sich warten. Nur Stunden nach Amodeis Essay veröffentlichte OpenAI einen eigenen Blogbeitrag. \nUnterzeichnet von Firmenchef Sam Altman und Präsident Greg Brockman, antwortete OpenAI mit einem Blogpost.\n Der Kern des Vorschlags: \nOpenAI schlug \"sich entwickelnde Grenzen\" vor, wie weit Superintelligenz die menschliche Intelligenz übertreffen darf, und forderte, dass Entwickler Sicherheitsvorkehrungen nachweisen müssen, bevor sie Fähigkeitsschwellen überschreiten.\n Auffällig ist dabei aber ein Unterschied zu Anthropic. \nOpenAIs Vorschlag unterscheidet sich von Anthropics darin, dass er keine konkreten Durchsetzungsmechanismen vorschlägt und keine staatliche Beteiligung erwähnt, was die unterschiedlichen Ansätze der beiden führenden Labore zur KI-Regulierung verdeutlicht.\n Beide Unternehmen betonen zudem, dass ihnen diese Vorsicht bereits echte Kosten verursacht hat. \nBeide Firmen erklärten, bereits wettbewerbliche Kosten durch pausierte Sicherheitsarbeit in Kauf genommen zu haben, OpenAI im September und Anthropic in dieser Woche.\n\n\n===\n\nWährend zwei der größten KI-Labore öffentlich auf die Bremse treten, meldet sich der dritte große Player mit einer ganz anderen Tonlage. Google DeepMinds neuer Chef hat gegenüber der Financial Times offen über den Treiber hinter den jüngsten Fortschritten von Gemini gesprochen. \nSVP Koray Kavukcuoglu führte DeepMinds jüngsten Fähigkeitssprung und das schnellere Veröffentlichungstempo auf Fortschritte bei rekursiver Selbstverbesserung zurück, einer Technik, die es KI-Systemen erlaubt, sich selbst zu verbessern.\n Gleichzeitig versuchte er, Sorgen zu zerstreuen. \nDie Zeitung ergänzt, er habe betont, dass Google niemals vollständig auf menschliche Aufsicht verzichten werde, aus Sorge, die Kontrolle über eine außer Kontrolle geratene Superintelligenz zu verlieren.\n Diese Aussage wirkt fast wie ein Kontrapunkt zu den Bremsmanövern von OpenAI und Anthropic, denn genau jene Selbstverbesserungs-Dynamik ist es, die die beiden Konkurrenten per Gesetz einhegen wollen.\n\n===\n\nParallel dazu rüstet sich Nvidia für eine unangenehme Woche in Washington. Noch bevor Firmenchef Jensen Huang vor dem Kongress aussagen muss, hat das Unternehmen seine Exportkontrollen deutlich verschärft. \nCloud-Anbieter außerhalb der USA, die Nvidia-Chips vermieten, müssen künftig ein Tool nutzen, das zeigt, wo jeder einzelne Chip sich befindet. Nvidia erklärte am Montag, die Regel sei Teil einer umfassenderen Compliance-Überarbeitung und das Unternehmen habe zudem einen Chief Compliance Officer sowie zwei weitere leitende Sicherheitspositionen geschaffen.\n Der Zeitpunkt ist kein Zufall. \nFirmenchef Jensen Huang tritt bereits am nächsten Tag vor dem Kongress an, Abgeordnete wollen Antworten zu Berichten, wonach die fortschrittlichsten Chips des Unternehmens nach China gelangt seien.\n Das zugrundeliegende Tool nennt sich Fleet Intelligence. \nNvidia führte das Tool 2025 ein, es erlaubt Kunden, Identität und Standort ihrer Chips nachzuweisen, und deckt nach Angaben des Unternehmens inzwischen mehr als hunderttausend Rechenzentrums-GPUs ab.\n Unabhängige Experten dämpfen allerdings die Erwartungen an die Genauigkeit des Verfahrens, die auf Signallaufzeiten basiert.\n\n===\n\nZum Abschluss noch eine kleinere, aber praktisch relevante Meldung von Google. Der Konzern rudert bei seiner umstrittenen Regel zur KI-Trainingsdatennutzung zurück. \nGoogle macht eine Regel rückgängig, die Nutzer zwang, den gesamten Suchverlauf zu deaktivieren, wenn sie verhindern wollten, dass ihre Anfragen zum Training generativer KI-Modelle verwendet werden. Eine neue eigenständige Einstellung erlaubt es Nutzern nun, ihren Verlauf zu behalten und gleichzeitig separat zu verhindern, dass künftige Aktivitäten in Suche, Maps, Shopping, Flügen, Hotels, News und Translate in das Modelltraining einfließen.\n Laut Google soll die Änderung in den kommenden Monaten weltweit ausgerollt werden.\n\n===\n\nDas war dein KI Daily für heute. Die großen Linien sind klar: Zwei der mächtigsten KI-Labore bremsen sich öffentlich selbst und rufen gleichzeitig nach staatlichen Leitplanken, während Google DeepMind offen von selbstverbessernder KI als Erfolgsrezept spricht und Nvidia versucht, einer Kongressanhörung mit vorauseilender Transparenz die Schärfe zu nehmen. Es dürfte spannend werden, wie sich diese Woche im Kongress und in den Reaktionen der anderen Labore weiterentwickelt. Wir bleiben dran und hören uns morgen wieder. Bis dann."
+}

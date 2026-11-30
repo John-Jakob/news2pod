@@ -19,6 +19,37 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 1. Dezember 2026: Zwei Labs treten auf die Bremse</title>
+      <description><![CDATA[<p>Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI per Gesetz, OpenAI zieht nach mit eigenen Grenzen für Superintelligenz. Dazu: Nvidia rüstet vor Kongressanhörungen auf, und Google DeepMind spricht offen über selbstverbessernde KI.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://tech.yahoo.com/ai/claude/articles/anthropic-delays-next-ai-model-155945082.html">Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</a> <em>(techcrunch.com (via Yahoo Tech syndication))</em></li>
+<li><a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">Anthropic delays pretraining of next AI model until January: Amodei</a> <em>(cnbc.com)</em></li>
+<li><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">OpenAI echoes Anthropic's call to pace AI, minus the details</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://aimagazine.com/news/google-deepmind-are-the-gemini-4-models-the-result-of-rsi">Google DeepMind: Are the Gemini 4 Models the Result of RSI?</a> <em>(ft.com (zitiert via aimagazine.com))</em></li>
+<li><a href="https://thenextweb.com/news/nvidia-export-compliance-fleet-intelligence-huang-congress">Nvidia adds GPU tracking and a compliance chief before Huang faces Congress</a> <em>(thenextweb.com)</em></li>
+<li><a href="https://uk.investing.com/news/stock-market-news/nvidia-expands-chip-tracking-and-security-leadership-before-congressional-hearings-5009118">Nvidia expands chip tracking and security leadership before congressional hearings</a> <em>(investing.com)</em></li>
+<li><a href="https://aiweekly.co/ai-news-today">Google decouples search history from AI training opt-out</a> <em>(aiweekly.co)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI per Gesetz, OpenAI zieht nach mit eigenen Grenzen für Superintelligenz. Dazu: Nvidia rüstet vor Kongressanhörungen auf, und Google DeepMind spricht offen über selbstverbessernde KI.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://tech.yahoo.com/ai/claude/articles/anthropic-delays-next-ai-model-155945082.html">Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</a> <em>(techcrunch.com (via Yahoo Tech syndication))</em></li>
+<li><a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">Anthropic delays pretraining of next AI model until January: Amodei</a> <em>(cnbc.com)</em></li>
+<li><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">OpenAI echoes Anthropic's call to pace AI, minus the details</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://aimagazine.com/news/google-deepmind-are-the-gemini-4-models-the-result-of-rsi">Google DeepMind: Are the Gemini 4 Models the Result of RSI?</a> <em>(ft.com (zitiert via aimagazine.com))</em></li>
+<li><a href="https://thenextweb.com/news/nvidia-export-compliance-fleet-intelligence-huang-congress">Nvidia adds GPU tracking and a compliance chief before Huang faces Congress</a> <em>(thenextweb.com)</em></li>
+<li><a href="https://uk.investing.com/news/stock-market-news/nvidia-expands-chip-tracking-and-security-leadership-before-congressional-hearings-5009118">Nvidia expands chip tracking and security leadership before congressional hearings</a> <em>(investing.com)</em></li>
+<li><a href="https://aiweekly.co/ai-news-today">Google decouples search history from AI training opt-out</a> <em>(aiweekly.co)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI per Gesetz, OpenAI zieht nach mit eigenen Grenzen für Superintelligenz. Dazu: Nvidia rüstet vor Kongressanhörungen auf, und Google DeepMind spricht offen über selbstverbessernde KI.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-01</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-01/2026-12-01.mp3" length="3345388" type="audio/mpeg"/>
+      <itunes:duration>6:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 30. November 2026: Wochenend-Rückblick zu Claude und Apple-Klage</title>
       <description><![CDATA[<p>Der Montags-Rückblick auf ein eher ruhiges KI-Wochenende: Anthropic wehrt sich gegen Sabotage-Vorwürfe gegen Claude, OpenAI verklagt im Gegenzug Apple, und ein britischer Sicherheitsbericht zeigt, wie trügerisch KI-Überwachungssysteme sein können.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -891,37 +922,6 @@
       <guid isPermaLink="false">ai-2026-10-28</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-28/2026-10-28.mp3" length="3051355" type="audio/mpeg"/>
       <itunes:duration>6:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 27. Oktober 2026: Anthropics IPO-Papiere, Meta rüstet auf, Elvis klagt</title>
-      <description><![CDATA[<p>Anthropic legt seine Finanzzahlen offen und steuert auf einen Rekord-Börsengang zu, während die FTC Führungskräfte vorladen will. Außerdem: Meta sammelt 95 Milliarden Dollar für den KI-Ausbau ein, und Elvis Presleys Erben verklagen Anthropic.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html">Anthropic files S-1 with the SEC for proposed initial public offering, reports $80.7 billion first-half loss on $16.3 billion revenue</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records">AI giant Anthropic files for an IPO that could break records</a> <em>(npr.org)</em></li>
-<li><a href="https://www.axios.com/2026/10/26/ftc-ai-safety-probe-anthropic-openai">FTC demands Anthropic executives testify in expanding AI safety probe</a> <em>(axios.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html">Meta to sell up to $95 billion in stock to finance AI infrastructure buildout</a> <em>(cnbc.com)</em></li>
-<li><a href="https://news.bloomberglaw.com/ip-law/elvis-presleys-estate-sues-anthropic-for-copyright-infringement">Elvis Presley's estate sues Anthropic for copyright infringement over 274 songs</a> <em>(bloomberglaw.com)</em></li>
-<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-unveils-half-price-ai-model-to-target-enterprise-automation/">OpenAI launches GPT-6.1 Terra, mid-tier model at half the price of GPT-6.1 Sol</a> <em>(pymnts.com)</em></li>
-<li><a href="https://tradingkey.com/de/analysis/stocks/more/262240802-japan-korea-stocks-skhy-kospi-nikkei-samsung-kioxia-ai-softbank-anthropic-ipo-tradingkey">Asian chip stocks rebound sharply, KOSPI and Samsung up over 4%, SK Hynix and SoftBank gain 6%</a> <em>(tradingkey.com)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Anthropic legt seine Finanzzahlen offen und steuert auf einen Rekord-Börsengang zu, während die FTC Führungskräfte vorladen will. Außerdem: Meta sammelt 95 Milliarden Dollar für den KI-Ausbau ein, und Elvis Presleys Erben verklagen Anthropic.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html">Anthropic files S-1 with the SEC for proposed initial public offering, reports $80.7 billion first-half loss on $16.3 billion revenue</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records">AI giant Anthropic files for an IPO that could break records</a> <em>(npr.org)</em></li>
-<li><a href="https://www.axios.com/2026/10/26/ftc-ai-safety-probe-anthropic-openai">FTC demands Anthropic executives testify in expanding AI safety probe</a> <em>(axios.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html">Meta to sell up to $95 billion in stock to finance AI infrastructure buildout</a> <em>(cnbc.com)</em></li>
-<li><a href="https://news.bloomberglaw.com/ip-law/elvis-presleys-estate-sues-anthropic-for-copyright-infringement">Elvis Presley's estate sues Anthropic for copyright infringement over 274 songs</a> <em>(bloomberglaw.com)</em></li>
-<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-unveils-half-price-ai-model-to-target-enterprise-automation/">OpenAI launches GPT-6.1 Terra, mid-tier model at half the price of GPT-6.1 Sol</a> <em>(pymnts.com)</em></li>
-<li><a href="https://tradingkey.com/de/analysis/stocks/more/262240802-japan-korea-stocks-skhy-kospi-nikkei-samsung-kioxia-ai-softbank-anthropic-ipo-tradingkey">Asian chip stocks rebound sharply, KOSPI and Samsung up over 4%, SK Hynix and SoftBank gain 6%</a> <em>(tradingkey.com)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Anthropic legt seine Finanzzahlen offen und steuert auf einen Rekord-Börsengang zu, während die FTC Führungskräfte vorladen will. Außerdem: Meta sammelt 95 Milliarden Dollar für den KI-Ausbau ein, und Elvis Presleys Erben verklagen Anthropic.</itunes:summary>
-      <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-10-27</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-27/2026-10-27.mp3" length="2858466" type="audio/mpeg"/>
-      <itunes:duration>5:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
