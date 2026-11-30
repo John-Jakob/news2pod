@@ -19,6 +19,31 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 30. November 2026: Wochenend-Rückblick zu Claude und Apple-Klage</title>
+      <description><![CDATA[<p>Der Montags-Rückblick auf ein eher ruhiges KI-Wochenende: Anthropic wehrt sich gegen Sabotage-Vorwürfe gegen Claude, OpenAI verklagt im Gegenzug Apple, und ein britischer Sicherheitsbericht zeigt, wie trügerisch KI-Überwachungssysteme sein können.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic denies that Claude is 'trained to sabotage work'</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-5053798">OpenAI countersues Apple for stealing trade secrets, FT reports</a> <em>(reuters.com (via investing.com))</em></li>
+<li><a href="https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/">OpenAI countersues Apple, alleging trade secret theft and supplier threats</a> <em>(9to5mac.com)</em></li>
+<li><a href="https://www.aisi.gov.uk/blog">Attack policy selection can make monitor evaluations misleading</a> <em>(aisi.gov.uk)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Der Montags-Rückblick auf ein eher ruhiges KI-Wochenende: Anthropic wehrt sich gegen Sabotage-Vorwürfe gegen Claude, OpenAI verklagt im Gegenzug Apple, und ein britischer Sicherheitsbericht zeigt, wie trügerisch KI-Überwachungssysteme sein können.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic denies that Claude is 'trained to sabotage work'</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-5053798">OpenAI countersues Apple for stealing trade secrets, FT reports</a> <em>(reuters.com (via investing.com))</em></li>
+<li><a href="https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/">OpenAI countersues Apple, alleging trade secret theft and supplier threats</a> <em>(9to5mac.com)</em></li>
+<li><a href="https://www.aisi.gov.uk/blog">Attack policy selection can make monitor evaluations misleading</a> <em>(aisi.gov.uk)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Der Montags-Rückblick auf ein eher ruhiges KI-Wochenende: Anthropic wehrt sich gegen Sabotage-Vorwürfe gegen Claude, OpenAI verklagt im Gegenzug Apple, und ein britischer Sicherheitsbericht zeigt, wie trügerisch KI-Überwachungssysteme sein können.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-11-30</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-30/2026-11-30.mp3" length="2353780" type="audio/mpeg"/>
+      <itunes:duration>4:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 28. November 2026: Chips in Shanghai, Ärger um AGB</title>
       <description><![CDATA[<p>Bloomberg findet verbotene Nvidia-Chips in einem Shanghaier Rechenzentrum, deutsche Verbraucherschützer mahnen OpenAI und Anthropic ab, und Dario Amodei widerspricht einem Bericht über freien Willen und Künstliche Intelligenz.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -897,37 +922,6 @@
       <guid isPermaLink="false">ai-2026-10-27</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-27/2026-10-27.mp3" length="2858466" type="audio/mpeg"/>
       <itunes:duration>5:57</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 26. Oktober 2026: Wochenend-Rückblick vor Anthropics IPO-Tag</title>
-      <description><![CDATA[<p>Der Wochenend-Rückblick: Anthropics Börsengangs-Papiere könnten heute auftauchen, DeepSeek bekommt mit Tencent und CATL schwergewichtige Investoren, Washington zwingt Verbündete zur Seitenwahl im KI-Wettlauf mit China, und Google gerät wegen Gmail-Daten für Werbung in die Kritik.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.webpronews.com/anthropic-s1-public-filing-google-amazon-earnings-week">Anthropic's IPO Filing Could Go Public Monday, Days Before Google and Amazon Report</a> <em>(webpronews.com)</em></li>
-<li><a href="https://www.thedailystar.net/news/technology/news/chinese-ai-startup-deepseek-raises-15-billion-ahead-potential-ipo-4305031">Chinese AI startup DeepSeek raises $15 billion ahead of potential IPO</a> <em>(thedailystar.net)</em></li>
-<li><a href="https://finance.biggo.com/news/d8b7b396-e0bf-45f1-a693-b4ce743c1f7e">DeepSeek closes 100 billion yuan funding round with CATL and Tencent; valuation targets 2.5 trillion yuan</a> <em>(finance.biggo.com)</em></li>
-<li><a href="https://tech-insider.org/us-china-ai-blocs-waico-pax-silica-countries-torn-2026/">29 Countries Sign WAICO as Pax Silica Rivals It</a> <em>(tech-insider.org)</em></li>
-<li><a href="https://demokratis.co.id/en/china-us-global-ai-partnerships">China and US Compete for Global AI Partnerships</a> <em>(demokratis.co.id)</em></li>
-<li><a href="https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html">Google Says Gmail and Photos Data Shared With AI Search Could Be Used for Targeted Ads</a> <em>(thehackernews.com)</em></li>
-<li><a href="https://tech.yahoo.com/ai/gemini/articles/google-quietly-updates-privacy-policy-170102174.html">Google Quietly Updates Privacy Policy to Let Gmail and Photos Data Feed Ads</a> <em>(tech.yahoo.com)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Der Wochenend-Rückblick: Anthropics Börsengangs-Papiere könnten heute auftauchen, DeepSeek bekommt mit Tencent und CATL schwergewichtige Investoren, Washington zwingt Verbündete zur Seitenwahl im KI-Wettlauf mit China, und Google gerät wegen Gmail-Daten für Werbung in die Kritik.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.webpronews.com/anthropic-s1-public-filing-google-amazon-earnings-week">Anthropic's IPO Filing Could Go Public Monday, Days Before Google and Amazon Report</a> <em>(webpronews.com)</em></li>
-<li><a href="https://www.thedailystar.net/news/technology/news/chinese-ai-startup-deepseek-raises-15-billion-ahead-potential-ipo-4305031">Chinese AI startup DeepSeek raises $15 billion ahead of potential IPO</a> <em>(thedailystar.net)</em></li>
-<li><a href="https://finance.biggo.com/news/d8b7b396-e0bf-45f1-a693-b4ce743c1f7e">DeepSeek closes 100 billion yuan funding round with CATL and Tencent; valuation targets 2.5 trillion yuan</a> <em>(finance.biggo.com)</em></li>
-<li><a href="https://tech-insider.org/us-china-ai-blocs-waico-pax-silica-countries-torn-2026/">29 Countries Sign WAICO as Pax Silica Rivals It</a> <em>(tech-insider.org)</em></li>
-<li><a href="https://demokratis.co.id/en/china-us-global-ai-partnerships">China and US Compete for Global AI Partnerships</a> <em>(demokratis.co.id)</em></li>
-<li><a href="https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html">Google Says Gmail and Photos Data Shared With AI Search Could Be Used for Targeted Ads</a> <em>(thehackernews.com)</em></li>
-<li><a href="https://tech.yahoo.com/ai/gemini/articles/google-quietly-updates-privacy-policy-170102174.html">Google Quietly Updates Privacy Policy to Let Gmail and Photos Data Feed Ads</a> <em>(tech.yahoo.com)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Der Wochenend-Rückblick: Anthropics Börsengangs-Papiere könnten heute auftauchen, DeepSeek bekommt mit Tencent und CATL schwergewichtige Investoren, Washington zwingt Verbündete zur Seitenwahl im KI-Wettlauf mit China, und Google gerät wegen Gmail-Daten für Werbung in die Kritik.</itunes:summary>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-10-26</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-26/2026-10-26.mp3" length="2816253" type="audio/mpeg"/>
-      <itunes:duration>5:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
