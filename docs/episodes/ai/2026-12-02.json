@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 2. Dezember 2026: Verschlüsselungs-Warnung, Huang vor dem Kongress",
+  "teaser": "Anthropic warnt vor einem theoretischen Krypto-Durchbruch durch Claude, Nvidia-Chef Jensen Huang muss sich dem US-Kongress stellen, und der Rechtsstreit zwischen Apple und OpenAI eskaliert weiter.",
+  "pubDate": "2026-12-02T06:00:00+01:00",
+  "duration_seconds": 378,
+  "size_bytes": 3031709,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-02/2026-12-02.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 123040,
+    "output_tokens": 4764
+  },
+  "sources": [
+    {
+      "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+      "source": "abcnews.com",
+      "url": "https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "source": "bbc.com (via madrobot.blog Zusammenfassung)",
+      "url": "https://madrobot.blog/2026/11/30/burnham-dwp-cyber-attack-ai-tipping-point/",
+      "published": "2026-11-30/12-01"
+    },
+    {
+      "headline": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+      "source": "npr.org",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Read Jensen Huang's opening statement from his closed-door congressional hearing",
+      "source": "cbsnews.com",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets",
+      "source": "gurufocus.com (Zuora via Yahoo Finance)",
+      "url": "https://www.gurufocus.com/news/9232895/apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Apple accuses OpenAI of stealing 481 trade secrets",
+      "source": "itdaily.com",
+      "url": "https://itdaily.com/news/business/apple-accuses-openai-481-trade-secrets/",
+      "published": "2026-12-01"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Mittwoch, 2. Dezember 2026.\n\n===\n\nWir beginnen heute mit einer Meldung, die am Montagabend für Aufregung gesorgt hat, aber inzwischen sauber eingeordnet wurde. Anthropic hat vier theoretische Forschungspapiere zur sogenannten Gitter-Kryptographie veröffentlicht, einem mathematischen Verfahren, das digitale Daten mit extrem komplexen Rechenproblemen schützt und als Verteidigung gegen Quantencomputer gilt. Nach Angaben des Unternehmens wurden die zentralen Ergebnisse von unveröffentlichten internen Claude-Modellen erarbeitet. Der Informatiker Nadim Kobeissi, der die Ergebnisse vorab prüfen konnte, bezeichnete den Fund als bemerkenswert und erklärte, er scheine komplett durch Prompting mit Claude entdeckt worden zu sein. Wichtig für alle, die sich jetzt Sorgen um ihre Bankdaten machen: Forscher wie der Kryptograph Scott Aaronson stellen klar, dass es sich um eine bedeutende Entwicklung in der Kryptoanalyse handelt, aber keine unmittelbare Gefahr für heute genutzte Verschlüsselung darstellt. Der Angriff würde einen Quantencomputer voraussetzen, den es noch nicht gibt, und der Rechenaufwand wird von Experten sogar als astronomisch beschrieben. Zuvor hatte ausgerechnet Elon Musk Gerüchte verstärkt, ein KI-Labor habe die Verschlüsselung des Online-Bankings bereits geknackt, was sich als falsch herausstellte. Die Episode zeigt aber, wie nervös die Debatte um KI und Cybersicherheit derzeit geführt wird.\n\n===\n\nDiese Nervosität hat auch politische Folgen. In Großbritannien hat Premierminister Andy Burnham vor dem Parlament erklärt, der jüngste Cyberangriff auf die britische Renten- und Sozialbehörde sei nach Einschätzung der Regierung wahrscheinlich mit Hilfe von Künstlicher Intelligenz durchgeführt worden. Burnham bezog sich dabei auf einen Brief des britischen AI Security Institute, der staatlichen Behörde, die führende KI-Modelle testet. Er warnte, die Welt befinde sich an einem Kipppunkt, an dem die Technologie entweder zu einer großen Kraft für das Gute werden oder erheblichen Schaden anrichten könne. Burnham schlug vier internationale Leitplanken vor, darunter menschliche Kontrolle auf jeder Ebene, Transparenz und unabhängige Überprüfung der KI-Entwickler. Er kündigte an, das Thema während der bevorstehenden britischen G20-Präsidentschaft auf die internationale Agenda zu setzen.\n\n===\n\nAuch in Washington drehte sich gestern viel um KI, allerdings aus einem ganz anderen Blickwinkel. Nvidia-Chef Jensen Huang musste sich hinter verschlossenen Türen den Fragen von zwei Ausschüssen des US-Repräsentantenhauses stellen, dem Ausschuss für auswärtige Angelegenheiten und dem China-Sonderausschuss. Im Zentrum stand sein persönliches Verhältnis zu einer ehemaligen Managerin des Unternehmens Megaspeed, die im Verdacht steht, für chinesische Geheimdienste gearbeitet zu haben. Huang erklärte in seiner vorbereiteten Erklärung, er glaube nicht, jemals sensible oder vertrauliche Informationen über Nvidia an diese Person weitergegeben zu haben. Er betonte zudem, Nvidia habe keine kontrollierten Chips an Kunden verkauft, von denen man annahm, dass sie diese nach China umleiten würden. Am Donnerstag steht Huang dann einer öffentlichen, live übertragenen Anhörung im Senat gegenüber, die deutlich mehr mediale Aufmerksamkeit erwarten lässt. Beobachter werten die Anhörungen diese Woche als Auftakt zu einer längeren Serie von Untersuchungen rund um den Umgang der US-Regierung mit Chip-Exporten nach China.\n\n===\n\nIm Rechtsstreit zwischen Apple und OpenAI gibt es ein deutliches Update. Apple hat am Montag eine erweiterte Klageschrift beim Bundesgericht in San Jose eingereicht und wirft OpenAI nun vor, mindestens 481 Geschäftsgeheimnisse gestohlen zu haben, deutlich mehr als die ursprünglich genannten 104. Apple bezeichnet diese Zahl selbst als nur die Spitze des Eisbergs. Im Zentrum der Vorwürfe steht erneut Tang Tan, der frühere Apple-Vizepräsident für Produktdesign bei iPhone und Apple Watch, der heute als Hardware-Chef bei OpenAI arbeitet. Apple wirft ihm vor, vor seinem Abgang im Jahr 2024 zehntausende vertrauliche Dateien auf ein privates MacBook kopiert zu haben, während er bereits wusste, dass er zu der später von OpenAI übernommenen Firma io wechseln würde. Besonders brisant: Tan hatte dem Gericht zuvor eidesstattlich versichert, alle Apple-Daten von seinen privaten Geräten gelöscht zu haben, eine Aussage, die Apple nun als falsch bezeichnet. Die neue Klageschrift kommt nur wenige Tage, nachdem OpenAI seinerseits Apple verklagt hatte, wegen angeblichen Diebstahls eigener Hardware-Geheimnisse und unzulässigem Drucks auf Zulieferer.\n\n===\n\nKurz zusammengefasst, der Ton in der Branche bleibt angespannt. Während Anthropic und OpenAI öffentlich für mehr Tempo-Begrenzung bei der KI-Entwicklung werben, wie wir gestern berichtet haben, zeigen die Ereignisse der letzten vierundzwanzig Stunden, wie sehr Sicherheit, Politik und harte juristische Auseinandersetzungen inzwischen ineinandergreifen. Wir bleiben dran, insbesondere an der öffentlichen Senatsanhörung von Jensen Huang am Donnerstag und an der Reaktion von OpenAI auf die erweiterte Apple-Klage. Das war dein KI Daily-Briefing für heute. Danke fürs Zuhören und bis morgen."
+}

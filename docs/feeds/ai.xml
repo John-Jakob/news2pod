@@ -19,6 +19,37 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 2. Dezember 2026: Verschlüsselungs-Warnung, Huang vor dem Kongress</title>
+      <description><![CDATA[<p>Anthropic warnt vor einem theoretischen Krypto-Durchbruch durch Claude, Nvidia-Chef Jensen Huang muss sich dem US-Kongress stellen, und der Rechtsstreit zwischen Apple und OpenAI eskaliert weiter.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627">Anthropic says it found a theoretical way to crack encryption that protects the internet</a> <em>(abcnews.com)</em></li>
+<li><a href="https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/">Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption</a> <em>(fortune.com)</em></li>
+<li><a href="https://madrobot.blog/2026/11/30/burnham-dwp-cyber-attack-ai-tipping-point/">Burnham warns AI reaching a 'tipping point' as he calls for new safeguards</a> <em>(bbc.com (via madrobot.blog Zusammenfassung))</em></li>
+<li><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">Nvidia CEO Huang tells Congress he didn't compromise national security</a> <em>(npr.org)</em></li>
+<li><a href="https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/">Read Jensen Huang's opening statement from his closed-door congressional hearing</a> <em>(cbsnews.com)</em></li>
+<li><a href="https://www.gurufocus.com/news/9232895/apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets">Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets</a> <em>(gurufocus.com (Zuora via Yahoo Finance))</em></li>
+<li><a href="https://itdaily.com/news/business/apple-accuses-openai-481-trade-secrets/">Apple accuses OpenAI of stealing 481 trade secrets</a> <em>(itdaily.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic warnt vor einem theoretischen Krypto-Durchbruch durch Claude, Nvidia-Chef Jensen Huang muss sich dem US-Kongress stellen, und der Rechtsstreit zwischen Apple und OpenAI eskaliert weiter.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627">Anthropic says it found a theoretical way to crack encryption that protects the internet</a> <em>(abcnews.com)</em></li>
+<li><a href="https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/">Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption</a> <em>(fortune.com)</em></li>
+<li><a href="https://madrobot.blog/2026/11/30/burnham-dwp-cyber-attack-ai-tipping-point/">Burnham warns AI reaching a 'tipping point' as he calls for new safeguards</a> <em>(bbc.com (via madrobot.blog Zusammenfassung))</em></li>
+<li><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">Nvidia CEO Huang tells Congress he didn't compromise national security</a> <em>(npr.org)</em></li>
+<li><a href="https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/">Read Jensen Huang's opening statement from his closed-door congressional hearing</a> <em>(cbsnews.com)</em></li>
+<li><a href="https://www.gurufocus.com/news/9232895/apple-stocks-move-lower-as-openai-lawsuit-expands-to-481-trade-secrets">Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets</a> <em>(gurufocus.com (Zuora via Yahoo Finance))</em></li>
+<li><a href="https://itdaily.com/news/business/apple-accuses-openai-481-trade-secrets/">Apple accuses OpenAI of stealing 481 trade secrets</a> <em>(itdaily.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropic warnt vor einem theoretischen Krypto-Durchbruch durch Claude, Nvidia-Chef Jensen Huang muss sich dem US-Kongress stellen, und der Rechtsstreit zwischen Apple und OpenAI eskaliert weiter.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-02</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-02/2026-12-02.mp3" length="3031709" type="audio/mpeg"/>
+      <itunes:duration>6:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 1. Dezember 2026: Zwei Labs treten auf die Bremse</title>
       <description><![CDATA[<p>Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI per Gesetz, OpenAI zieht nach mit eigenen Grenzen für Superintelligenz. Dazu: Nvidia rüstet vor Kongressanhörungen auf, und Google DeepMind spricht offen über selbstverbessernde KI.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -895,33 +926,6 @@
       <guid isPermaLink="false">ai-2026-10-29</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-29/2026-10-29.mp3" length="2764217" type="audio/mpeg"/>
       <itunes:duration>5:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 28. Oktober 2026: OpenAIs Mathe-Coup, Klage gegen ChatGPT, Big-Tech-Bilanzen</title>
-      <description><![CDATA[<p>OpenAI behauptet, mit eigenen Modellen jahrzehntealte Vermutungen aus Mathematik, Informatik und Physik geknackt zu haben. Außerdem: eine Klage wegen ChatGPT-Medikamentenrat, neue Details zu Anthropics IPO-Preis und der große Bilanztag von Google und Microsoft.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/">OpenAI says its AI disproved the Exponential Time Hypothesis plus Kakeya and Yang-Mills results</a> <em>(scientificamerican.com)</em></li>
-<li><a href="https://www.kucoin.com/news/flash/anthropic-s-ipo-share-price-implied-at-71-43-in-footnote">Anthropic's IPO Share Price Implied at $71.43 in Footnote, Nasdaq ticker ANT</a> <em>(kucoin.com)</em></li>
-<li><a href="https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/">Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://tech-insider.org/big-tech-earnings-ai-boom-test-1-7-trillion-backlog-600-billion-spend-2026/">Big Tech Earnings: Google Cloud, Microsoft Azure report amid $1.7T AI backlog, Meta down 7%</a> <em>(tech-insider.org)</em></li>
-<li><a href="https://shattered.io/futures-mixed-fed-microsoft-alphabet-earnings-oct-28-2026/">Futures Mixed as Fed, Microsoft, Alphabet Earnings all hit same day</a> <em>(shattered.io)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>OpenAI behauptet, mit eigenen Modellen jahrzehntealte Vermutungen aus Mathematik, Informatik und Physik geknackt zu haben. Außerdem: eine Klage wegen ChatGPT-Medikamentenrat, neue Details zu Anthropics IPO-Preis und der große Bilanztag von Google und Microsoft.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/">OpenAI says its AI disproved the Exponential Time Hypothesis plus Kakeya and Yang-Mills results</a> <em>(scientificamerican.com)</em></li>
-<li><a href="https://www.kucoin.com/news/flash/anthropic-s-ipo-share-price-implied-at-71-43-in-footnote">Anthropic's IPO Share Price Implied at $71.43 in Footnote, Nasdaq ticker ANT</a> <em>(kucoin.com)</em></li>
-<li><a href="https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/">Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://tech-insider.org/big-tech-earnings-ai-boom-test-1-7-trillion-backlog-600-billion-spend-2026/">Big Tech Earnings: Google Cloud, Microsoft Azure report amid $1.7T AI backlog, Meta down 7%</a> <em>(tech-insider.org)</em></li>
-<li><a href="https://shattered.io/futures-mixed-fed-microsoft-alphabet-earnings-oct-28-2026/">Futures Mixed as Fed, Microsoft, Alphabet Earnings all hit same day</a> <em>(shattered.io)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>OpenAI behauptet, mit eigenen Modellen jahrzehntealte Vermutungen aus Mathematik, Informatik und Physik geknackt zu haben. Außerdem: eine Klage wegen ChatGPT-Medikamentenrat, neue Details zu Anthropics IPO-Preis und der große Bilanztag von Google und Microsoft.</itunes:summary>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-10-28</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-10-28/2026-10-28.mp3" length="3051355" type="audio/mpeg"/>
-      <itunes:duration>6:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
