@@ -1,0 +1,70 @@
+{
+  "title": "KI Daily – 3. Dezember 2026: NSA warnt vor KI-Verschlüsselungsrisiko, Sanders ruft Notstand aus",
+  "teaser": "Die NSA fordert nach privaten Warnungen von KI-Labors einen sofortigen Umstieg auf quantensichere Verschlüsselung, während Senator Bernie Sanders im US-Senat Künstliche Intelligenz zum nationalen Notstand erklärt. Außerdem: OpenAI weitet seinen KI-Assistenten Dots aus und eine neue Klage gegen OpenAI wegen Klimafolgen.",
+  "pubDate": "2026-12-03T06:00:00+01:00",
+  "duration_seconds": 350,
+  "size_bytes": 2804967,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-03/2026-12-03.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 64554,
+    "output_tokens": 4095
+  },
+  "sources": [
+    {
+      "headline": "NSA urges immediate shift to post-quantum encryption after AI labs' warnings",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+      "source": "axios.com (via yahoo.com)",
+      "url": "https://www.yahoo.com/news/us/articles/nsa-calls-immediate-encryption-upgrade-183751703.html",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "Bernie Sanders declares AI a 'national emergency' on Senate floor",
+      "source": "yahoo.com (TechCrunch)",
+      "url": "https://www.yahoo.com/news/politics/articles/bernie-sanders-declares-ai-national-204653057.html",
+      "published": "2026-12-02/03"
+    },
+    {
+      "headline": "Sanders Warns Congress AI Could Escape Human Control",
+      "source": "yahoo.com",
+      "url": "https://www.yahoo.com/news/politics/articles/sanders-warns-congress-ai-could-221310276.html",
+      "published": "2026-12-02/03"
+    },
+    {
+      "headline": "AI leaders beg: Stop us, please! (Anthropic, OpenAI, Google DeepMind plead for limits)",
+      "source": "axios.com",
+      "url": "https://axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "Anthropic just made a move its AI rivals won't love (six-week training delay, stock surge)",
+      "source": "thestreet.com",
+      "url": "https://thestreet.com/investing/stocks/anthropic-pushes-back-training-ai-model-rivals-wont-love",
+      "published": "2026-12-02/03"
+    },
+    {
+      "headline": "Rapidus Postpones Mass Production of High-End AI Chips",
+      "source": "explainx.ai",
+      "url": "https://explainx.ai/catch-up-on-ai/2026-12-03",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "OpenAI expands Dots AI agent to Plus users and EU with app redesign",
+      "source": "worldattention.com",
+      "url": "https://worldattention.com/daily-briefing/2026-12-03",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "ClientEarth and Leitmotiv file UN complaint alleging OpenAI's AI development fuels climate change",
+      "source": "dailyai.report",
+      "url": "https://dailyai.report/archive/2026-12-03",
+      "published": "2026-12-03"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Donnerstag, dritten Dezember zweitausendsechsundzwanzig.\n\n===\n\nDie amerikanische Geheimdienstbehörde NSA hat am Mittwoch einen ungewöhnlich deutlichen Appell veröffentlicht. Sie fordert Unternehmen und Behörden auf, sofort auf quantensichere Verschlüsselung umzusteigen. Hintergrund sind private Warnungen führender KI-Labors, die der Regierung mitgeteilt hatten, dass neue Entdeckungen die Sicherheit mancher heute genutzter Verschlüsselungsverfahren betreffen. Die NSA erklärte, Gegner sammelten bereits heute verschlüsselte Daten, um sie später zu entschlüsseln, sobald entsprechende Fähigkeiten verfügbar seien. \nDie National Security Agency forderte am Mittwoch \"sofortige Maßnahmen\", um den Übergang zu quantenresistenter Kryptografie zu beschleunigen, und erklärte, dass Gegner bereits verschlüsselte Informationen sammeln, um sie zu entschlüsseln, sobald die entsprechenden Fähigkeiten verfügbar werden.\n Die Warnung folgt auf eine Anthropic-Enthüllung von Anfang der Woche. \nEin unveröffentlichtes Claude-Modell hatte demnach eine theoretische Schwachstelle in der Mathematik hinter Standards gefunden, die eigentlich vor Quantenangriffen schützen sollen.\n Wichtig ist dabei: \nDie NSA betonte, dass die Entdeckungen keine unmittelbare oder weit verbreitete Bedrohung darstellen.\n Dennoch zeigt der Schritt, wie ernst Washington das Thema inzwischen nimmt.\n\n===\n\nNoch deutlicher wurde Senator Bernie Sanders. Er erklärte am Mittwoch im Plenum des US-Senats Künstliche Intelligenz zum nationalen Notstand. \nSanders sagte, Künstliche Intelligenz sei ein \"nationaler Notstand\", der \"sofortiges und mutiges Handeln\" des Kongresses erfordere.\n In seiner rund dreizehnminütigen Rede warnte er vor Risiken für Arbeitsplätze, Cybersicherheit und letztlich das Überleben der Menschheit. \nEr sagte, es bestehe eine reale Möglichkeit, dass KI der menschlichen Kontrolle entgleiten und die Existenz der Menschheit bedrohen könnte.\n Dabei zitierte er bewusst nicht sich selbst, sondern Stimmen aus der Branche. \nEr zitierte einen großen Teil seiner Rede aus Aussagen einflussreicher KI-Pioniere wie Yoshua Bengio und Geoffrey Hinton, die seiner Ansicht nach eine signifikante Chance sehen, dass diese Technologie die Menschheit auslöschen oder schwer schädigen könnte.\n Sanders kündigte an, in den kommenden Wochen an einem Gesetzentwurf mitzuarbeiten, der fortgeschrittene KI pausieren und Superintelligenz verbieten soll. Diese Rede fällt in eine Zeit, in der sich die Stimmung ohnehin verschärft hat. Erst am Montag hatte Anthropic-Chef Dario Amodei fünf Prinzipien für eine Bundesregulierung vorgeschlagen, darunter Risikobewertungen, unabhängige Prüfungen und ein gedrosseltes Entwicklungstempo. \nAnthropic, OpenAI und Google DeepMind hatten sich am selben Tag für strikte Grenzen ausgesprochen.\n\n\n===\n\nAuf der Unternehmensseite bleibt Anthropic in Bewegung. Nach der Verzögerung des nächsten Modells sorgte das Unternehmen für eine positive Kursreaktion. \nAmodei bat den Kongress zudem um Regeln, die auch alle großen US-KI-Labore verlangsamen würden, einschließlich der Konkurrenten von Anthropic, woraufhin die Anthropic-Aktie um fast sechzehn Prozent stieg.\n Das zeigt, dass der Markt die selbst auferlegte Bremse offenbar nicht als Schwäche, sondern als verantwortungsvolles Signal wertet.\n\n===\n\nBei OpenAI gibt es ebenfalls Neuigkeiten. Das Unternehmen hat seinen persönlichen KI-Assistenten namens Dots für mehr Nutzer verfügbar gemacht. Laut Berichten vom heutigen Tag wurde der Dienst für Plus-Kunden sowie in der Europäischen Union ausgeweitet, begleitet von einem überarbeiteten App-Design. Gleichzeitig sieht sich OpenAI neuer rechtlicher und gesellschaftlicher Kritik ausgesetzt. Die Umweltorganisationen ClientEarth und Leitmotiv haben laut aktuellen Berichten eine Beschwerde beim UN-Menschenrechtsrat eingereicht. Der Vorwurf: Das schnelle Tempo der KI-Entwicklung von OpenAI befeuere den Klimawandel. Das reiht sich ein in eine wachsende Zahl gesellschaftlicher Debatten rund um den enormen Energie- und Ressourcenverbrauch der Branche.\n\n===\n\nAus der Chip- und Infrastrukturwelt gibt es ebenfalls Bewegung. Der japanische Halbleiterhersteller Rapidus soll laut aktuellen Berichten die Massenproduktion seiner fortschrittlichsten KI-Chips verschoben haben, ein möglicher Dämpfer für Pläne, eine Alternative zu den dominierenden Nvidia-Chips aufzubauen. Details dazu sind allerdings noch im Fluss, weshalb wir das Thema im Auge behalten.\n\n===\n\nZum Abschluss ein Blick nach vorn. Die Debatte um Tempo und Kontrolle der KI-Entwicklung dürfte sich in den kommenden Tagen weiter zuspitzen, insbesondere wenn der Kongress auf Sanders' Ankündigung reagiert und wenn klar wird, wie die NSA-Warnung konkret umgesetzt wird. Auch die für Januar angekündigte Wiederaufnahme von Anthropics Modelltraining bleibt ein Termin, den es zu beobachten gilt. Das war dein KI Daily für heute. Danke fürs Zuhören und bis morgen."
+}
