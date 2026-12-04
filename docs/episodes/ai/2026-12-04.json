@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 4. Dezember 2026: Anthropic-Aktie, NSA-Forschungsstopp, Cognition-Mega-Runde",
+  "teaser": "Anthropics Börsenkurs eilt von Rekord zu Rekord, während die NSA laut New York Times OpenAI und Anthropic zur Pause ihrer Kryptographie-Forschung aufgefordert haben soll. Außerdem: Washington setzt erste Fristen für KI-Sicherheitsaudits, Cognition sammelt Milliarden ein und DeepSeek bremst sich selbst.",
+  "pubDate": "2026-12-04T06:00:00+01:00",
+  "duration_seconds": 508,
+  "size_bytes": 4066576,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-04/2026-12-04.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 188387,
+    "output_tokens": 5879
+  },
+  "sources": [
+    {
+      "headline": "Anthropic shares rise 9,3 Prozent auf Rekord von 122,18 Dollar nach Erholung von IPO-Verlusten",
+      "source": "piqmarkets.com (Reuters-Daten)",
+      "url": "https://piqmarkets.com/story/anthropic-shares-rise-9-3-to-record-122-18-as-post-ipo-losses-fade",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "NSA bat OpenAI und Anthropic laut New York Times, Kryptographie-Forschung zu pausieren",
+      "source": "mlq.ai (NYT-Bericht)",
+      "url": "https://mlq.ai/news/nsa-asked-openai-and-anthropic-to-pause-cryptography-research-nyt-reports/",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Trump-KI-Taskforce setzt erste verbindliche Fristen für Sicherheitsaudits bei sechs Frontier-Labs",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Cognition sammelt über 3 Milliarden Dollar bei 78-Milliarden-Bewertung für Devin-Coding-Agent ein",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "DeepSeek veröffentlicht Risikopolitik: Offene Gewichte für Frontier-Modelle künftig nur mit dokumentierter Sicherheitsmarge",
+      "source": "pymnts.com",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Acht Tech-Konzerne stützen NSA-Aufruf zu dringendem Umstieg auf Post-Quanten-Verschlüsselung",
+      "source": "nbcnews.com",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "Jensen Huang sagt 15 Stunden vor Senats-Bankenausschuss aus, Nvidia kündigt Vier-Säulen-Exportkontrollplan an",
+      "source": "dailyai.report",
+      "url": "https://dailyai.report/archive/2026-12-04",
+      "published": "2026-12-04"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Friday, den vierten Dezember 2026.\n\nWir beginnen heute an der Börse, denn dort schreibt Anthropic gerade Geschichte. Die Aktie des Claude-Herstellers ist am Donnerstag um über neun Prozent gestiegen und hat mit 122 Dollar und 18 Cent ein neues Rekordhoch erreicht.\nJetzt habe ich ausreichend Material für das vollständige Skript.\n\n<sources>\n[\n  {\"headline\": \"Anthropic-Aktie steigt um 9,3 Prozent auf Rekordhoch von 122,18 Dollar\", \"source\": \"piqmarkets.com (Reuters)\", \"url\": \"https://piqmarkets.com/story/anthropic-shares-rise-9-3-to-record-122-18-as-post-ipo-losses-fade\", \"published\": \"2026-12-03\"},\n  {\"headline\": \"NSA bat laut New York Times OpenAI und Anthropic, ihre Kryptographie-Forschung zu pausieren\", \"source\": \"mlq.ai (NYT)\", \"url\": \"https://mlq.ai/news/nsa-asked-openai-and-anthropic-to-pause-cryptography-research-nyt-reports/\", \"published\": \"2026-12-04\"},\n  {\"headline\": \"Trump-KI-Taskforce setzt erste verbindliche Fristen für Sicherheitsaudits bei sechs Frontier-Labs\", \"source\": \"bloomberg.com\", \"url\": \"https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors\", \"published\": \"2026-12-04\"},\n  {\"headline\": \"Jensen Huang sagt 15 Stunden vor dem Senat aus und räumt Chip-Schmuggel nach China ein\", \"source\": \"wcvb.com / cnbc.com\", \"url\": \"https://www.wcvb.com/article/huang-senate-testimony-nvidia-chips/74599838\", \"published\": \"2026-12-03\"},\n  {\"headline\": \"Cognition sammelt über 3 Milliarden Dollar bei 78-Milliarden-Bewertung für Devin-Coding-Agent ein\", \"source\": \"siliconangle.com\", \"url\": \"https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/\", \"published\": \"2026-12-03\"},\n  {\"headline\": \"DeepSeek veröffentlicht Risikopolitik: Offene Gewichte für Frontier-Modelle künftig nur mit dokumentierter Sicherheitsmarge\", \"source\": \"pymnts.com\", \"url\": \"https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/\", \"published\": \"2026-12-04\"}\n]\n</sources>\n\n<title>KI Daily – 4. Dezember 2026: Anthropic-Rekord, NSA bremst Kryptoforschung, Huang vor Senat</title>\n\n<teaser>Anthropics Aktie eilt nach der Verschlüsselungswarnung von Rekord zu Rekord, während die NSA laut New York Times OpenAI und Anthropic zur Pause ihrer Kryptographie-Forschung aufgefordert haben soll. Außerdem: Washington setzt erste Fristen für KI-Sicherheitsaudits, Jensen Huang räumt vor dem Senat Chip-Schmuggel ein, Cognition sammelt Milliarden ein und DeepSeek bremst sich selbst.</teaser>\n\n<script>\nGuten Morgen. Hier ist dein KI Daily-Briefing für Friday, den vierten Dezember 2026.\n\nWir beginnen heute an der Börse, denn dort schreibt Anthropic gerade Geschichte. Die Aktie des Claude-Herstellers ist am Donnerstag um neun Komma drei Prozent gestiegen und hat mit 122 Dollar und 18 Cent ein neues Rekordhoch erreicht. Das verlängert eine sechs Handelstage andauernde Rally, mit der das Unternehmen die Verluste seiner ersten Börsenwoche komplett wettgemacht hat. Pikant daran: Der Kursgewinn kommt ausgerechnet in der Woche, in der Anthropic selbst für Aufregung gesorgt hatte, weil unveröffentlichte Claude-Modelle laut eigenen Angaben eine Methode gefunden haben könnten, die das Vertrauen in zwei zentrale Post-Quanten-Verschlüsselungsstandards schwächt.\n\n===\n\nZu dieser Verschlüsselungsgeschichte gibt es nun ein substanzielles Update. Die New York Times berichtet, dass die NSA OpenAI und Anthropic gebeten habe, ihre Kryptographie-Forschung vorerst zu pausieren und weitere Arbeiten auf ein kleines Team zu beschränken, das eng mit der Behörde koordiniert. Acht Technologiekonzerne, darunter Amazon, Apple, Google, Microsoft, Oracle und Cloudflare, hatten zuvor gemeinsam zu einer dringenden Umstellung auf Post-Quanten-Verschlüsselung aufgerufen. Cloudflare-Chef Matthew Prince warnte eindringlich, man solle die Warnung nicht ignorieren oder unterschätzen. Gleichzeitig relativierte die Trump-Regierung die Lage etwas: Die beteiligten Behörden bekräftigten, die von amerikanischen KI-Firmen offengelegten Entdeckungen stellten derzeit keine unmittelbare Bedrohung für die bestehende Kryptographie dar.\n\n===\n\nWomit wir direkt bei der Regulierung sind. Die KI-Taskforce der Trump-Regierung hat am Donnerstag erstmals verbindliche Fristen für ihre freiwillige Vereinbarung mit sechs führenden KI-Unternehmen gesetzt. SpaceX, Google, Meta, Nvidia, OpenAI und Anthropic müssen bis zum einunddreißigsten Dezember interne Sicherheitsteams aufbauen und externe Prüfer engagieren. Bis Ende Januar sollen zudem unabhängige Compliance-Ausschüsse stehen. Wichtig bleibt die Einschränkung: Die Vereinbarung ist weiterhin nicht bindend, und klare Konsequenzen bei Nichteinhaltung fehlen bislang. Die Kommunikation mit den Laboren soll künftig über das bestehende Frontier Model Forum laufen.\n\n===\n\nBeim Thema Aufsicht bleibt auch Nvidia-Chef Jensen Huang im Fokus. Er hat sich am Mittwoch und Donnerstag insgesamt rund fünfzehn Stunden lang den Fragen des Kongresses gestellt, Nvidias Generalcounsel Tim Teter kam auf weitere zehn Stunden Aussage. Huang räumte dabei ein, dass Nvidia-Chips tatsächlich nach China geschmuggelt worden seien, führte dies aber auf eine zu komplexe und schwer nachverfolgbare Lieferkette zurück und bestritt jede Absicht. Senatorin Elizabeth Warren erinnerte ihn daran, dass er noch vor zwei Monaten öffentlich erklärt hatte, es gebe keine Beweise für Schmuggel. Nvidia kündigte als Reaktion eine neue Technologie namens Fleet Intelligence an, mit der Standort und Identität seiner Chips besser nachverfolgt werden sollen, sowie eine direkte Berichtslinie des Sicherheitschefs an Huang selbst.\n\n===\n\nAuf der Unternehmensseite gibt es eine der größten Finanzierungsrunden der vergangenen Wochen zu vermelden. Cognition, das Unternehmen hinter dem KI-Coding-Agenten Devin, hat über drei Milliarden Dollar bei einer Bewertung von 78 Milliarden Dollar eingesammelt. Das ist die dritte Finanzierungsrunde in diesem Jahr und verdreifacht die Bewertung seit Mai. Angeführt wurde die Runde von Founders Fund, General Catalyst, Lightspeed, Khosla Ventures und Avenir. Cognition gibt an, dass der annualisierte Umsatz im selben Zeitraum von rund 900 Millionen auf über 1,4 Milliarden Dollar gestiegen sei. Das frische Kapital soll unter anderem in verbesserte Cybersicherheitsfunktionen von Devin fließen.\n\n===\n\nZum Abschluss noch ein Blick nach China. DeepSeek hat eine neue Risikopolitik veröffentlicht, die festlegt, wann das Unternehmen die offenen Gewichte seiner leistungsfähigsten Modelle künftig zurückhalten könnte. Erreicht ein Modell in einem von vier Risikobereichen, Cyberangriffe, chemische oder biologische Gefahren, schädliche Manipulation oder Kontrollverlust, das Niveau der Spitzenmodelle, soll eine offene Veröffentlichung nur noch erfolgen, wenn eine dokumentierte Sicherheitsmarge nachgewiesen ist. DeepSeek betont zugleich, grundsätzlich am Prinzip offener Modelle festzuhalten, da dies Forschung, wirtschaftliche Innovation und lokale Kontrolle über Daten unterstütze. Beobachter werten den Schritt als Signal, dass auch chinesische Anbieter zunehmend unter dem Druck internationaler Sicherheitsdebatten stehen.\n\n===\n\nDas war dein KI Daily für heute. Zusammengefasst: Anthropic feiert an der Börse, während im Hintergrund die Sorge um KI und Verschlüsselung Regierungen diesseits und jenseits des Atlantiks beschäftigt. Washington zieht bei der Aufsicht über Frontier-Labore langsam die Zügel an, Nvidia kämpft weiter mit den Folgen der Chip-Schmuggel-Affäre, und auch abseits der großen US-Labore wächst das Bewusstsein für die Risiken offener Modelle. Wir bleiben für dich dran und hören uns morgen wieder. Bis dahin, mach's gut."
+}
