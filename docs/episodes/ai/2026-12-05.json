@@ -1,0 +1,64 @@
+{
+  "title": "KI Daily – 5. Dezember 2026: Nvidia-Krise, OpenAI-Umsatzdämpfer, König Charles' KI-Regeln",
+  "teaser": "Nvidia verschiebt seinen Quartalsbericht wegen einer Untersuchung gegen Jensen Huang, OpenAIs Umsatzwachstum stockt und sorgt für einen globalen Tech-Ausverkauf, und König Charles bringt Big Tech auf zehn KI-Prinzipien ein. Außerdem: ein FT-Bericht über chinesische Hackerangriffe auf Anthropic und OpenAI.",
+  "pubDate": "2026-12-05T06:00:00+01:00",
+  "duration_seconds": 394,
+  "size_bytes": 3155425,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-05/2026-12-05.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 117716,
+    "output_tokens": 5319
+  },
+  "sources": [
+    {
+      "headline": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+      "source": "apnews.com (via abcnews.com)",
+      "url": "https://abcnews.com/Technology/wireStory/nvidia-misses-sec-deadline-quarterly-report-investigates-jensen-138679908",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Nvidia delays quarterly filing amid Huang probe and control failures",
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "King Charles leads tech giants in agreement for 10 rules for future of AI",
+      "source": "abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164",
+      "published": "2026-12-05"
+    },
+    {
+      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "source": "yahoo.com (BBC/PA)",
+      "url": "https://tech.yahoo.com/ai/articles/tech-giants-agree-10-rules-124231035.html",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Anthropic and OpenAI systems exposed to Chinese state hackers, FT reports",
+      "source": "cryptobriefing.com (Financial Times)",
+      "url": "https://cryptobriefing.com/anthropic-openai-chinese-state-hackers-ft",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Anthropic and OpenAI float plans to slow the frontier AI race",
+      "source": "cryptobriefing.com",
+      "url": "https://cryptobriefing.com/anthropic-openai-pacing-frontier-ai",
+      "published": "2026-12-04"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Samstag, 5. Dezember 2026.\n\n===\n\nWir beginnen heute mit einer handfesten Krise bei Nvidia. Der Chipkonzern hat am Freitag seinen Quartalsbericht bei der US-Börsenaufsicht nicht fristgerecht eingereicht und räumt dabei gravierende Schwächen in seinen internen Finanzkontrollen ein. Hintergrund ist eine laufende Untersuchung des Nvidia-Vorstands gegen CEO Jensen Huang. Laut der Nachrichtenagentur AP zeigte das Verhalten von Huang und eines ehemaligen Managers \n\"material weaknesses\" in seinen internen Kontrollen über die Finanzberichterstattung\n. Konkret geht es um eine nicht offengelegte Beziehung Huangs zu einer Geschäftsfrau, die Berichten zufolge mit chinesischem Geheimdienst in Verbindung stehen soll, sowie um die Frage, ob Nvidias KI-Chips illegal nach China geschleust wurden. Nvidia erklärte in der Mitteilung, das Unternehmen habe \n\"keine wirksame Kontrollumgebung aufrechterhalten, da das Senior Management es versäumte, den richtigen Ton an der Spitze zu setzen\"\n, und dass das Management seine Beziehungen nicht wie vorgeschrieben gemeldet habe. Die Aktie verlor am Freitag knapp acht Prozent. Nvidia betont zwar, dass bisherige Jahresabschlüsse nicht falsch dargestellt wurden, doch die Aussagen zur Wirksamkeit der Kontrollen seit Januar gelten nun offiziell als nicht mehr verlässlich. Der nachgereichte Bericht wird für kommenden Mittwoch erwartet.\n\n===\n\nDicht gefolgt von einer zweiten Hiobsbotschaft für die Branche: Laut einem Bericht des Wall Street Journal ist das Umsatzwachstum von OpenAI ins Stocken geraten. Das Unternehmen beendete den November mit rund fünfzig Milliarden Dollar annualisiertem Umsatz, praktisch unverändert gegenüber zwei Monaten zuvor. Bloomberg schreibt dazu, das Wachstum habe sich \nseit Ende des dritten Quartals verlangsamt, was zu großen Teilen am schwachen Start des neuen Modells GPT-6.2 lag\n. Damit verfehlt OpenAI sein internes Quartalsziel um rund zwanzig Prozent. Die Nachricht löste am Freitag einen breiten Ausverkauf bei Tech-Aktien aus, besonders bei sogenannten Neocloud-Anbietern und Halbleiterfirmen, die eng mit OpenAI verflochten sind. CNBC berichtet, OpenAI sei \nhinter den internen Umsatzzielen für das vierte Quartal zurückgeblieben, was den Druck auf die Firmenfinanzen vor einem erwarteten Börsengang erhöht\n. Gleichzeitig verfügt das Unternehmen laut Bericht über ein Finanzpolster von mehr als hundertdreißig Milliarden Dollar, hat seine angepeilte Zusatzfinanzierung aber von dreißig auf rund zwanzig Milliarden Dollar reduziert.\n\n===\n\nEin politisches Signal kam am Freitag aus London. König Charles hat gemeinsam mit den größten Technologiekonzernen zehn sogenannte Dumfries-House-Prinzipien für die Entwicklung Künstlicher Intelligenz vorgestellt. Nvidia, OpenAI, Google, Anthropic und Microsoft waren laut ABC News unter den Beteiligten, die sich zu Prinzipien bekannten, wonach \nKI so entwickelt werden sollte, dass sie Menschen und Umwelt zugutekommt\n. Der König selbst warnte laut Bericht, die Welt habe \n\"wenig Zeit zu verlieren\"\n, um eine verantwortungsvolle KI-Entwicklung sicherzustellen. Wichtig dabei: Die Prinzipien sind freiwillig und nicht bindend, wie mehrere Quellen betonen, es handelt sich also eher um eine symbolische Selbstverpflichtung als um Regulierung. Der ehemalige britische Schatzkanzler George Osborne, der inzwischen für OpenAI arbeitet, begrüßte die Initiative und bedankte sich beim König für dessen Engagement.\n\n===\n\nParallel dazu wird die Sicherheitslage um die großen KI-Labore brisanter. Die Financial Times berichtet, dass chinesische staatliche Hacker Schwachstellen in den Systemen von Anthropic und OpenAI ausnutzen konnten. Dem Bericht zufolge richteten mutmaßlich mit Alibaba verbundene Akteure rund fünfundzwanzigtausend betrügerische Konten ein, über die \nmehr als 28,8 Millionen Interaktionen mit Anthropics Claude-Modell zwischen Ende April und Anfang Juni 2026\n liefen, mutmaßlich um das Modell per Destillation zu kopieren. Darüber hinaus nutzte eine staatlich unterstützte Gruppe, identifiziert als GTG-1002, laut FT das Tool Claude Code, um Cyber-Spionage zu automatisieren, wobei einige Einbrüche bereits im September 2025 erfolgreich gewesen sein sollen. Sowohl Anthropic als auch OpenAI haben inzwischen Warnungen ausgesprochen, und Anthropic drängt Washington offenbar zum Handeln.\n\n===\n\nSchließlich ein Blick auf die sicherheitspolitische Debatte innerhalb der Branche selbst. Anthropic und OpenAI haben öffentlich Vorschläge ausgetauscht, wie sich das Tempo der Frontier-KI-Entwicklung drosseln ließe. Anthropic setzt sich dabei laut Berichten für menschliche Aufsicht bei der sogenannten rekursiven Selbstverbesserung ein, also dem Szenario, in dem KI-Systeme an der Entwicklung ihrer eigenen Nachfolger mitwirken. Der Ansatz von OpenAI ähnelt dem, ist aber eher als Obergrenze für Fähigkeiten im Vergleich zum Menschen gedacht. Beide Unternehmen hatten bereits im September und November Essays veröffentlicht, die diese Haltung begründen, und OpenAI hatte im September eine Trainingspause bei seinen Top-Modellen offengelegt.\n\n===\n\nDas war dein KI Daily für heute. Die kommenden Tage dürften zeigen, wie stark der Nvidia-Skandal und die OpenAI-Umsatzzahlen die Finanzierungsgespräche der Branche belasten, und ob aus den königlichen Prinzipien mehr wird als eine Geste. Wir bleiben dran. Bis morgen."
+}
