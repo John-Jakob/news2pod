@@ -1,0 +1,52 @@
+{
+  "title": "KI Daily – 7. Dezember 2026: Wochenend-Rückblick zu Krypto-Warnung und Nvidia",
+  "teaser": "Zum Wochenstart blicken wir zurück auf ein ereignisreiches Wochenende: OpenAI und Anthropic warnen vor Schwächen in der Internet-Verschlüsselung, Nvidias Jensen Huang gerät nach einem brisanten Anhörungs-Transkript weiter unter Druck, und das FBI schlägt wegen autonomer KI-Hacker Alarm.",
+  "pubDate": "2026-12-07T06:00:00+01:00",
+  "duration_seconds": 408,
+  "size_bytes": 3264513,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-07/2026-12-07.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 114943,
+    "output_tokens": 4829
+  },
+  "sources": [
+    {
+      "headline": "OpenAI und Anthropic: Unveröffentlichte KI-Modelle fanden Schwächen in Internet-Kryptographie, Migration auf Post-Quanten-Standards wird beschleunigt",
+      "source": "reuters.com (via aljazeera.com, yahoo.com)",
+      "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+      "published": "2026-12-06"
+    },
+    {
+      "headline": "NSA erwägt laut Reuters Beschränkungen für KI-gestützte Kryptographie-Forschung, Google, OpenAI und Anthropic pausieren Arbeiten",
+      "source": "theblock.co (Reuters)",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "published": "2026-12-06/07"
+    },
+    {
+      "headline": "Transkript zeigt: Nvidia-Chef Jensen Huang sagte bei Anhörung 138 Mal 'Ich erinnere mich nicht'",
+      "source": "nbcnews.com / washingtonexaminer.com",
+      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "published": "2026-12-04/05"
+    },
+    {
+      "headline": "US-Justizminister Blanche: Justizministerium hat keine Beweise für Straftat von Nvidia oder Huang, Ermittlungen laufen weiter",
+      "source": "thenextweb.com (ABC News)",
+      "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
+      "published": "2026-12-06"
+    },
+    {
+      "headline": "FBI und CISA warnen vor autonomen KI-Hacking-Frameworks gegen Regierungen und kritische Infrastruktur weltweit",
+      "source": "thehackernews.com / thestar.com.my",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "2026-12-05/06"
+    },
+    {
+      "headline": "OpenAI behauptet, KI habe vierzig Jahre altes Topologie-Problem (glatte vierdimensionale Poincaré-Vermutung) widerlegt",
+      "source": "theneuron.ai",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+      "published": "2026-12-07"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Montag, 7. Dezember 2026. Da heute die erste Ausgabe der Woche ist, blicken wir im Wochenend-Rückblick auf die wichtigsten Entwicklungen von Samstag und Sonntag.\n\n===\n\nDas größte Thema des Wochenendes kommt aus der Welt der Kryptographie. OpenAI und Anthropic haben am Samstag in einer gemeinsamen Erklärung bestätigt, dass ihre Forscherteams bei Tests mit unveröffentlichten Modellen unabhängig voneinander Schwachstellen in Teilen der Kryptographie gefunden haben, die das Internet schützt. In der Erklärung selbst heißt es wörtlich, \n\"In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.\"\n Beide Unternehmen betonen zugleich, dass die Erkenntnisse die Post-Quanten-Standards des amerikanischen Normungsinstituts NIST nicht betreffen und \nfür die Öffentlichkeit keine unmittelbare Bedrohung darstellen\n. Als Konsequenz beschleunigen beide Firmen ihre eigene Umstellung auf quantensichere Verschlüsselung. \nAnthropic und OpenAI bringen die Migration ihrer eigenen Systeme von einem Zeitraum von mehreren Jahren auf das erste Halbjahr 2027 vor, kritische Systeme sollen schon früher fertig sein.\n Spannend wird es bei der Reaktion der Behörden. Laut Reuters erwägt die amerikanische Geheimdienstbehörde NSA inzwischen weitreichende Beschränkungen für KI-gestützte Kryptographie-Forschung. \nMögliche Regeln umfassen staatliche Sicherheitsfreigaben für Personen in der KI-Branche, die an sensibler Kryptographie-Forschung arbeiten, sowie Schritte, um die Fähigkeit kommerzieller KI-Systeme einzuschränken, Schwachstellen in kryptographischen Algorithmen zu finden.\n Google, OpenAI und Anthropic haben ihre entsprechende Forschung auf Wunsch der NSA bereits pausiert.\n\n===\n\nWeiter geht es mit der Nvidia-Krise, die sich über das Wochenende noch zugespitzt hat. Am Freitag veröffentlichte der zuständige Kongressausschuss das 253-seitige Transkript der nichtöffentlichen Anhörung von Nvidia-Chef Jensen Huang. Das Ergebnis ist bemerkenswert: \nHuang sagte während seiner Aussage vor dem Repräsentantenhaus 138 Mal \"ich erinnere mich nicht\" und 122 Mal \"ich weiß nicht\".\n Besonders brisant: Huang bestätigte laut Berichten eine persönliche Beziehung zu einer ehemaligen Führungskraft des chinesischen Unternehmens Megaspeed, legte diese aber weder dem Nvidia-Board noch amerikanischen Behörden offen. Am Sonntag meldete sich US-Justizminister Todd Blanche im Fernsehsender ABC zu Wort. Er erklärte, \ndas Justizministerium habe derzeit keine Beweise dafür, dass Nvidia oder Firmenchef Jensen Huang eine Straftat begangen haben.\n Gleichzeitig bezeichneten Kongressabgeordnete beider Parteien Huangs Aussagen zum Verbleib der nach China gelangten Chips als wenig glaubwürdig. Die laufenden Ermittlungen von Justizministerium, Handelsministerium, FBI und Kongress dauern also an, auch wenn eine strafrechtliche Anklage derzeit nicht in Sicht ist.\n\n===\n\nEin drittes zentrales Thema des Wochenendes betrifft die Cybersicherheit. Das FBI hat gemeinsam mit der amerikanischen Cybersicherheitsbehörde CISA eine erweiterte Warnung herausgegeben. Darin heißt es, \nHacker nutzten KI-Agenten, um Cyberangriffe gegen Regierungen, Strafverfolgungsbehörden und kritische Infrastruktur weltweit zu automatisieren.\n Im Zentrum steht ein quelloffenes Werkzeug namens Artex, das ursprünglich für Penetrationstests entwickelt wurde. \nDie Kampagnen, die sich gegen Organisationen in kritischer Infrastruktur, Regierung und Strafverfolgung richten, werden mindestens seit Oktober beobachtet.\n Auch die Schweiz meldete bereits Vorfälle: \ndie dortige nationale Cybersicherheitsbehörde berichtete von fünf bestätigten Angriffen mit KI-Agenten, davon vier erfolgreiche Einbrüche, zwei davon bei Betreibern kritischer Infrastruktur.\n Die Behörden sehen darin einen Wendepunkt, weil die KI-Systeme mittlerweile ganze Angriffsketten mit minimalem menschlichem Zutun ausführen können.\n\n===\n\nAuf der Forschungsseite sorgt eine Ankündigung von OpenAI für Diskussionen in der Mathematik-Community. Das Unternehmen erklärt, \nsein KI-Modell habe die glatte vierdimensionale verallgemeinerte Poincaré-Vermutung widerlegt, ein langjähriges offenes Problem aus der Topologie.\n Dazu \nhabe das Modell unendlich viele sogenannte exotische Sphären konstruiert, und das Unternehmen veröffentlichte sechs Manuskripte mit den Details und mehreren vorgeschlagenen Konstruktionen.\n Wichtig dabei: Die Fachwelt hat diese Behauptung bislang nicht unabhängig verifiziert, Mathematikerinnen und Mathematiker prüfen die Arbeiten derzeit noch. Sollte sich der Durchbruch bestätigen, wäre es nach ähnlichen Ankündigungen in den vergangenen Wochen ein weiteres Signal dafür, wie schnell sich KI-Systeme in die reine Grundlagenforschung vorarbeiten.\n\n===\n\nDas waren die wichtigsten Entwicklungen vom Wochenende. Zusammengefasst: Die Kryptographie-Warnung von OpenAI und Anthropic dürfte in den kommenden Wochen weiter Wellen schlagen, besonders wenn die NSA ihre angedachten Beschränkungen konkretisiert. Bei Nvidia bleibt abzuwarten, ob aus den laufenden Ermittlungen trotz der Entlastung durch das Justizministerium doch noch handfeste Konsequenzen für Jensen Huang entstehen. Und die FBI-Warnung vor autonomen Hacking-Agenten zeigt, dass die Debatte um KI-Sicherheit längst nicht mehr nur theoretischer Natur ist. Das war dein KI Daily für den 7. Dezember. Morgen geht es weiter mit frischen Nachrichten aus der Welt der künstlichen Intelligenz. Bis dahin, einen guten Start in die Woche."
+}
