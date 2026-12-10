@@ -19,6 +19,33 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 10. Dezember 2026: Claude-Kryptoverbot, NYT gegen xAI, Hawley-Vorstoß</title>
+      <description><![CDATA[<p>Anthropic zieht die Reißleine bei Claude und Kryptographie, die New York Times verklagt Elon Musks xAI wegen Grok, und ein republikanischer Senator fordert erstmals ein Moratorium für KI-Rechenzentren. Das KI Daily-Briefing für Donnerstag.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development">Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development</a> <em>(pbs.org)</em></li>
+<li><a href="https://bsc.news/news/new-york-times-xai-lawsuit-grok">New York Times xAI Lawsuit Asks Court to Order Grok Models Destroyed</a> <em>(bsc.news / finance.yahoo.com)</em></li>
+<li><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">Senator Hawley introduces a data center moratorium bill, the first from a Republican</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks</a> <em>(cnbc.com)</em></li>
+<li><a href="https://aienews.org/digest/2026-12/">Google launches Gemini minis, cute assistants like Dots and Muse</a> <em>(techcrunch.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic zieht die Reißleine bei Claude und Kryptographie, die New York Times verklagt Elon Musks xAI wegen Grok, und ein republikanischer Senator fordert erstmals ein Moratorium für KI-Rechenzentren. Das KI Daily-Briefing für Donnerstag.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development">Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development</a> <em>(pbs.org)</em></li>
+<li><a href="https://bsc.news/news/new-york-times-xai-lawsuit-grok">New York Times xAI Lawsuit Asks Court to Order Grok Models Destroyed</a> <em>(bsc.news / finance.yahoo.com)</em></li>
+<li><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">Senator Hawley introduces a data center moratorium bill, the first from a Republican</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks</a> <em>(cnbc.com)</em></li>
+<li><a href="https://aienews.org/digest/2026-12/">Google launches Gemini minis, cute assistants like Dots and Muse</a> <em>(techcrunch.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropic zieht die Reißleine bei Claude und Kryptographie, die New York Times verklagt Elon Musks xAI wegen Grok, und ein republikanischer Senator fordert erstmals ein Moratorium für KI-Rechenzentren. Das KI Daily-Briefing für Donnerstag.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-10</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-10/2026-12-10.mp3" length="2667458" type="audio/mpeg"/>
+      <itunes:duration>5:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 9. Dezember 2026: Microsofts Warnruf, Nvidia-Anklage, Nano Banana 3</title>
       <description><![CDATA[<p>Microsoft fordert gesetzliche Grenzen für gefährliche KI, die US-Justiz erhebt neue Anklage im Nvidia-Chip-Schmuggel nach China, Google bringt Nano Banana 3, und Samsung kauft für 14,5 Milliarden Dollar einen Kühlspezialisten für KI-Rechenzentren.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -913,37 +940,6 @@
       <guid isPermaLink="false">ai-2026-11-06</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-06/2026-11-06.mp3" length="3066609" type="audio/mpeg"/>
       <itunes:duration>6:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 5. November 2026: Daten­center-Backlash, Meta kauft Conductor, OpenAIs Linux-Fund</title>
-      <description><![CDATA[<p>Die Midterms werden zum Daten-Center-Referendum mit klarer Absage an die KI-Infrastruktur, Meta schnappt sich den Coding-Agenten-Orchestrator Conductor, und OpenAIs Sicherheitsagenten finden fast tausend Root-Lücken im Linux-Kernel. Außerdem: Anthropic bricht mit der Lizenz-Zurückhaltung und bindet erstmals einen Verlag ein.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html">Voters rebuff data centers in every ballot measure except one during the 2026 midterms</a> <em>(cnbc.com)</em></li>
-<li><a href="https://capitalbnews.org/data-center-ballot-measures-2026-midterms/">Revolting Against Data Centers, Voters in Nearly 40 Towns Reject Projects</a> <em>(capitalbnews.org)</em></li>
-<li><a href="https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/">Meta acquires AI coding startup Conductor</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">A thousand fewer paths to root (OpenAI findet 948 Linux-Sicherheitslücken)</a> <em>(openai.com)</em></li>
-<li><a href="https://www.adweek.com/media/anthropic-licensing-deal-ap-election/">Anthropic Strikes Its First Licensing Deal, With the AP, for Election Coverage</a> <em>(adweek.com)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Anthropic adds invisible watermark to four older Claude models</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Google backstops TeraWulf's $19B Anthropic Kentucky lease</a> <em>(aiweekly.co)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Die Midterms werden zum Daten-Center-Referendum mit klarer Absage an die KI-Infrastruktur, Meta schnappt sich den Coding-Agenten-Orchestrator Conductor, und OpenAIs Sicherheitsagenten finden fast tausend Root-Lücken im Linux-Kernel. Außerdem: Anthropic bricht mit der Lizenz-Zurückhaltung und bindet erstmals einen Verlag ein.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html">Voters rebuff data centers in every ballot measure except one during the 2026 midterms</a> <em>(cnbc.com)</em></li>
-<li><a href="https://capitalbnews.org/data-center-ballot-measures-2026-midterms/">Revolting Against Data Centers, Voters in Nearly 40 Towns Reject Projects</a> <em>(capitalbnews.org)</em></li>
-<li><a href="https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/">Meta acquires AI coding startup Conductor</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">A thousand fewer paths to root (OpenAI findet 948 Linux-Sicherheitslücken)</a> <em>(openai.com)</em></li>
-<li><a href="https://www.adweek.com/media/anthropic-licensing-deal-ap-election/">Anthropic Strikes Its First Licensing Deal, With the AP, for Election Coverage</a> <em>(adweek.com)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Anthropic adds invisible watermark to four older Claude models</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Google backstops TeraWulf's $19B Anthropic Kentucky lease</a> <em>(aiweekly.co)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Die Midterms werden zum Daten-Center-Referendum mit klarer Absage an die KI-Infrastruktur, Meta schnappt sich den Coding-Agenten-Orchestrator Conductor, und OpenAIs Sicherheitsagenten finden fast tausend Root-Lücken im Linux-Kernel. Außerdem: Anthropic bricht mit der Lizenz-Zurückhaltung und bindet erstmals einen Verlag ein.</itunes:summary>
-      <pubDate>Thu, 05 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-05</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-05/2026-11-05.mp3" length="3198893" type="audio/mpeg"/>
-      <itunes:duration>6:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 10. Dezember 2026: Claude-Kryptoverbot, NYT gegen xAI, Hawley-Vorstoß",
+  "teaser": "Anthropic zieht die Reißleine bei Claude und Kryptographie, die New York Times verklagt Elon Musks xAI wegen Grok, und ein republikanischer Senator fordert erstmals ein Moratorium für KI-Rechenzentren. Das KI Daily-Briefing für Donnerstag.",
+  "pubDate": "2026-12-10T06:00:00+01:00",
+  "duration_seconds": 333,
+  "size_bytes": 2667458,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-10/2026-12-10.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 66720,
+    "output_tokens": 3722
+  },
+  "sources": [
+    {
+      "headline": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+      "source": "pbs.org",
+      "url": "https://pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development",
+      "published": "2026-12-09"
+    },
+    {
+      "headline": "New York Times xAI Lawsuit Asks Court to Order Grok Models Destroyed",
+      "source": "bsc.news / finance.yahoo.com",
+      "url": "https://bsc.news/news/new-york-times-xai-lawsuit-grok",
+      "published": "2026-12-07 (Berichterstattung 2026-12-09)"
+    },
+    {
+      "headline": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published": "2026-12-09"
+    },
+    {
+      "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "published": "2026-12-06 (Update 2026-12-09)"
+    },
+    {
+      "headline": "Google launches Gemini minis, cute assistants like Dots and Muse",
+      "source": "techcrunch.com",
+      "url": "https://aienews.org/digest/2026-12/",
+      "published": "2026-12-09"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Donnerstag, den 10. Dezember 2026.\n\nWir beginnen mit einem direkten Update zur Kryptographie-Geschichte, die uns seit dem Wochenende beschäftigt. Anthropic hat jetzt konkrete Konsequenzen gezogen. Das Unternehmen teilte mit, dass es Claude künftig nicht mehr dafür einsetzen lässt, weit verbreitete Kryptographie in realen Systemen zu knacken. Anthropic begründete die neue Nutzungsrichtlinie mit den wachsenden mathematischen Fähigkeiten fortgeschrittener Modelle. Diese Ankündigung kam am selben Tag, an dem Microsoft-Präsident Brad Smith rechtliche Grenzen für die gefährlichsten Fähigkeiten der Technologie forderte. Erinnerung zum Hintergrund: Anthropic und OpenAI hatten vergangene Woche in einer gemeinsamen Erklärung eingeräumt, bei internen Tests unveröffentlichter Modelle auf Schwächen in der Verschlüsselung gestoßen zu sein, die große Teile des Internets schützt. Beide Firmen beschleunigen deshalb ihre Migration zu Post-Quanten-Standards, ursprünglich für mehrere Jahre später geplant, jetzt für die erste Jahreshälfte 2027 anvisiert, kritische Systeme sollen sogar früher fertig sein. Die Schwachstellen selbst stellen nach Angaben der Unternehmen keine unmittelbare Gefahr für die Öffentlichkeit dar, doch sie befeuern die Debatte um die Risiken immer leistungsfähigerer KI-Systeme weiter.\n\n===\n\nDie zweite große Geschichte des Tages kommt aus dem Gerichtssaal. Die New York Times hat Elon Musks KI-Firma xAI, die inzwischen unter dem Namen SpaceX Super Intelligence firmiert, wegen Urheberrechtsverletzung verklagt. Die Klage wurde am Montag beim Bundesgericht im nördlichen Bezirk Kaliforniens eingereicht. Der Vorwurf: xAI habe Millionen Artikel der Zeitung ohne Erlaubnis genutzt, um den Chatbot Grok zu trainieren, und Grok reproduziere und fasse die Berichterstattung zusammen, ohne dass dafür bezahlt wurde. Die Times wirft xAI außerdem vor, Nutzer aktiv dazu zu ermutigen, sich für Nachrichten an Grok zu wenden, was den Schaden für das eigene Geschäftsmodell vergrößere. Die Klage stützt sich unter anderem auf das Trainingsarchiv Common Crawl, in dem laut Klageschrift mindestens sechzehn Millionen einzigartige Datensätze mit Times-Inhalten enthalten seien. Zusätzlich wirft die Zeitung xAI vor, Urheberrechtsvermerke aus den Trainingsdaten entfernt zu haben, ein Verstoß gegen den Digital Millennium Copyright Act. Es ist die erste Klage einer US-Nachrichtenorganisation gegen xAI wegen des Trainings eines KI-Modells und reiht sich ein in die bereits laufende Klage der Times gegen OpenAI und Microsoft.\n\n===\n\nAuf der regulatorischen Seite gibt es einen bemerkenswerten parteiübergreifenden Vorstoß. Der republikanische Senator Josh Hawley aus Missouri hat ein Gesetz eingebracht, das ein einjähriges Moratorium für den Bau und Ausbau von KI-Rechenzentren in den USA vorsieht. Hawley ist damit der erste republikanische Senator, der sich offen für ein solches Moratorium ausspricht, was ihn von vielen Parteikollegen und auch von der aktuellen Haltung der Regierung unterscheidet. Das Gesetz würde Bauprojekte nur dann erlauben, wenn fünf Bedingungen erfüllt sind, darunter der Schutz von Verbrauchern vor steigenden Stromrechnungen, eine Entschädigung von Grundstückseigentümern in Höhe von hundertfünfzig Prozent des Marktwerts bei Enteignungen, öffentliche Anhörungen für betroffene Gemeinden sowie ein Verbot von Verschwiegenheitsvereinbarungen rund um die Projekte. Hawley begründete den Vorstoß damit, dass amerikanische Familien unter hohen Nebenkosten litten, während gleichzeitig ein massiver Ausbau von Rechenzentren im ganzen Land stattfinde. Der Vorstoß trifft einen Nerv, denn Umfragen zufolge unterstützt nur etwa jeder neunte Amerikaner den Bau solcher Anlagen in der eigenen Nachbarschaft.\n\n===\n\nKurz noch ein Blick auf die Produktseite der Branche. Google hat laut Berichten neue, bewusst einfacher gestaltete KI-Assistenten unter dem Namen Gemini Minis vorgestellt, darunter Werkzeuge mit den Spitznamen Dots und Muse, die Nutzern bei alltäglichen Aufgaben helfen sollen. Die Positionierung zeigt, wie stark der Wettbewerb zwischen den großen Anbietern inzwischen auch über die reine Modellleistung hinausgeht und sich auf Alltagstauglichkeit und Zugänglichkeit verlagert.\n\n===\n\nDas war's für heute. Die Themen Kryptographie-Sicherheit und KI-Regulierung bleiben also weiterhin die bestimmenden roten Fäden dieser Woche, und mit der Klage der Times gegen xAI wächst auch der rechtliche Druck auf die Branche spürbar weiter. Wir bleiben für dich dran und melden uns morgen wieder mit den wichtigsten Entwicklungen. Bis dahin, mach's gut."
+}
