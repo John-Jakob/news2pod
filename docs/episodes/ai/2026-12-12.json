@@ -1,0 +1,76 @@
+{
+  "title": "KI Daily – 12. Dezember 2026: Nvidia-Skandal, CIA-Geheimdienst für KI-Firmen, Warren greift an",
+  "teaser": "Nvidia-Chef Jensen Huang verliert fast sein gesamtes Gehalt wegen Bundesermittlungen, die CIA teilt Geheimdienstinformationen mit US-KI-Firmen, und Senatorin Elizabeth Warren kündigt scharfe KI-Regulierung an. Außerdem: Dario Amodei ist Times Person of the Year und DeepSeek plant einen Mega-Börsengang.",
+  "pubDate": "2026-12-12T06:00:00+01:00",
+  "duration_seconds": 306,
+  "size_bytes": 2452209,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-12/2026-12-12.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 122014,
+    "output_tokens": 6119
+  },
+  "sources": [
+    {
+      "headline": "Nvidia cuts Jensen Huang's salary to $1 as company discloses federal investigations",
+      "source": "techspot.com",
+      "url": "https://www.techspot.com/news/114907-nvidia-cuts-jensen-huang-salary-1-company-discloses.html",
+      "published": "2026-12-10"
+    },
+    {
+      "headline": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes",
+      "source": "nbcnews.com",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+      "published": "2026-12-10"
+    },
+    {
+      "headline": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+      "source": "washingtonpost.com (via thenextweb.com)",
+      "url": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
+      "published": "2026-12-09"
+    },
+    {
+      "headline": "Headlines for December 11, 2026 (CIA shares intel, cyberattacks, Time Person of the Year)",
+      "source": "democracynow.org",
+      "url": "https://democracynow.org/2026/12/11/headlines",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "Time Names Anthropic's Dario Amodei 2026 Person of the Year",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "How Elizabeth Warren Plans to Rein In AI Companies",
+      "source": "time.com",
+      "url": "https://time.com/article/2026/12/09/elizabeth-warren-ai-big-tech-plans-senate-speech/",
+      "published": "2026-12-09"
+    },
+    {
+      "headline": "Warren Proposes Jail Time and Federal Oversight for AI Executives",
+      "source": "tldrdailynews.com (NYT/Yahoo Finance sourcing)",
+      "url": "https://tldrdailynews.com/news/business/politics/warren-proposes-jail-time-and-federal-oversight-for-ai-executives-0rthd7yl0g",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
+      "source": "reuters.com (via investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+      "published": "2026-12-10"
+    },
+    {
+      "headline": "Music Publishers' Amended $3B Complaint Alleges Amodei Personally Approved Anthropic's LibGen Torrenting",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/ai-news-today",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "General AI News - December 11, 2026 (Warren, Stability/Getty ruling)",
+      "source": "library.mikesailab.com",
+      "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/",
+      "published": "2026-12-11"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Samstag, 12. Dezember 2026.\n\nWir beginnen heute mit einer handfesten Unternehmensgeschichte aus der Chip-Welt. Nvidia hat in einer Pflichtmitteilung an die US-Börsenaufsicht offengelegt, dass gegen das Unternehmen mehrere Bundesbehörden ermitteln, darunter die Börsenaufsicht SEC, das Justizministerium und das Handelsministerium. Hintergrund ist die mutmaßliche Spionage-Affäre um Nvidia-Chef Jensen Huang und eine Frau namens Alice Huang, die laut Ermittlern Verbindungen zu chinesischen Behörden hatte. Als Konsequenz hat der Nvidia-Vorstand Huangs Jahresgehalt auf einen symbolischen Dollar gekürzt, ihm Bonuszahlungen bis 2028 gestrichen und er musste unverfallbare Aktienpakete im Wert von rund 189 Millionen Dollar abgeben. Die Ermittlungen betreffen laut Mitteilung auch Exportkontrollen und die Frage, wie der Vorstand mit der Situation umgegangen ist.\n\n===\n\nNoch brisanter ist eine Enthüllung der Washington Post, über die inzwischen zahlreiche Medien berichten. Demnach hat der US-Auslandsgeheimdienst CIA eine eigene interne Einheit aufgebaut, die geheime Erkenntnisse über Chinas Fortschritte in der Künstlichen Intelligenz an führende amerikanische KI-Unternehmen weitergibt. Die Post konnte zwar nicht bestätigen, welche Firmen genau beliefert werden, nennt aber OpenAI, Anthropic, Google, Meta und Elon Musks KI-Firma als mögliche Empfänger. Diese Praxis bricht mit einer langjährigen Regel, nach der Geheimdienste keine ausländischen Wirtschaftsgeheimnisse an private Unternehmen weitergeben dürfen. Begründet wird der Schritt mit nationaler Sicherheit angesichts des technologischen Wettlaufs mit Peking. China hat bereits empört reagiert und spricht von schwerwiegender Besorgnis.\n\n===\n\nAuf der politischen Bühne positioniert sich Senatorin Elizabeth Warren als künftige scharfe Regulierungsstimme. Die Demokratin aus Massachusetts wird im Januar den Vorsitz des mächtigen Bankenausschusses im Senat übernehmen und kündigte in einer Rede beim Council on Foreign Relations an, Unternehmen und Führungskräfte müssten zivil- und strafrechtlich für Schäden ihrer KI-Modelle haften können, notfalls auch mit Gefängnisstrafen. Sie fordert zudem eine neue Bundesbehörde zur Kontrolle von Künstlicher Intelligenz und staatliche Inspektoren direkt in den Unternehmen. Ihre Forderungen folgen auf eine aufsehenerregende Anhörung mit Nvidia-Chef Jensen Huang vor genau diesem Ausschuss in der vergangenen Woche. Warren erwägt außerdem, dem Justizministerium eine mögliche Strafanzeige vorzuschlagen.\n\n===\n\nEine wirtschaftlich bemerkenswerte Entwicklung kommt aus China. Laut Reuters erwägt das KI-Unternehmen DeepSeek für einen geplanten Börsengang in Shanghai eine Bewertung von rund 250 Milliarden Dollar, fast das Dreifache der Bewertung von vor nur zwei Monaten. Die Firma will die Unterlagen für den Börsengang an der Shanghaier Technologiebörse STAR Market bis Anfang Februar einreichen, ein Debüt wird für Mitte 2027 erwartet. Die Bewertung steht allerdings noch nicht fest und könnte sich je nach Marktlage ändern.\n\n===\n\nIm Bereich Recht und Ethik gibt es ebenfalls Neuigkeiten. Mehrere große Musikverlage haben ihre Klage gegen Anthropic ausgeweitet und werfen Firmenchef Dario Amodei persönlich vor, das illegale Herunterladen von Millionen Songs und Büchern über die Plattform LibGen genehmigt zu haben. Die Forderungssumme der Klage soll inzwischen bei rund drei Milliarden Dollar liegen. Die Nachricht kommt zu einem für Amodei eigentlich ehrenvollen Zeitpunkt. Das Magazin Time hat ihn zur Person des Jahres 2026 gekürt und beschreibt ihn als einen widerwilligen Geschäftsmann im Zentrum des globalen KI-Wettlaufs.\n\n===\n\nDas waren die wichtigsten KI-Nachrichten dieses Samstags. Zusammengefasst zeigt sich ein Muster: Die enge Verflechtung zwischen Washington und den großen KI-Konzernen wird immer sichtbarer, während gleichzeitig der politische Druck zur Regulierung wächst und die Unternehmen selbst mit wachsenden Rechtsrisiken kämpfen. Wir beobachten für euch, wie sich die angekündigten Ermittlungen gegen Nvidia und die Klage gegen Anthropic weiterentwickeln, und melden uns morgen mit den nächsten Updates. Bis dahin, einen schönen Tag und danke fürs Zuhören."
+}
