@@ -1,0 +1,52 @@
+{
+  "title": "KI Daily – 11. Dezember 2026: Anthropics Risiko-Alarm, KI-Cyberangriffe auf US-Ämter",
+  "teaser": "Anthropic stuft das Risiko durch selbstlernende KI-Forschung erstmals als \"unsicher\" ein und verschiebt sein nächstes Modell. Außerdem: Mutmaßliche KI-Cyberangriffe legen Arbeitsämter in siebzehn US-Bundesstaaten lahm, und Google öffnet seinen Gemini-Agenten für Konkurrenzmodelle von OpenAI und Anthropic.",
+  "pubDate": "2026-12-11T06:00:00+01:00",
+  "duration_seconds": 340,
+  "size_bytes": 2720957,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-11/2026-12-11.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 65319,
+    "output_tokens": 4022
+  },
+  "sources": [
+    {
+      "headline": "Anthropic stuft Risiko durch automatisierte KI-Forschung auf 'unsicher' hoch, verschiebt nächstes Modell",
+      "source": "AP/abcnews.com, letsdatascience.com, cryptobriefing.com",
+      "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384",
+      "published": "2026-12-10/11"
+    },
+    {
+      "headline": "KI-gestützte Cyberangriffe legen Arbeitslosen-Portale in mindestens 17 US-Bundesstaaten lahm",
+      "source": "AP News / Washington Times / Nextgov",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/",
+      "published": "2026-12-09/10"
+    },
+    {
+      "headline": "Google startet Gemini Agent für Unternehmen weltweit, mit Claude und OpenAI-Modellen",
+      "source": "VentureBeat / Money Today",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "published": "2026-12-09"
+    },
+    {
+      "headline": "Anthropic launcht proaktiven KI-Agenten 'Claude Duet', der ohne Nutzerprompt arbeitet",
+      "source": "Money Today / SiliconANGLE",
+      "url": "https://www.mt.co.kr/en/tech/2026/12/10/2026121009141074768",
+      "published": "2026-12-10/11"
+    },
+    {
+      "headline": "Asiens Börsen brechen ein wegen steigender Finanzierungskosten des KI-Ausbaus",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "Google-Ingenieur kündigt aus Protest gegen 'rücksichtsloses Tempo' der KI-Entwicklung",
+      "source": "AI News Brief (Sammelmeldung)",
+      "url": "https://www.ai-news-brief.info/ai-news-brief-hourly-summary-2026-12-11-00h-hierarchical-central-pattern-generators-for-zero-shot-multi-task-transfer-of-evolved-morphologies-and-controllers-and-21-more-posts/",
+      "published": "2026-12-11"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Freitag, den elften Dezember zweitausendsechsundzwanzig.\n\n===\n\nDie größte Geschichte heute kommt direkt aus dem Maschinenraum der KI-Sicherheit. Anthropic hat am Donnerstag zwei Updates zu seinem Risiko-Bericht aus dem August veröffentlicht, und die Botschaft ist ungewöhnlich deutlich. \nDas Unternehmen hat das Risiko durch automatisierte KI-Forschung und -Entwicklung von \"niedrig\" auf \"unsicher\" hochgestuft und die Vortrainingsphase seines nächsten Spitzenmodells bis Januar verschoben.\n Was bedeutet \"unsicher\"? \nLaut Anthropic heißt das, man könne nicht mehr sicher sagen, dass das Risiko niedrig sei.\n Auslöser ist ein internes Modell mit dem Namen \"Model 7\". \nDie Einstufung des Risikos durch Fehlausrichtung, also Misalignment, bleibt zwar bei \"niedrig\", ist laut Anthropic aber gestiegen, mit Verweis auf eben dieses neue interne Modell.\n \nAls zentralen Grund für die Hochstufung beim Thema automatisierte KI-Forschung nennt Anthropic auch die Sicherheitslage bei Modellgewichten, also Weight-Theft-Risiken, in der gesamten Branche.\n Das ist bemerkenswert, weil Anthropic damit öffentlich eingesteht, dass die eigene Forschung schneller voranschreitet als die eigenen Sicherheitsbewertungen hinterherkommen.\n\n===\n\nParallel dazu beschäftigt die USA ein ganz handfestes Problem. \nEin mutmaßlich KI-gestützter Cyberangriff hat Arbeitslosenversicherungs-Websites in mindestens siebzehn Bundesstaaten getroffen, und das US-Arbeitsministerium untersucht den Vorfall inzwischen mit einer, wie es heißt, \"ganzen Regierungsantwort\".\n \nMindestens sieben Bundesstaaten haben ihre Portale deshalb offline genommen.\n \nBetroffen waren unter anderem Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas und Wisconsin.\n \nDie Angriffe begannen demnach bereits am vergangenen Freitag, und das Arbeitsministerium wurde erst am Mittwoch in einem Treffen mit den Bundesstaaten darüber informiert.\n Unklar ist bislang, wer hinter den Angriffen steckt. \nDas Arbeitsministerium hat eine strafrechtliche Untersuchung eingeleitet.\n Ein Sicherheitsexperte von LexisNexis warnte zudem, \ndie Angriffe könnten bald noch deutlich weiter verbreitet sein, und Behörden müssten KI-Agenten vorerst blockieren, bevor sich die Lage verschärft.\n Diese Geschichte dürfte uns in den kommenden Tagen weiter begleiten.\n\n===\n\nAuf der Produktseite zieht Google nach und öffnet seinen Unternehmens-Assistenten für die Konkurrenz. \nAdministratoren können ab sofort Anthropics Claude Opus fünf-Punkt-fünf und Claude Sonnet fünf-Punkt-fünf über Google Cloud nutzen, während OpenAI-Modelle in der kommenden Woche als Vorschau im Gemini-Agenten folgen sollen, neben mehr als zweihundert weiteren Basismodellen im sogenannten Model Garden.\n \nGoogle Cloud betont, damit als einziger großer globaler Cloud-Anbieter drei führende proprietäre Sprachmodelle auf einer einzigen Unternehmensplattform zu bündeln.\n Neu sind auch sogenannte Minis, kleinere spezialisierte Agenten, die einzelne Aufgaben für Mitarbeitende übernehmen sollen. Passend dazu meldete Südkoreas Money Today, dass Anthropic zeitgleich seinen proaktiven Arbeits-Agenten Claude Duet aus der Forschungsvorschau entlässt, der künftig auch ohne direkte Nutzeraufforderung selbstständig tätig werden kann.\n\n===\n\nAn den Finanzmärkten macht sich unterdessen Nervosität breit. \nAsiatische Aktien gaben nach, während Sorgen über die steigenden Finanzierungskosten des KI-Ausbaus und mögliche weitere Zinserhöhungen der US-Notenbank einen Ausverkauf bei Technologiewerten auslösten.\n \nDer südkoreanische Kospi-Index, ein zentraler Gradmesser für den KI-Handel, verlor fast fünf Prozent, nachdem Chip-Schwergewichte wie SK Hynix und Samsung Electronics nach einem Einbruch amerikanischer Halbleiterwerte stark nachgaben.\n Das zeigt: Die milliardenschweren Wetten auf den KI-Ausbau werden an den Finanzmärkten inzwischen deutlich kritischer hinterfragt als noch vor wenigen Monaten.\n\n===\n\nUnd auch innerhalb der Unternehmen selbst wächst offenbar das Unbehagen. Mehrere Branchenmedien berichteten übereinstimmend, dass ein Google-Ingenieur öffentlich aus Protest gegen das, wie er es nannte, rücksichtslose Tempo der KI-Entwicklung gekündigt hat. Das reiht sich ein in eine Serie ähnlicher Warnungen aus den großen Laboren in den vergangenen Wochen, von Microsoft bis zu Anthropic selbst, die zunehmend offen über die Risiken ihrer eigenen Technologie sprechen.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Die Geschichte um die Cyberangriffe auf die Arbeitsämter und Anthropics Risiko-Hochstufung dürften in den kommenden Tagen weiter für Schlagzeilen sorgen, wir bleiben dran. Einen guten Start ins Wochenende und bis morgen."
+}
