@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 14. Dezember 2026: G20 drängt KI-Chefs, Nationalisierungs-Debatte, Astra",
+  "teaser": "Der Wochenend-Rückblick: Beim G20-Gipfel in Miami stellen Staats- und Regierungschefs die KI-Konzerne wegen Cyberattacken zur Rede, in Washington wird über eine \"sanfte Verstaatlichung\" der Branche diskutiert, und ChatGPT erkennt in einem Support-Chat einen Schlaganfall.",
+  "pubDate": "2026-12-14T06:00:00+01:00",
+  "duration_seconds": 336,
+  "size_bytes": 2689819,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-14/2026-12-14.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 203202,
+    "output_tokens": 6648
+  },
+  "sources": [
+    {
+      "headline": "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20",
+      "source": "theguardian.com",
+      "url": "https://politomix.com/the-guardian/2421306/ai-giants-urged-to-deliver-cyber-attacks-solution-world/",
+      "published": "2026-12-13"
+    },
+    {
+      "headline": "Albanese to Press Altman, Amodei and Pichai on AI's Role in Cybercrime at Miami G-20",
+      "source": "biggo.com (The Guardian/NYT)",
+      "url": "https://finance.biggo.com/news/dad880b4-4f47-4b34-ac2f-7f5386187967",
+      "published": "2026-12-13"
+    },
+    {
+      "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "source": "reuters.com (via investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published": "2026-12-11"
+    },
+    {
+      "headline": "Can ChatGPT spot a stroke? How a tech support chat sent one man to hospital",
+      "source": "bbc.com (via nacionale.com)",
+      "url": "https://www.nacionale.com/en/articles/can-chatgpt-spot-a-stroke-man-tech-support-chat-mini-stroke-shaare-zedek",
+      "published": "2026-12-12/13"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Montag, 14. Dezember 2026. Da heute die erste Ausgabe nach dem Wochenende ist, blicken wir zunächst kurz zurück auf Samstag und Sonntag, bevor wir zu den aktuellsten Entwicklungen kommen.\n\n===\n\nIm Mittelpunkt des Wochenendes stand der G20-Gipfel in Miami. Dort haben Staats- und Regierungschefs die großen KI-Konzerne unter Druck gesetzt, Lösungen für die Welle KI-gestützter Cyberangriffe zu liefern. Die Spitzen der führenden Industrienationen forderten die KI-Branche auf, ihre Technologie in den Griff zu bekommen, da ihr ungebremstes Wachstum die Gipfel-Agenda dominiere. Besonders deutlich wurde Australiens Premierminister Anthony Albanese, der nach seiner Ankunft am Sonntag direkte Gespräche mit OpenAI-Chef Sam Altman, Anthropic-Chefin Dario Amodei und Google-Chef Sundar Pichai führte. Albanese forderte, die KI-Unternehmen müssten Teil der Lösung sein und nicht Brandbeschleuniger der globalen Hacking-Welle. Hintergrund ist eine Serie von Cyberangriffen, die laut australischen Sicherheitsbehörden zuletzt im Sechs-Minuten-Takt auf Unternehmen im Land trafen.\n\n===\n\nDer Hintergrund dieser Dringlichkeit reicht bis in die vergangene Woche zurück und beschäftigte auch am Wochenende weiter die Branche. Laut Axios-Recherchen diskutieren US-Sicherheitsbehörden und die führenden KI-Labore intern über eine sogenannte sanfte Verstaatlichung der Spitzenforschung. Im Gespräch sind unter anderem die Einstufung fortgeschrittener KI-Forschung als Staatsgeheimnis, die Entsendung von Sicherheitspersonal direkt in die Unternehmen sowie eine verpflichtende behördliche Freigabe, bevor besonders leistungsfähige Modelle veröffentlicht werden. Ein Knackpunkt dabei: Viele Spitzenforscher der Branche kämen wegen ausländischer Staatsbürgerschaft gar nicht für die nötigen Sicherheitsfreigaben infrage. Die Debatte zeigt, wie sehr sich das Verhältnis zwischen Washington und dem Silicon Valley seit dem jüngsten Nvidia-Spionagefall verschärft hat.\n\n===\n\nParallel dazu hat OpenAI am Freitag sein neues Spitzenmodell GPT-6.3 Astra veröffentlicht, das über das Wochenende für Gesprächsstoff sorgte. Das Modell kann laut Unternehmensangaben mehr als 24 Stunden autonom an einer einzigen Aufgabe arbeiten, verarbeitet Audio und Video direkt ohne Umweg über Transkripte, und OpenAI verdreifacht die Nutzungslimits für Plus-, Pro- und Business-Abonnenten bei unveränderten Preisen. CEO Sam Altman räumte bei der Vorstellung offen ein, dass der Vorgänger GPT-6.2 Astra bei vielen Nutzern auf Kritik gestoßen war, und sprach von gezielten Verbesserungen bei Programmierung und visueller Gestaltung. OpenAI stufte das neue Modell beim Cybersicherheitsrisiko erneut als kritisch ein, auf demselben Niveau wie den Vorgänger, und betonte gleichzeitig, man arbeite mit Kryptografie-Forschern zusammen, da leistungsfähigere Modelle zunehmend in der Lage seien, Verschlüsselungssysteme anzugreifen.\n\n===\n\nFür eine ungewöhnliche Geschichte sorgte am Wochenende ein Bericht der BBC aus Jerusalem. Ein 60-jähriger Mann hatte ChatGPT eigentlich nur um Hilfe bei einem Computerproblem gebeten. Als seine Nachrichten plötzlich wirr und zusammenhanglos wurden, erkannte der Chatbot das Muster, wies ihn auf eine mögliche neurologische Episode hin und riet ihm dringend, den Notruf zu wählen. Ärzte im Shaare-Zedek-Krankenhaus diagnostizierten anschließend eine vorübergehende Durchblutungsstörung des Gehirns, umgangssprachlich auch Mini-Schlaganfall genannt. Nach Einschätzung der behandelnden Neurologin ist es der erste dokumentierte Fall, in dem ein Chatbot außerhalb eines medizinischen Kontexts ein gesundheitliches Problem erkannt hat. Mediziner warnen gleichzeitig davor, aus diesem Einzelfall falsche Schlüsse zu ziehen, denn ChatGPT ist weder für Diagnosen zugelassen noch zuverlässig darin, Notfälle zu erkennen.\n\n===\n\nZusammengefasst zeigt das Wochenende, wie eng Sicherheits-, Regulierungs- und Produktfragen rund um künstliche Intelligenz inzwischen verwoben sind. Während in Miami Staatschefs Antworten auf KI-gestützte Cyberkriminalität einfordern, wird in Washington zugleich über direkteren staatlichen Zugriff auf die Technologie nachgedacht, und die Modelle selbst werden gleichzeitig leistungsfähiger und unberechenbarer. Diese Woche dürfte zeigen, ob aus den Ankündigungen von Miami konkrete Vereinbarungen werden und wie die Debatte um eine sanfte Verstaatlichung in Washington weitergeht. Wir bleiben für dich dran. Das war dein KI Daily-Briefing für den 14. Dezember. Einen guten Start in die Woche."
+}
