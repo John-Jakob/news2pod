@@ -1,0 +1,52 @@
+{
+  "title": "KI Daily – 16. Dezember 2026: Skydive, Regulierungsdruck, Krypto-Pause",
+  "teaser": "OpenAI startet mit Skydive ein sprachgesteuertes Computersteuerungs-Tool und wirbt gleichzeitig in Washington für eine neue KI-Aufsichtsbehörde. Microsofts Brad Smith fordert Kongress-Gesetze, während Anthropic und OpenAI ihre Kryptografie-Forschung pausieren.",
+  "pubDate": "2026-12-16T06:00:00+01:00",
+  "duration_seconds": 355,
+  "size_bytes": 2842165,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-16/2026-12-16.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 70130,
+    "output_tokens": 4800
+  },
+  "sources": [
+    {
+      "headline": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+      "source": "apnews.com",
+      "url": "https://mymotherlode.com/news/national/us-government/11391589/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech.html",
+      "published": "2026-12-15"
+    },
+    {
+      "headline": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published": "2026-12-14"
+    },
+    {
+      "headline": "Microsoft president calls for regulating advanced AI like nuclear technology",
+      "source": "nbcnews.com",
+      "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
+      "published": "2026-12-14/15"
+    },
+    {
+      "headline": "Cloudflare signs seven-year AI computing deal worth over $8.6 billion / CoreWeave closes $4.3 billion chip-backed loan",
+      "source": "ft.com / bloomberg.com (via AI Affairs briefing)",
+      "url": "https://www.aiaffairs.com/audio/2026-12-15/",
+      "published": "2026-12-15"
+    },
+    {
+      "headline": "NSA reportedly told OpenAI and Anthropic to pause cryptography research after encryption weakness disclosure",
+      "source": "Reuters/Politico-sourced reporting",
+      "url": "https://cryptonews.net/news/security/33900684/",
+      "published": "2026-12-15"
+    },
+    {
+      "headline": "AI-assisted hacks hit NASA and dozens of US agencies",
+      "source": "reuters.com",
+      "url": "https://ai.info/daily/2026-12-15",
+      "published": "2026-12-15"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Wednesday, 16. December 2026.\n\n===\n\nWir beginnen mit OpenAI, und zwar gleich mit zwei Schlagzeilen auf einmal. Zum einen hat das Unternehmen ein neues Werkzeug namens Skydive vorgestellt. Es erlaubt Nutzern der ChatGPT-Desktop-App auf dem Mac, ihren Computer per Sprache oder Text zu steuern. Laut OpenAI selbst ist Skydive die bislang schnellste Art, wie eine KI einen Computer bedienen kann. In internen Tests war die Reaktionszeit beim Standardtempo siebzehnmal schneller als bei der bisherigen Computer-Use-Funktion, im schnellsten Modus sogar sechsundzwanzigmal schneller, was laut OpenAI bis zu dreihundert Mausklicks pro Minute ermöglicht. Zum Start ist Skydive auf macOS beschränkt, eine Windows-Version soll folgen. Parallel dazu waren Sam Altman und Greg Brockman in Washington unterwegs, um für eine neue US-Bundesbehörde zur Regulierung von künstlicher Intelligenz zu werben. Wie die Nachrichtenagentur AP berichtet, trafen sich die beiden Führungskräfte mit Kongressabgeordneten und Vertretern der Trump-Regierung, nachdem sie zuvor beim G20-Gipfel in Florida ähnliche Gespräche geführt hatten. Die geplante Behörde soll eng mit einer vergleichbaren internationalen Institution zusammenarbeiten, gleichzeitig aber die technologische Führungsrolle der USA sichern.\n\n===\n\nAuch bei Microsoft gibt es deutliche regulatorische Töne. Konzernpräsident Brad Smith hat in dieser Woche öffentlich erklärt, künstliche Intelligenz entgleite zunehmend der menschlichen Kontrolle. Er fordert den neu zusammengetretenen, demokratisch geführten Kongress auf, noch in der ersten Hälfte des Jahres 2027 ein umfassendes KI-Sicherheitsgesetz zu verabschieden. Dazu gehört laut Microsofts Fünf-Punkte-Plan unter anderem eine verpflichtende staatliche Sicherheitsprüfung besonders leistungsfähiger Modelle, mit der Befugnis für Regulierungsbehörden, deren Veröffentlichung notfalls zu blockieren. Smith verglich die nötige Regulierung mit den Sicherheitsauflagen für Atomtechnologie und warnte, Cyberangriffe mithilfe von KI könnten kritische Infrastruktur wie Stromnetze oder Lebensmittelversorgung gefährden. Bemerkenswert ist der Zeitpunkt: Nur wenige Tage zuvor hatten Anthropic, OpenAI und Google DeepMind am selben Tag öffentlich für strengere Grenzen für ihre eigene Branche plädiert, ein in dieser Geschlossenheit seltener Vorgang.\n\n===\n\nIm Hintergrund dieser Debatte steht eine brisante Entwicklung rund um Verschlüsselungstechnologie. Mehrere Berichte deuten darauf hin, dass die US-amerikanische Sicherheitsbehörde NSA OpenAI und Anthropic aufgefordert hat, ihre Forschung zu mathematischen Schwachstellen in weitverbreiteten Verschlüsselungsstandards vorerst einzustellen. Hintergrund ist, dass unveröffentlichte KI-Modelle der beiden Firmen offenbar neue Angriffswege gegen gängige Kryptografie-Verfahren entdeckt hatten. OpenAI und Anthropic hatten diese Erkenntnisse zuvor gemeinsam bestätigt, betonten aber, es bestehe keine unmittelbare Gefahr für die öffentliche Sicherheit. Beide Unternehmen wollen ihre Umstellung auf quantensichere Kryptografie nun beschleunigen und peilen dafür die erste Jahreshälfte 2027 an.\n\n===\n\nAuf der Infrastrukturseite setzt sich der milliardenschwere Ausbau der KI-Rechenzentren fort. Laut Berichten hat Cloudflare einen siebenjährigen Computing-Deal mit einem nicht namentlich genannten US-amerikanischen KI-Unternehmen abgeschlossen, der mehr als achteinhalb Milliarden Dollar umfasst, davon allein knapp acht Milliarden für CPU-Infrastruktur. Es ist das erste Mal, dass Cloudflare Hardware exklusiv für einen einzigen Kunden reserviert. Parallel dazu hat CoreWeave einen Kredit über vier Komma drei Milliarden Dollar abgeschlossen, besichert durch Nvidia-Chips, die im Rahmen eines Meta-Auftrags genutzt werden. Beobachter weisen zunehmend darauf hin, dass der Gesamtwert chipbesicherter KI-Kredite inzwischen die Marke von zweihundert Milliarden Dollar überschritten hat, was Ratingagenturen wie Fitch bereits vor möglichen Ausfallrisiken warnen lässt, sollte der Wert dieser Chips sinken.\n\n===\n\nSchließlich ein Sicherheitsthema, das zeigt, wie zweischneidig der aktuelle KI-Fortschritt ist. Nach Berichten von Reuters wurden in den vergangenen Tagen die NASA und mehrere Dutzend weitere US-Bundesbehörden Ziel KI-gestützter Hackerangriffe. Solche Vorfälle untermauern die Warnungen, die sowohl von Microsoft als auch von den großen KI-Laboren selbst kommen, dass die Angriffsfähigkeiten durch künstliche Intelligenz derzeit schneller wachsen als die entsprechenden Verteidigungsmaßnahmen.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Die kommenden Tage dürften weiter im Zeichen der Regulierungsdebatte in Washington stehen, während gleichzeitig neue Produkte wie Skydive zeigen, wie schnell sich die praktischen Fähigkeiten dieser Systeme weiterentwickeln. Wir bleiben für dich dran. Bis morgen."
+}

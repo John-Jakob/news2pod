@@ -19,6 +19,35 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 16. Dezember 2026: Skydive, Regulierungsdruck, Krypto-Pause</title>
+      <description><![CDATA[<p>OpenAI startet mit Skydive ein sprachgesteuertes Computersteuerungs-Tool und wirbt gleichzeitig in Washington für eine neue KI-Aufsichtsbehörde. Microsofts Brad Smith fordert Kongress-Gesetze, während Anthropic und OpenAI ihre Kryptografie-Forschung pausieren.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://mymotherlode.com/news/national/us-government/11391589/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech.html">OpenAI's leaders are pushing for a new federal agency to regulate AI tech</a> <em>(apnews.com)</em></li>
+<li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI's Skydive offers high-speed voice-controlled computer use</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498">Microsoft president calls for regulating advanced AI like nuclear technology</a> <em>(nbcnews.com)</em></li>
+<li><a href="https://www.aiaffairs.com/audio/2026-12-15/">Cloudflare signs seven-year AI computing deal worth over $8.6 billion / CoreWeave closes $4.3 billion chip-backed loan</a> <em>(ft.com / bloomberg.com (via AI Affairs briefing))</em></li>
+<li><a href="https://cryptonews.net/news/security/33900684/">NSA reportedly told OpenAI and Anthropic to pause cryptography research after encryption weakness disclosure</a> <em>(Reuters/Politico-sourced reporting)</em></li>
+<li><a href="https://ai.info/daily/2026-12-15">AI-assisted hacks hit NASA and dozens of US agencies</a> <em>(reuters.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>OpenAI startet mit Skydive ein sprachgesteuertes Computersteuerungs-Tool und wirbt gleichzeitig in Washington für eine neue KI-Aufsichtsbehörde. Microsofts Brad Smith fordert Kongress-Gesetze, während Anthropic und OpenAI ihre Kryptografie-Forschung pausieren.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://mymotherlode.com/news/national/us-government/11391589/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech.html">OpenAI's leaders are pushing for a new federal agency to regulate AI tech</a> <em>(apnews.com)</em></li>
+<li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI's Skydive offers high-speed voice-controlled computer use</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498">Microsoft president calls for regulating advanced AI like nuclear technology</a> <em>(nbcnews.com)</em></li>
+<li><a href="https://www.aiaffairs.com/audio/2026-12-15/">Cloudflare signs seven-year AI computing deal worth over $8.6 billion / CoreWeave closes $4.3 billion chip-backed loan</a> <em>(ft.com / bloomberg.com (via AI Affairs briefing))</em></li>
+<li><a href="https://cryptonews.net/news/security/33900684/">NSA reportedly told OpenAI and Anthropic to pause cryptography research after encryption weakness disclosure</a> <em>(Reuters/Politico-sourced reporting)</em></li>
+<li><a href="https://ai.info/daily/2026-12-15">AI-assisted hacks hit NASA and dozens of US agencies</a> <em>(reuters.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>OpenAI startet mit Skydive ein sprachgesteuertes Computersteuerungs-Tool und wirbt gleichzeitig in Washington für eine neue KI-Aufsichtsbehörde. Microsofts Brad Smith fordert Kongress-Gesetze, während Anthropic und OpenAI ihre Kryptografie-Forschung pausieren.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-16</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-16/2026-12-16.mp3" length="2842165" type="audio/mpeg"/>
+      <itunes:duration>5:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 15. Dezember 2026: Selbstverbesserung, Anthropic-Lockup, Cloudflare-Milliardendeal</title>
       <description><![CDATA[<p>OpenAI zieht eine rote Linie bei selbstverbessernder KI, während DeepSeek genau dorthin steuert. Außerdem: Anthropics erster großer Börsentest und ein mysteriöser Acht-Milliarden-Dollar-Deal von Cloudflare.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -911,39 +940,6 @@
       <guid isPermaLink="false">ai-2026-11-12</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-12/2026-11-12.mp3" length="2867452" type="audio/mpeg"/>
       <itunes:duration>5:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 11. November 2026: Anthropic-IPO fixiert, Nvidia-Krise, Grok 4.8</title>
-      <description><![CDATA[<p>Anthropic nennt Preisspanne und Termin für den Börsengang, während Nvidia unter dem Huang-Skandal weiter leidet. Außerdem: xAI kämpft mit Grok, und Brüssel macht Tempo bei den KI-Bußgeldregeln.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/10/nvidia-nvda-jensen-huang-affair-chinese-spy.html">Nvidia sells off for second day in fallout from Jensen Huang's affair with alleged spy</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.marketscreener.com/news/tsmc-to-invest-up-to-1-billion-in-anthropic-openai-ce785edadf8af724">TSMC to invest up to $1 billion in Anthropic, OpenAI</a> <em>(reuters.com (via marketscreener.com))</em></li>
-<li><a href="https://cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html">Anthropic sets IPO price range of $70 to $78, looks to start trading Nov. 19</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.anthropic.com/news/roadshow-launch">Anthropic launches roadshow for proposed initial public offering</a> <em>(anthropic.com)</em></li>
-<li><a href="https://fourweekmba.com/ai-grok-4-8-in-rl-after-a-57-day-wait-as-xai-dumps-jax-for-cpp">Grok 4.8 in RL After a 57-Day Wait as xAI Dumps JAX for C++</a> <em>(fourweekmba.com)</em></li>
-<li><a href="https://beincrypto.com/elon-musk-claude-opus-grok-comparison/">Is Grok Losing the AI Race? Elon Musk Says Claude is Better 'For Now'</a> <em>(beincrypto.com)</em></li>
-<li><a href="https://www.ad-hoc-news.de/wissenschaft/eu-ki-bussgelder-kommission-schliesst-konsultation-zu-verfahrensregeln-ab/70485011">EU-KI-Bußgelder: Kommission schließt Konsultation zu Verfahrensregeln ab</a> <em>(ad-hoc-news.de)</em></li>
-<li><a href="https://mezha.net/eng/news/mezha-43aaed4810007cc23f8fa664_grok_build_exposed">Grok Build exposed confidential data, including SpaceXSI material</a> <em>(mezha.net)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Anthropic nennt Preisspanne und Termin für den Börsengang, während Nvidia unter dem Huang-Skandal weiter leidet. Außerdem: xAI kämpft mit Grok, und Brüssel macht Tempo bei den KI-Bußgeldregeln.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/10/nvidia-nvda-jensen-huang-affair-chinese-spy.html">Nvidia sells off for second day in fallout from Jensen Huang's affair with alleged spy</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.marketscreener.com/news/tsmc-to-invest-up-to-1-billion-in-anthropic-openai-ce785edadf8af724">TSMC to invest up to $1 billion in Anthropic, OpenAI</a> <em>(reuters.com (via marketscreener.com))</em></li>
-<li><a href="https://cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html">Anthropic sets IPO price range of $70 to $78, looks to start trading Nov. 19</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.anthropic.com/news/roadshow-launch">Anthropic launches roadshow for proposed initial public offering</a> <em>(anthropic.com)</em></li>
-<li><a href="https://fourweekmba.com/ai-grok-4-8-in-rl-after-a-57-day-wait-as-xai-dumps-jax-for-cpp">Grok 4.8 in RL After a 57-Day Wait as xAI Dumps JAX for C++</a> <em>(fourweekmba.com)</em></li>
-<li><a href="https://beincrypto.com/elon-musk-claude-opus-grok-comparison/">Is Grok Losing the AI Race? Elon Musk Says Claude is Better 'For Now'</a> <em>(beincrypto.com)</em></li>
-<li><a href="https://www.ad-hoc-news.de/wissenschaft/eu-ki-bussgelder-kommission-schliesst-konsultation-zu-verfahrensregeln-ab/70485011">EU-KI-Bußgelder: Kommission schließt Konsultation zu Verfahrensregeln ab</a> <em>(ad-hoc-news.de)</em></li>
-<li><a href="https://mezha.net/eng/news/mezha-43aaed4810007cc23f8fa664_grok_build_exposed">Grok Build exposed confidential data, including SpaceXSI material</a> <em>(mezha.net)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Anthropic nennt Preisspanne und Termin für den Börsengang, während Nvidia unter dem Huang-Skandal weiter leidet. Außerdem: xAI kämpft mit Grok, und Brüssel macht Tempo bei den KI-Bußgeldregeln.</itunes:summary>
-      <pubDate>Wed, 11 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-11</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-11/2026-11-11.mp3" length="2685430" type="audio/mpeg"/>
-      <itunes:duration>5:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
