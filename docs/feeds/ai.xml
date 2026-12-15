@@ -19,6 +19,37 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 15. Dezember 2026: Selbstverbesserung, Anthropic-Lockup, Cloudflare-Milliardendeal</title>
+      <description><![CDATA[<p>OpenAI zieht eine rote Linie bei selbstverbessernder KI, während DeepSeek genau dorthin steuert. Außerdem: Anthropics erster großer Börsentest und ein mysteriöser Acht-Milliarden-Dollar-Deal von Cloudflare.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5">OpenAI Commits Against Full Recursive Self-Improvement, Pledges to Keep AI Research Under Human Direction</a> <em>(letsdatascience.com)</em></li>
+<li><a href="https://theindependentai.com/news/2026-12-15">DeepSeek ships V4.1-Flash with stronger agentic capabilities, says it is building towards recursive self-improvement</a> <em>(theindependentai.com / newsference.com)</em></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company</a> <em>(sec.gov (Cloudflare 8-K))</em></li>
+<li><a href="https://www.aiaffairs.com/corporate/cloudflare-seven-year-ai-computing-deal-8-6-billion/">Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab</a> <em>(bloomberg.com (via aggregation))</em></li>
+<li><a href="https://goremy.ai/blog/articles/anthropic-stock-unlock-lockup-expiry">Anthropic's $37B Lockup Expiry: up to 303 million shares become sellable</a> <em>(goremy.ai)</em></li>
+<li><a href="https://i10x.ai/news/anthropic-lock-up-expiration-december-15-303-million-shares-schedule">Anthropic Lock-Up Expiration: 303 Million Shares Free to Sell From December 15</a> <em>(i10x.ai)</em></li>
+<li><a href="https://daily.rclabs.in/day/2026-12-15">Google releases new Gemini agent, major Gemini Live upgrade</a> <em>(daily.rclabs.in)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>OpenAI zieht eine rote Linie bei selbstverbessernder KI, während DeepSeek genau dorthin steuert. Außerdem: Anthropics erster großer Börsentest und ein mysteriöser Acht-Milliarden-Dollar-Deal von Cloudflare.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5">OpenAI Commits Against Full Recursive Self-Improvement, Pledges to Keep AI Research Under Human Direction</a> <em>(letsdatascience.com)</em></li>
+<li><a href="https://theindependentai.com/news/2026-12-15">DeepSeek ships V4.1-Flash with stronger agentic capabilities, says it is building towards recursive self-improvement</a> <em>(theindependentai.com / newsference.com)</em></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company</a> <em>(sec.gov (Cloudflare 8-K))</em></li>
+<li><a href="https://www.aiaffairs.com/corporate/cloudflare-seven-year-ai-computing-deal-8-6-billion/">Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab</a> <em>(bloomberg.com (via aggregation))</em></li>
+<li><a href="https://goremy.ai/blog/articles/anthropic-stock-unlock-lockup-expiry">Anthropic's $37B Lockup Expiry: up to 303 million shares become sellable</a> <em>(goremy.ai)</em></li>
+<li><a href="https://i10x.ai/news/anthropic-lock-up-expiration-december-15-303-million-shares-schedule">Anthropic Lock-Up Expiration: 303 Million Shares Free to Sell From December 15</a> <em>(i10x.ai)</em></li>
+<li><a href="https://daily.rclabs.in/day/2026-12-15">Google releases new Gemini agent, major Gemini Live upgrade</a> <em>(daily.rclabs.in)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>OpenAI zieht eine rote Linie bei selbstverbessernder KI, während DeepSeek genau dorthin steuert. Außerdem: Anthropics erster großer Börsentest und ein mysteriöser Acht-Milliarden-Dollar-Deal von Cloudflare.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-15</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-15/2026-12-15.mp3" length="2820640" type="audio/mpeg"/>
+      <itunes:duration>5:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 14. Dezember 2026: G20 drängt KI-Chefs, Nationalisierungs-Debatte, Astra</title>
       <description><![CDATA[<p>Der Wochenend-Rückblick: Beim G20-Gipfel in Miami stellen Staats- und Regierungschefs die KI-Konzerne wegen Cyberattacken zur Rede, in Washington wird über eine "sanfte Verstaatlichung" der Branche diskutiert, und ChatGPT erkennt in einem Support-Chat einen Schlaganfall.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -913,39 +944,6 @@
       <guid isPermaLink="false">ai-2026-11-11</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-11/2026-11-11.mp3" length="2685430" type="audio/mpeg"/>
       <itunes:duration>5:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 10. November 2026: Nvidia-Skandal, Anthropic-IPO wackelt, neue Claude-Modelle</title>
-      <description><![CDATA[<p>Jensen Huang gerät nach einer Spionage-Affäre unter Druck, Anthropics Mega-IPO sorgt mit widersprüchlichen Zahlen für Verwirrung, und Anthropic bringt gleich zwei neue Modelle sowie einen milliardenschweren Energiedeal auf den Weg.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.washingtonpost.com/technology/2026/11/09/what-know-about-nvidia-scandal-ceo-jensen-huang/">Nvidia board opens independent investigation into CEO Jensen Huang after alleged Chinese spy affair</a> <em>(washingtonpost.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html">Nvidia CEO Jensen Huang faces mounting pressure over alleged Chinese spy ties</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-10/anthropic-seeks-to-raise-69-3-billion-via-its-ipo-reuters-says">Anthropic sends bankers IPO filing showing up to $69,3 Milliarden raise, then retracts pricing as inaccurate</a> <em>(bloomberg.com)</em></li>
-<li><a href="https://investinglive.com/stocks/anthropic-lines-up-26-billion-from-nvidia-google-others-as-ipo-priced-at-70-to-80/">Anthropic lines up $26 Milliarden von Nvidia, Google, Microsoft und anderen für IPO</a> <em>(investinglive.com)</em></li>
-<li><a href="https://gizmodo.com/anthropics-says-its-new-ai-model-can-solve-black-hole-mysteries-what-could-go-wrong-2000837274">Anthropic veröffentlicht Claude Fable 5.2 und Mythos 5.2</a> <em>(gizmodo.com)</em></li>
-<li><a href="https://www.theneurondaily.com/p/anthropic-s-ai-cracks-a-puzzle">Anthropic kauft Gasgeneratoren im Wert von 3,4 Milliarden Dollar für Rechenzentren</a> <em>(theneurondaily.com)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Google-Support-Dokumente zeigen, dass Gemini private Gmail- und Drive-Daten für menschliche Prüfer erschließt</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://www.abc.net.au/news/2026-11-10/asx-markets-business-live-news-november-10-2026/107363300">Demokraten im US-Repräsentantenhaus fordern Exportstopp für KI-Chips nach China</a> <em>(abc.net.au)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Jensen Huang gerät nach einer Spionage-Affäre unter Druck, Anthropics Mega-IPO sorgt mit widersprüchlichen Zahlen für Verwirrung, und Anthropic bringt gleich zwei neue Modelle sowie einen milliardenschweren Energiedeal auf den Weg.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.washingtonpost.com/technology/2026/11/09/what-know-about-nvidia-scandal-ceo-jensen-huang/">Nvidia board opens independent investigation into CEO Jensen Huang after alleged Chinese spy affair</a> <em>(washingtonpost.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html">Nvidia CEO Jensen Huang faces mounting pressure over alleged Chinese spy ties</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-10/anthropic-seeks-to-raise-69-3-billion-via-its-ipo-reuters-says">Anthropic sends bankers IPO filing showing up to $69,3 Milliarden raise, then retracts pricing as inaccurate</a> <em>(bloomberg.com)</em></li>
-<li><a href="https://investinglive.com/stocks/anthropic-lines-up-26-billion-from-nvidia-google-others-as-ipo-priced-at-70-to-80/">Anthropic lines up $26 Milliarden von Nvidia, Google, Microsoft und anderen für IPO</a> <em>(investinglive.com)</em></li>
-<li><a href="https://gizmodo.com/anthropics-says-its-new-ai-model-can-solve-black-hole-mysteries-what-could-go-wrong-2000837274">Anthropic veröffentlicht Claude Fable 5.2 und Mythos 5.2</a> <em>(gizmodo.com)</em></li>
-<li><a href="https://www.theneurondaily.com/p/anthropic-s-ai-cracks-a-puzzle">Anthropic kauft Gasgeneratoren im Wert von 3,4 Milliarden Dollar für Rechenzentren</a> <em>(theneurondaily.com)</em></li>
-<li><a href="https://aiweekly.co/ai-news-today">Google-Support-Dokumente zeigen, dass Gemini private Gmail- und Drive-Daten für menschliche Prüfer erschließt</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://www.abc.net.au/news/2026-11-10/asx-markets-business-live-news-november-10-2026/107363300">Demokraten im US-Repräsentantenhaus fordern Exportstopp für KI-Chips nach China</a> <em>(abc.net.au)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Jensen Huang gerät nach einer Spionage-Affäre unter Druck, Anthropics Mega-IPO sorgt mit widersprüchlichen Zahlen für Verwirrung, und Anthropic bringt gleich zwei neue Modelle sowie einen milliardenschweren Energiedeal auf den Weg.</itunes:summary>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-10</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-10/2026-11-10.mp3" length="3052189" type="audio/mpeg"/>
-      <itunes:duration>6:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

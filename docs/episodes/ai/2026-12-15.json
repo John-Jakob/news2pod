@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 15. Dezember 2026: Selbstverbesserung, Anthropic-Lockup, Cloudflare-Milliardendeal",
+  "teaser": "OpenAI zieht eine rote Linie bei selbstverbessernder KI, während DeepSeek genau dorthin steuert. Außerdem: Anthropics erster großer Börsentest und ein mysteriöser Acht-Milliarden-Dollar-Deal von Cloudflare.",
+  "pubDate": "2026-12-15T06:00:00+01:00",
+  "duration_seconds": 352,
+  "size_bytes": 2820640,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-15/2026-12-15.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 120177,
+    "output_tokens": 5031
+  },
+  "sources": [
+    {
+      "headline": "OpenAI Commits Against Full Recursive Self-Improvement, Pledges to Keep AI Research Under Human Direction",
+      "source": "letsdatascience.com",
+      "url": "https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5",
+      "published": "2026-12-14"
+    },
+    {
+      "headline": "DeepSeek ships V4.1-Flash with stronger agentic capabilities, says it is building towards recursive self-improvement",
+      "source": "theindependentai.com / newsference.com",
+      "url": "https://theindependentai.com/news/2026-12-15",
+      "published": "2026-12-15"
+    },
+    {
+      "headline": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+      "source": "sec.gov (Cloudflare 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+      "published": "2026-12-14"
+    },
+    {
+      "headline": "Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab",
+      "source": "bloomberg.com (via aggregation)",
+      "url": "https://www.aiaffairs.com/corporate/cloudflare-seven-year-ai-computing-deal-8-6-billion/",
+      "published": "2026-12-14"
+    },
+    {
+      "headline": "Anthropic's $37B Lockup Expiry: up to 303 million shares become sellable",
+      "source": "goremy.ai",
+      "url": "https://goremy.ai/blog/articles/anthropic-stock-unlock-lockup-expiry",
+      "published": "2026-12-14/15"
+    },
+    {
+      "headline": "Anthropic Lock-Up Expiration: 303 Million Shares Free to Sell From December 15",
+      "source": "i10x.ai",
+      "url": "https://i10x.ai/news/anthropic-lock-up-expiration-december-15-303-million-shares-schedule",
+      "published": "2026-12-14"
+    },
+    {
+      "headline": "Google releases new Gemini agent, major Gemini Live upgrade",
+      "source": "daily.rclabs.in",
+      "url": "https://daily.rclabs.in/day/2026-12-15",
+      "published": "2026-12-15"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Dienstag, 15. Dezember 2026.\n\nWir starten heute mit einem bemerkenswerten Kontrast zwischen den beiden derzeit meistbeachteten KI-Laboren der Welt. OpenAI hat gestern in einem Blogbeitrag erklärt, dass man keine vollständig selbstverbessernde KI anstrebt. \nOpenAI veröffentlichte am 14. Dezember 2026 einen Beitrag, in dem erklärt wird, dass das Unternehmen keine vollständige rekursive Selbstverbesserung verfolgt und die KI-Forschung unter menschlicher Kontrolle halten will.\n Konkret heißt es im Beitrag, man wolle sicherstellen, dass Forschende den Fortschritt nachvollziehen und bewusste Entscheidungen über neue Fähigkeiten treffen können, \nselbst wenn das den Fortschritt verlangsamt.\n Interessant ist dabei auch ein Detail am Rande: \nOpenAI erklärte, dass die Benennung eines internen Teams als 'RSI' Verwirrung darüber gestiftet habe, ob KI-Systeme ihre Nachfolger ganz ohne menschliche Aufsicht bauen würden.\n Das Team wurde entsprechend umbenannt.\n\nFast zeitgleich schlug der chinesische Anbieter DeepSeek einen komplett anderen Ton an. Mit der Veröffentlichung seines neuen Modells V4.1-Flash erklärte das Unternehmen, \nman arbeite aktiv auf rekursive Selbstverbesserung hin, und zeigte interne Benchmarks zum Aufbau von Trainingsinfrastruktur und zum Schreiben von Chip-Code.\n Das neue Modell selbst wurde \nals offene Gewichte unter MIT-Lizenz veröffentlicht, live in App und API, mit schnelleren Agenten-Durchläufen durch parallele Tool-Aufrufe und stärkerer Computer-Nutzung, trainiert sowohl auf Nvidia- als auch auf Huawei-Ascend-Chips.\n Unabhängige Einschätzungen bremsen den Hype allerdings etwas: \nDeepSeek selbst räumt eine Lücke zu den führenden proprietären Modellen ein, die eigene Grafik zeigt Claude Opus 5.5 im Terminal-Bench-Test vorn, und ein wirklich lokaler Betrieb erfordert ernsthafte Hardware.\n Die Botschaft des Tages ist damit klar: Während die US-Industrie öffentlich über Selbstbeschränkung spricht, positioniert sich China genau gegenteilig.\n\n===\n\nZweites großes Thema ist ein handfester Markttest für die KI-Branche. Anthropic, erst seit November an der Börse, erlebt heute seine erste große Aktiensperrfrist-Freigabe. \nBis zu 303 Millionen Anthropic-Aktien werden ab Dienstag, dem 15. Dezember 2026, laut dem endgültigen Prospekt des Unternehmens verkaufsfähig.\n Das ist kein Pappenstiel: \nDie freigegebenen Aktien sind nach dem Schlusskurs vom Freitag fast 37 Milliarden Dollar wert.\n Entsprechend nervös reagierte der Markt bereits im Vorfeld. \nAnthropics Aktie schwankte bereits am Montag, dem 14. Dezember, vor der ersten großen Freigabe nach dem Börsengang. Die Aktien fielen im vorbörslichen Handel um rund vier Prozent, erholten sich dann aber und stiegen wieder.\n Für Beobachter ist das ein erster echter Stresstest dafür, wie der Markt die aktuellen, sehr hohen Bewertungen von KI-Unternehmen tatsächlich einschätzt, sobald größere Insider-Verkäufe möglich werden.\n\n===\n\nDrittens ein überraschender Deal aus der Infrastruktur-Ecke der Branche. Cloudflare hat einen milliardenschweren, mehrjährigen Vertrag mit einem nicht genannten amerikanischen KI-Unternehmen unterzeichnet. Laut einer offiziellen Mitteilung \ngab Cloudflare am 14. Dezember 2026 bekannt, dass es eine Siebenjahresvereinbarung über mehr als 8,6 Milliarden Dollar mit einem führenden US-amerikanischen KI-Unternehmen eingeht. Der Deal besteht aus einem Vertrag über 7,9 Milliarden Dollar für CPU-Rechenzentren-Infrastruktur sowie einer Erweiterung in Form von über 750 Millionen Dollar für Cloud-Dienste.\n Bemerkenswert ist dabei die Begründung: \nCloudflare schätzt, dass KI-Agenten innerhalb der nächsten fünf Jahre die Menschen im Internet im Verhältnis 1000 zu 1 zahlenmäßig übertreffen werden, weshalb ein massiver Bedarf an CPUs zur Steuerung agentischer Arbeitsabläufe bestehe.\n Laut Bloomberg handelt es sich dabei \num die erste Vereinbarung von Cloudflare, bei der Hardware-Kapazität exklusiv einem einzigen Kunden zugeteilt wird.\n Wer dieser Kunde ist, bleibt bislang geheim, doch der Vertrag zeigt, wie sehr sich der Wettlauf um Recheninfrastruktur inzwischen auch jenseits der großen drei Cloud-Anbieter abspielt.\n\n===\n\nZum Abschluss noch ein kurzer Blick auf Google. Der Konzern hat ein weiteres großes Update für seinen Gemini-Agenten und den Live-Modus ausgerollt und baut damit seine Agenten-Strategie, die bereits vergangene Woche mit der globalen Expansion begonnen hatte, konsequent weiter aus. Zusammen mit der heutigen Kontroverse um selbstverbessernde KI und dem Marktstress bei Anthropic zeigt sich: die Branche bewegt sich gleichzeitig an drei Fronten, technologisch, regulatorisch und finanziell.\n\nDas war dein KI Daily-Briefing für heute. Wir behalten vor allem im Blick, wie sich die Anthropic-Aktie nach der Freigabe der Sperrfrist entwickelt und ob weitere Details zum mysteriösen Cloudflare-Kunden auftauchen. Bis morgen."
+}
