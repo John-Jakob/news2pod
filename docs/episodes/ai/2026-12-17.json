@@ -1,0 +1,64 @@
+{
+  "title": "KI Daily – 17. Dezember 2026: Klagewelle, Milliarden-Strafe, Gemini Titanium",
+  "teaser": "Vier US-Bundesstaaten verklagen die größten KI-Konzerne wegen \"ultragefährlicher\" Technologie, Google zahlt eine Rekordstrafe wegen Gemini bei Kindern, und DeepMind stellt ein neues Cyberabwehr-Modell vor. Außerdem: OpenAI denkt über einen Börsengang nach, und eine Studie stellt die Produktivitätsversprechen von KI-Codierwerkzeugen infrage.",
+  "pubDate": "2026-12-17T06:00:00+01:00",
+  "duration_seconds": 390,
+  "size_bytes": 3121780,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-17/2026-12-17.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 67979,
+    "output_tokens": 4197
+  },
+  "sources": [
+    {
+      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "bbc.com",
+      "url": "https://www.myjoyonline.com/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai/",
+      "published": "2026-12-16"
+    },
+    {
+      "headline": "4 US states sue American, Chinese giants, seek to stop high-risk AI",
+      "source": "reuters.com (via dailysabah.com)",
+      "url": "https://www.dailysabah.com/business/tech/4-us-states-sue-american-chinese-giants-seek-to-stop-high-risk-ai",
+      "published": "2026-12-16/17"
+    },
+    {
+      "headline": "Google Will Pay $1 Billion To Settle With FTC In Children's Privacy Suit",
+      "source": "deadline.com",
+      "url": "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/",
+      "published": "2026-12-16/17"
+    },
+    {
+      "headline": "Google reaches $1 billion settlement with FTC, will let schools opt out of AI features",
+      "source": "thehill.com",
+      "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+      "published": "2026-12-16/17"
+    },
+    {
+      "headline": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race",
+      "source": "stocktwits.com",
+      "url": "https://stocktwits.com/news-articles/markets/equity/google-rolls-out-gemini-titanium-amid-intensifying-ai-cybersecurity-race/cNdGinfRaTs",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "Replit acquires Cline, an open-source AI coding agent",
+      "source": "dailyai.report",
+      "url": "https://dailyai.report/archive/2026-12-17",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "OpenAI executives have discussed filing for an IPO as early as late February",
+      "source": "theinformation.com (via worldattention.com)",
+      "url": "https://worldattention.com/daily-briefing/2026-12-17",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "METR study finds AI coding tools slow expert developers 19%",
+      "source": "dailyai.report",
+      "url": "https://dailyai.report/archive/2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Donnerstag, 17. Dezember 2026.\n\nWir beginnen heute mit einer handfesten rechtlichen Eskalation. Vier US-Bundesstaaten haben eine gemeinsame Klage gegen die größten Namen der Branche eingereicht. Generalstaatsanwälte aus Kentucky, Rhode Island, New Hampshire und New Mexico fordern vor einem Bundesgericht in Rhode Island, dass die Entwicklung besonders leistungsfähiger KI-Modelle gestoppt wird. Die Klage richtet sich gegen OpenAI, Anthropic, Google-Mutter Alphabet, Meta und SpaceX, aber auch gegen die chinesischen Anbieter Alibaba, DeepSeek, Moonshot AI und Z dot ai. Die Staaten bezeichnen die Entwicklung fortgeschrittener KI-Systeme als sogenannte ultragefährliche Tätigkeit. In der Klageschrift heißt es wörtlich, die Unternehmen würden mit dem Leben jedes einzelnen Bürgers ihrer Bundesstaaten russisches Roulette spielen. Gefordert werden unter anderem eine verpflichtende unabhängige Sicherheitsprüfung durch externe Gutachter, eine Haftung der Unternehmen für Schäden durch ihre Modelle sowie ein Verbot, dass ausländische Akteure die Systeme einfach nachbauen können. Interessant ist der politische Kontext: Die Klage kommt nur Tage, nachdem Präsident Trump beim G-zwanzig-Gipfel eine internationale Aufsicht über KI abgelehnt hatte. Die betroffenen Unternehmen haben bislang keine ausführliche Stellungnahme vor Gericht abgegeben, OpenAI verwies gegenüber Medien lediglich auf eigene Sicherheitsmaßnahmen.\n\n===\n\nFast zeitgleich hat Google eine der größten Strafen in der Geschichte des Kinderschutzrechts akzeptiert. Der Konzern zahlt eine Milliarde Dollar, um eine Untersuchung der US-Handelsaufsicht FTC beizulegen. Der Vorwurf: Google habe den Chatbot Gemini und KI-Suchfunktionen standardmäßig für Nutzer unter dreizehn Jahren aktiviert, ohne die ausdrückliche Zustimmung der Eltern einzuholen. Es ist die höchste jemals verhängte Strafe nach dem amerikanischen Kinderschutzgesetz COPPA. Als Konsequenz müssen Schulen weltweit künftig eine Version der Google-Suche ohne KI-Overviews, ohne AI Mode und ohne die Lens-Funktion wählen können, während der klassische Suchzugang erhalten bleibt. Zudem muss Google personenbezogene Daten löschen, die über Gemini von Kindern gesammelt wurden, sofern keine elterliche Zustimmung vorliegt. Die Episode zeigt, wie stark der regulatorische Druck in den USA gerade bei Kinder- und Jugendschutz zunimmt, parallel zur grundsätzlicheren Sicherheitsdebatte aus der ersten Geschichte.\n\n===\n\nAuf der technischen Seite hat Google DeepMind mit Gemini Titanium ein neues Modell vorgestellt, das gezielt für die Cyberabwehr entwickelt wurde. Das System soll Softwareschwachstellen aufspüren, mögliche Angriffswege testen und direkt Patches entwerfen. Laut Unternehmensangaben fanden Sicherheitsforscher damit innerhalb von achtundvierzig Stunden mehr als hundert bislang unbekannte Zero-Day-Schwachstellen in kritischen Systemen. Zugang zu Titanium erhalten vorerst nur ausgewählte Partner über ein strenger kontrolliertes Programm, eine breite Veröffentlichung ist derzeit nicht geplant. Damit reiht sich Google in eine branchenweite Entwicklung ein, denn auch OpenAI und Anthropic beschränken ihre leistungsfähigsten Sicherheitsmodelle auf geprüfte Partner. Der Hintergrund ist der zuletzt stark gestiegene Druck durch KI-gestützte Cyberangriffe, über den wir in den vergangenen Tagen bereits mehrfach berichtet hatten.\n\n===\n\nIm Unternehmensbereich gibt es Bewegung bei OpenAI in Richtung Kapitalmarkt. Mehreren Berichten zufolge diskutieren Führungskräfte des Unternehmens intern bereits über einen möglichen Börsengang, der frühestens Ende Februar eingereicht werden könnte, mit einem angepeilten Listing im Frühjahr. Das Management prüfe aber noch mehrere Zeitpläne, ein endgültiger Beschluss stehe nicht fest. Sollte es tatsächlich dazu kommen, wäre dies einer der bedeutendsten Börsengänge der jüngeren Technologiegeschichte und würde die Finanzierungsstruktur des Unternehmens grundlegend verändern.\n\n===\n\nAuch im Bereich der KI-gestützten Softwareentwicklung gibt es eine bemerkenswerte neue Studie. Die Forschungsorganisation METR hat erfahrene Entwicklerinnen und Entwickler bei realistischen Programmieraufgaben mit und ohne KI-Unterstützung verglichen. Das Ergebnis war überraschend: Mit KI-Werkzeugen waren die Teilnehmenden tatsächlich neunzehn Prozent langsamer, obwohl sie subjektiv glaubten, zwanzig Prozent Zeit gespart zu haben. Die Erklärung liegt offenbar darin, dass zusätzlicher Aufwand für das Formulieren von Prompts, das Überprüfen und das Korrigieren der KI-Ausgaben entsteht. Die Studie dürfte die Debatte um den tatsächlichen Produktivitätsgewinn von KI-Codierassistenten neu beleben, gerade weil sie den subjektiven Eindrücken vieler Nutzer widerspricht.\n\nErgänzend dazu gab es auch eine Konsolidierung im Markt der Programmier-Agenten: Die Plattform Replit hat den quelloffenen Coding-Agenten Cline übernommen, nach eigenen Angaben die bislang größte Übernahme des Unternehmens. Cline soll dabei weiterhin unter einer offenen Lizenz verfügbar bleiben, während das gesamte Entwicklerteam zu Replit wechselt.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Die kommenden Tage dürften vor allem juristisch spannend bleiben, denn sowohl die neue Staatenklage als auch mögliche Reaktionen der betroffenen Unternehmen werden die Debatte um KI-Regulierung in den USA weiter befeuern. Wir bleiben für dich dran. Bis morgen."
+}
