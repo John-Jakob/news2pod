@@ -1,0 +1,52 @@
+{
+  "title": "KI Daily – 18. Dezember 2026: Claude-Biologie, Anthropic-Milliardenkredit, Mistral 5",
+  "teaser": "Anthropic lässt Claude Biologie-Hypothesen jagen und zahlt 100 Millionen Dollar für deren Überprüfung, verhandelt gleichzeitig einen 17-Milliarden-Dollar-Kredit für Nvidia-Chips, und ehemalige Sicherheitsmitarbeiter großer KI-Labore belasten ihre früheren Arbeitgeber vor Gericht.",
+  "pubDate": "2026-12-18T06:00:00+01:00",
+  "duration_seconds": 361,
+  "size_bytes": 2888976,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-18/2026-12-18.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 121068,
+    "output_tokens": 4105
+  },
+  "sources": [
+    {
+      "headline": "Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them",
+      "source": "nature.com",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips",
+      "source": "reuters.com (via thestar.com.my)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports",
+      "published": "2026-12-16/17"
+    },
+    {
+      "headline": "Mistral takes aim at China's open AI dominance with two new models",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "Ex-employees testify that Meta, Anthropic, and OpenAI are moving their safety goalposts",
+      "source": "modelrepublic.substack.com (citing TechCrunch/court filings)",
+      "url": "https://modelrepublic.substack.com/p/ex-employees-testify-that-meta-anthropic",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "Former Anthropic and OpenAI Researchers Allege in Sworn Statements That Safety Standards Were Loosened",
+      "source": "thebostonreport.com (citing TechCrunch)",
+      "url": "https://thebostonreport.com/2026/12/17/former-anthropic-and-openai-researchers-allege-in-sworn-statements-that-safety-standards-were-loosened-companies-dispute-the-suit/",
+      "published": "2026-12-17"
+    },
+    {
+      "headline": "Claude Conjectures: Anthropic offers $100M biology grants",
+      "source": "rdworldonline.com",
+      "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/",
+      "published": "2026-12-17"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Friday, den 18. Dezember 2026.\n\nWir beginnen heute mit einer der ungewöhnlichsten Geschichten der letzten Monate: Anthropic hat sein Sprachmodell Claude darauf angesetzt, biologische Datenbanken nach neuen wissenschaftlichen Erkenntnissen zu durchsuchen. Das Unternehmen hat am Donnerstag einen offenen Katalog namens Claude Conjectures veröffentlicht. Zwei Monate lang ließ das Molekularbiologie-Team von Anthropic tausende Claude-Agenten öffentliche Genom- und Proteindaten durchforsten. Das Ergebnis waren zehntausende mögliche Entdeckungen, von denen Anthropic etwa 270 als besonders vielversprechend ausgewählt und veröffentlicht hat. Anthropic betont dabei ausdrücklich, dass es sich nicht um bewiesene Erkenntnisse handelt, sondern um Vermutungen, die durch Datenanalyse gestützt sind. Um diese Ideen tatsächlich im Labor zu überprüfen, bietet Anthropic externen Forschungsteams nun bis zu 100 Millionen Dollar an Fördergeldern an. Jedes ausgewählte Projekt soll dabei 120.000 Dollar in bar sowie zusätzlich Claude-Guthaben im Wert von 100.000 Dollar erhalten. Anthropic selbst hat einige der Vermutungen bereits im eigenen Labor getestet und berichtet von ersten vorläufigen Belegen für vier davon.\n\n===\n\nParallel dazu wird deutlich, wie teuer der KI-Boom für Anthropic wirklich ist. Nach Reuters-Informationen verhandelt das Unternehmen mit den Investmentfirmen Goldman Sachs, Apollo Global Management und Blackstone über einen Kredit von rund 17 Milliarden Dollar, um damit weitere Nvidia-Chips zu kaufen. Der Deal wäre der erste, der aus Nvidias im August angekündigtem 500-Milliarden-Dollar-Finanzierungsprogramm stammt, mit dem der Chiphersteller gemeinsam mit mehreren Finanzfirmen die gewaltigen Kosten des KI-Infrastrukturausbaus abfedern will. Berichten zufolge würde Nvidia dabei eine Rückzahlungsgarantie für bis zu 25 Prozent des Kredits übernehmen, um Geldgeber trotz des vergleichsweise schwachen Kreditratings von Anthropic zu beruhigen. Der Deal soll voraussichtlich erst im neuen Jahr endgültig abgeschlossen werden.\n\n===\n\nAus Frankreich kommt derweil ein neues offenes Sprachmodell. Mistral hat zwei neue Modelle veröffentlicht, Mistral 5 Nano und Mistral 5 Flash, unter einer offenen Lizenz. Laut TechCrunch zielt Mistral damit direkt auf die Dominanz chinesischer offener Modelle wie DeepSeek und Kimi ab. Mistral 5 Flash hat 422 Milliarden Parameter und liegt damit laut einer Auswertung von Artificial Analysis etwa gleichauf mit DeepSeeks aktuellem Flash-Modell, allerdings noch hinter Kimi von Moonshot. Ein Mistral-Manager betonte, das kleinere Nano-Modell eigne sich besonders für token-intensive Aufgaben wie Dokumentenanalyse und laufe bereits auf einer einzigen Nvidia-H100-Grafikkarte, was es auch für kleinere Labore und Forschungseinrichtungen attraktiv mache.\n\n===\n\nDie vierte und vielleicht brisanteste Geschichte des Tages betrifft die juristische Front gegen die großen KI-Unternehmen. Im Rahmen einer Klage von vier US-Bundesstaaten gegen neun KI-Firmen sind eidesstattliche Erklärungen ehemaliger Sicherheitsmitarbeiter von OpenAI, Anthropic, Meta und Google DeepMind öffentlich geworden. Die Erklärungen wurden am Mittwoch im Rahmen einer Vorladung der Generalstaatsanwaltschaft von Kentucky eingereicht. Besonders schwer wiegt die Aussage der ehemaligen Anthropic-Forscherin Mrinank Sharma, die angab, das Unternehmen habe rund acht Tage vor dem Start von Claude Opus 4 seine Sicherheitsrichtlinie gelockert und dabei bestimmte Bedrohungsszenarien, etwa durch staatlich unterstützte Angreifer, aus der Risikobewertung gestrichen. Die ehemalige OpenAI-Mitarbeiterin Jasmine Wang, die im Oktober entlassen wurde, erklärte zudem, dass Launch-Teams bei OpenAI ihre eigenen Sicherheitsfreigaben selbst genehmigt hätten, anstatt dass eine unabhängige Stelle dies prüfte. Anthropic verwies gegenüber TechCrunch auf eine frühere Stellungnahme, wonach man zwar strengere staatliche Aufsicht befürworte, die konkrete Klage aber ablehne, ging jedoch nicht auf die einzelnen Vorwürfe der ehemaligen Mitarbeiter ein. Wichtig bleibt dabei: Es handelt sich um Behauptungen in einem laufenden Gerichtsverfahren, die von den Unternehmen bislang nicht im Detail widerlegt wurden.\n\n===\n\nZusammengefasst zeigt der heutige Tag ein Spannungsfeld, das die Branche derzeit prägt. Auf der einen Seite stehen beeindruckende wissenschaftliche Versprechen wie der Biologie-Katalog von Anthropic, auf der anderen Seite wachsen die finanziellen Risiken durch gigantische Chip-Finanzierungen, und gleichzeitig mehren sich interne Stimmen, die vor einem schleichenden Abbau von Sicherheitsstandards im Wettlauf um immer leistungsfähigere Modelle warnen. Es bleibt spannend, wie sich die Klage der vier Bundesstaaten in den kommenden Wochen entwickelt und ob Anthropic seinen Milliardenkredit tatsächlich wie geplant im neuen Jahr abschließt. Wir bleiben dran und melden uns morgen wieder mit den wichtigsten Entwicklungen. Bis dahin, mach's gut."
+}

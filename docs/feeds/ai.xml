@@ -19,6 +19,35 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 18. Dezember 2026: Claude-Biologie, Anthropic-Milliardenkredit, Mistral 5</title>
+      <description><![CDATA[<p>Anthropic lässt Claude Biologie-Hypothesen jagen und zahlt 100 Millionen Dollar für deren Überprüfung, verhandelt gleichzeitig einen 17-Milliarden-Dollar-Kredit für Nvidia-Chips, und ehemalige Sicherheitsmitarbeiter großer KI-Labore belasten ihre früheren Arbeitgeber vor Gericht.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.nature.com/articles/d41586-026-04156-y">Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them</a> <em>(nature.com)</em></li>
+<li><a href="https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports">Anthropic in talks for $17 billion financing to buy Nvidia chips</a> <em>(reuters.com (via thestar.com.my))</em></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">Mistral takes aim at China's open AI dominance with two new models</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://modelrepublic.substack.com/p/ex-employees-testify-that-meta-anthropic">Ex-employees testify that Meta, Anthropic, and OpenAI are moving their safety goalposts</a> <em>(modelrepublic.substack.com (citing TechCrunch/court filings))</em></li>
+<li><a href="https://thebostonreport.com/2026/12/17/former-anthropic-and-openai-researchers-allege-in-sworn-statements-that-safety-standards-were-loosened-companies-dispute-the-suit/">Former Anthropic and OpenAI Researchers Allege in Sworn Statements That Safety Standards Were Loosened</a> <em>(thebostonreport.com (citing TechCrunch))</em></li>
+<li><a href="https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/">Claude Conjectures: Anthropic offers $100M biology grants</a> <em>(rdworldonline.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic lässt Claude Biologie-Hypothesen jagen und zahlt 100 Millionen Dollar für deren Überprüfung, verhandelt gleichzeitig einen 17-Milliarden-Dollar-Kredit für Nvidia-Chips, und ehemalige Sicherheitsmitarbeiter großer KI-Labore belasten ihre früheren Arbeitgeber vor Gericht.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.nature.com/articles/d41586-026-04156-y">Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them</a> <em>(nature.com)</em></li>
+<li><a href="https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports">Anthropic in talks for $17 billion financing to buy Nvidia chips</a> <em>(reuters.com (via thestar.com.my))</em></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">Mistral takes aim at China's open AI dominance with two new models</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://modelrepublic.substack.com/p/ex-employees-testify-that-meta-anthropic">Ex-employees testify that Meta, Anthropic, and OpenAI are moving their safety goalposts</a> <em>(modelrepublic.substack.com (citing TechCrunch/court filings))</em></li>
+<li><a href="https://thebostonreport.com/2026/12/17/former-anthropic-and-openai-researchers-allege-in-sworn-statements-that-safety-standards-were-loosened-companies-dispute-the-suit/">Former Anthropic and OpenAI Researchers Allege in Sworn Statements That Safety Standards Were Loosened</a> <em>(thebostonreport.com (citing TechCrunch))</em></li>
+<li><a href="https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/">Claude Conjectures: Anthropic offers $100M biology grants</a> <em>(rdworldonline.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropic lässt Claude Biologie-Hypothesen jagen und zahlt 100 Millionen Dollar für deren Überprüfung, verhandelt gleichzeitig einen 17-Milliarden-Dollar-Kredit für Nvidia-Chips, und ehemalige Sicherheitsmitarbeiter großer KI-Labore belasten ihre früheren Arbeitgeber vor Gericht.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-18</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-18/2026-12-18.mp3" length="2888976" type="audio/mpeg"/>
+      <itunes:duration>6:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 17. Dezember 2026: Klagewelle, Milliarden-Strafe, Gemini Titanium</title>
       <description><![CDATA[<p>Vier US-Bundesstaaten verklagen die größten KI-Konzerne wegen "ultragefährlicher" Technologie, Google zahlt eine Rekordstrafe wegen Gemini bei Kindern, und DeepMind stellt ein neues Cyberabwehr-Modell vor. Außerdem: OpenAI denkt über einen Börsengang nach, und eine Studie stellt die Produktivitätsversprechen von KI-Codierwerkzeugen infrage.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -913,37 +942,6 @@
       <guid isPermaLink="false">ai-2026-11-14</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-14/2026-11-14.mp3" length="2681042" type="audio/mpeg"/>
       <itunes:duration>5:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 13. November 2026: Jensen Huang tritt zurück, Nvidia-Beben, Klage gegen KI-Riesen</title>
-      <description><![CDATA[<p>Jensen Huang verlässt Nvidia nach 33 Jahren, der Aktienkurs bricht ein und die Anthropic-IPO gerät unter Druck. Außerdem: eine neue Klage gegen die größten KI-Konzerne und Googles Einstieg in smarte Brillen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html">Nvidia CEO Jensen Huang resigns amid scandal over alleged affairs including with suspected Chinese spy</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress">Nvidia appoints CFO Colette Kress as interim CEO following Huang's resignation</a> <em>(aljazeera.com)</em></li>
-<li><a href="https://www.nbcnews.com/business/markets/nvidia-stock-huang-resigns-rcna608958">Nvidia stock falls after Huang resigns, weighing on broader market</a> <em>(nbcnews.com)</em></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-12/nvidia-s-10-billion-anthropic-ipo-pledge-in-focus-with-ceo-exit">Nvidia's $10 Billion Anthropic IPO Pledge in Focus With CEO Exit</a> <em>(bloomberg.com)</em></li>
-<li><a href="https://www.marketscreener.com/news/anthropic-ipo-draws-about-6x-orders-for-available-shares-ce785ed9d88cff25">Anthropic IPO draws about 6x orders for available shares</a> <em>(marketscreener.com)</em></li>
-<li><a href="https://berliner-zeitung.de/article/klage-gegen-ki-konzerne-stopp-neuer-modelle-gefordert-10591810">Klage gegen OpenAI, Google und Co.: Organisationen wollen neue KI-Modelle stoppen</a> <em>(berliner-zeitung.de)</em></li>
-<li><a href="https://pasqualepillitteri.it/de/news/32564/google-gemini-brille-vorbestellung-395-dollar">Googles Gemini-Brille startet am 10. Dezember in den Läden, ab 395 Dollar</a> <em>(pasqualepillitteri.it)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Jensen Huang verlässt Nvidia nach 33 Jahren, der Aktienkurs bricht ein und die Anthropic-IPO gerät unter Druck. Außerdem: eine neue Klage gegen die größten KI-Konzerne und Googles Einstieg in smarte Brillen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html">Nvidia CEO Jensen Huang resigns amid scandal over alleged affairs including with suspected Chinese spy</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress">Nvidia appoints CFO Colette Kress as interim CEO following Huang's resignation</a> <em>(aljazeera.com)</em></li>
-<li><a href="https://www.nbcnews.com/business/markets/nvidia-stock-huang-resigns-rcna608958">Nvidia stock falls after Huang resigns, weighing on broader market</a> <em>(nbcnews.com)</em></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-12/nvidia-s-10-billion-anthropic-ipo-pledge-in-focus-with-ceo-exit">Nvidia's $10 Billion Anthropic IPO Pledge in Focus With CEO Exit</a> <em>(bloomberg.com)</em></li>
-<li><a href="https://www.marketscreener.com/news/anthropic-ipo-draws-about-6x-orders-for-available-shares-ce785ed9d88cff25">Anthropic IPO draws about 6x orders for available shares</a> <em>(marketscreener.com)</em></li>
-<li><a href="https://berliner-zeitung.de/article/klage-gegen-ki-konzerne-stopp-neuer-modelle-gefordert-10591810">Klage gegen OpenAI, Google und Co.: Organisationen wollen neue KI-Modelle stoppen</a> <em>(berliner-zeitung.de)</em></li>
-<li><a href="https://pasqualepillitteri.it/de/news/32564/google-gemini-brille-vorbestellung-395-dollar">Googles Gemini-Brille startet am 10. Dezember in den Läden, ab 395 Dollar</a> <em>(pasqualepillitteri.it)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Jensen Huang verlässt Nvidia nach 33 Jahren, der Aktienkurs bricht ein und die Anthropic-IPO gerät unter Druck. Außerdem: eine neue Klage gegen die größten KI-Konzerne und Googles Einstieg in smarte Brillen.</itunes:summary>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-13</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-13/2026-11-13.mp3" length="2694625" type="audio/mpeg"/>
-      <itunes:duration>5:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
