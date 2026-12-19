@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 19. Dezember 2026: Nanda-Warnung, Chip-Blacklist, Gemini Helium",
+  "teaser": "Ein führender Sicherheitsforscher verlässt Google DeepMind mit einer Warnung, die US-Regierung weitet ihre Chip-Exportkontrollen aus, und Google bringt mit Gemini Helium bereits den Nachfolger seines Nachfolgers. Das KI Daily-Briefing für den 19. Dezember.",
+  "pubDate": "2026-12-19T06:00:00+01:00",
+  "duration_seconds": 348,
+  "size_bytes": 2784487,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-19/2026-12-19.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 83273,
+    "output_tokens": 4389
+  },
+  "sources": [
+    {
+      "headline": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown",
+      "source": "theguardian.com (via unite.ai, mlq.ai)",
+      "url": "https://unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "Commerce Department adds dozens of foreign companies to blacklist",
+      "source": "axios.com",
+      "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "US blacklists 47 firms over AI chip diversion after senators fault its slow pace",
+      "source": "Reuters (via theoutpost.ai)",
+      "url": "https://theoutpost.ai/news-story/us-blacklists-47-firms-over-ai-chip-diversion-after-senators-fault-its-slow-pace-35864/",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "Google's Gemini Helium replaces Hydrogen, cuts coding costs up to 30%",
+      "source": "dealroom.co",
+      "url": "https://dealroom.co/news/183416-google-s-gemini-helium-replaces-hydrogen-cuts-coding-costs-up-to-30/",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "Google launches Gemini 4 Helium on Gemini apps and APIs",
+      "source": "testingcatalog.com",
+      "url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "OpenAI officially released GPT-Live-1.2 with live video in ChatGPT",
+      "source": "worldattention.com",
+      "url": "https://worldattention.com/daily-briefing/2026-12-19",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "AI Giants Release New Models and Voice Features This Week",
+      "source": "newsminimalist.com",
+      "url": "https://www.newsminimalist.com/articles/ai-giants-release-new-models-and-voice-features-this-week-d104f049",
+      "published": "2026-12-19"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Saturday, 19. Dezember 2026.\n\nWir beginnen heute mit einer Personalie, die in der Szene für Aufsehen sorgt. Neel Nanda, bislang Leiter des Interpretierbarkeits-Teams bei Google DeepMind, hat seinen Job hingeschmissen. Nach drei Jahren an der Spitze dieses Teams wechselt er zu METR, einer unabhängigen Organisation, die Spitzenmodelle auf Risiken testet. In seiner öffentlichen Erklärung schreibt Nanda, die Entwicklung von Künstlicher Intelligenz überhole das Tempo, in dem die Forschung versteht, wie diese Systeme wirklich funktionieren. Er sagt, er glaube nicht, dass das Feld rechtzeitig lösen werde, wie man KI-Sicherheit und Interpretierbarkeit beherrscht, und fordert, man müsse die Entwicklung verlangsamen und gleichzeitig Sicherheitsforschung beschleunigen. Besonders bemerkenswert: Nanda betont ausdrücklich, dass sein Weggang keine Google-spezifische Krise widerspiegelt, sondern ein Problem der gesamten Branche sei, getrieben von Wettbewerbsdruck. Google selbst hat sich bislang nicht öffentlich dazu geäußert.\n\n===\n\nAuch aus Washington gibt es Bewegung. Das US-Handelsministerium hat 47 weitere Unternehmen auf seine Exportkontrollliste gesetzt, darunter die indonesische Niederlassung des in Singapur ansässigen Cloud-Anbieters Megaspeed. Die Entscheidung fiel nur einen Tag, nachdem Handelsminister Howard Lutnick vor dem Bankenausschuss des Senats parteiübergreifend scharf befragt worden war, warum seine Behörde Megaspeed nicht früher gestoppt hatte. Das Unternehmen steht im Verdacht, fortschrittliche Nvidia-Chips illegal nach China weitergeleitet zu haben. Die betroffenen Firmen stammen aus zwölf Ländern, darunter China, Singapur, Malaysia und die Vereinigten Arabischen Emirate, und benötigen künftig eine Lizenz, um US-Technologie zu beziehen, wobei Anträge grundsätzlich abgelehnt werden sollen. Die Maßnahme zeigt, wie stark der Druck in Washington wächst, Lücken bei der Kontrolle von KI-Hardware zu schließen.\n\n===\n\nBei Google selbst ging es technisch rasant weiter. Nur fünf Wochen nach dem Debüt von Gemini 4 Hydrogen hat Google DeepMind bereits den Nachfolger vorgestellt: Gemini Helium. Koray Kavukcuoglu, Googles Chef-KI-Architekt, kündigte das neue Modell an, das für große Mengen an Anfragen, Programmieraufgaben und parallel arbeitende KI-Subagenten optimiert ist. Helium läuft weltweit über die Gemini-API, Google AI Studio, Antigravity, Gemini für Unternehmen und den Search-KI-Modus. Interessant ist, dass der Preis gleich bleibt, bei eineinhalb Dollar pro Million Eingabe-Tokens und siebeneinhalb Dollar pro Million Ausgabe-Tokens, während Google zugleich über vierzig Prozent weniger Ausgabe-Tokens für vergleichbare Aufgaben verspricht. Das Tempo, mit dem Google seine Modellgenerationen durchwechselt, mittlerweile fast im Monatsrhythmus, zeigt, wie intensiv der Wettbewerb mit OpenAI und Anthropic inzwischen geführt wird.\n\n===\n\nApropos OpenAI: Das Unternehmen hat offiziell GPT-Live-1.2 veröffentlicht. Damit kann ChatGPT gleichzeitig zuhören, sprechen und sehen, mit echtem Vollduplex-Video, inklusive Live-Übertragung per Kamera und Bildschirmfreigabe auf iOS und Android. Die Funktion steht laut Berichten allen zahlenden Abo-Stufen zur Verfügung. Damit zieht OpenAI nach, nachdem Google und Anthropic in den vergangenen Tagen bereits eigene Sprach- und Video-Features ausgerollt hatten. Insgesamt beobachten Branchenbeobachter, dass praktisch alle großen Anbieter, OpenAI, Google, Meta, Anthropic und Mistral, kurz vor Jahresende noch einmal eine ganze Welle an Sprach- und Agentenfunktionen herausgebracht haben, offenbar um das Jahr mit Schlagzeilen abzuschließen.\n\n===\n\nKurz noch zwei kleinere Meldungen aus der Szene. Anthropic hat eine Rust-ähnliche Programmiersprache namens Rattle als Open Source veröffentlicht, die mathematisch beweisen soll, dass von KI geschriebener Code tatsächlich korrekt ist. Und im Bereich der KI-gestützten Programmierwerkzeuge wächst weiter kräftig Kapital: Der App-Baukasten Lovable soll inzwischer auf einen Jahresumsatz von über sechshundert Millionen Dollar bei einer Bewertung von mehr als dreizehn Milliarden Dollar kommen, ein Zeichen dafür, wie dynamisch der Markt für KI-Codierassistenten trotz aller Sicherheitsdebatten bleibt.\n\n===\n\nDas war's für heute. Die Geschichten von heute zeigen ein doppeltes Bild: Auf der einen Seite warnen immer mehr Insider wie Neel Nanda eindringlich vor dem Tempo der Entwicklung, auf der anderen Seite drehen Google, OpenAI und Anthropic das Innovationstempo weiter hoch, fast im Wochentakt. Wir bleiben dran, wie sich dieser Widerspruch in den kommenden Tagen auflöst. Danke fürs Zuhören und bis morgen bei KI Daily."
+}
