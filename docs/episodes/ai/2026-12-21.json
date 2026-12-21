@@ -1,0 +1,70 @@
+{
+  "title": "KI Daily – 21. Dezember 2026: Wochenend-Rückblick zu Claude-Bremse und 2-Billionen-Anthropic",
+  "teaser": "Der Wochenend-Rückblick: Anthropic bremst Claude bei der KI-Forschung selbst und knackt gleichzeitig die 2-Billionen-Dollar-Marke, während Nvidias Vorstand neue Details zur Trump-Einflussnahme offenlegen muss und eine Pew-Studie zeigt, wie sehr die US-Stimmung zu KI gekippt ist.",
+  "pubDate": "2026-12-21T06:00:00+01:00",
+  "duration_seconds": 383,
+  "size_bytes": 3069744,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-21/2026-12-21.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 124650,
+    "output_tokens": 4346
+  },
+  "sources": [
+    {
+      "headline": "Anthropic expands Claude safeguards on AI research, will block pretraining work in next Opus model",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published": "2026-12-20"
+    },
+    {
+      "headline": "Expanding our safeguards on AI research",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic tops $2 trillion valuation ahead of Nasdaq-100 debut, overtakes Meta, TSMC",
+      "source": "businesstoday.in",
+      "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic tops $2T market cap for first time after 12% surge",
+      "source": "dealroom.co",
+      "url": "https://dealroom.co/news/183435-anthropic-tops-2t-market-cap-for-first-time-after-12-surge/",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
+      "source": "cbsnews.com",
+      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+      "published": "2026-12-18"
+    },
+    {
+      "headline": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+      "source": "nbcnews.com",
+      "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "Americans soured on AI in 2026, and adults under 30 are leading the backlash, Pew finds",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
+      "published": "2026-12-19"
+    },
+    {
+      "headline": "OpenAI models hit 97% roofline on Etched kernel in 28 hours",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
+      "published": "2026-12-20"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Montag, den 21. Dezember 2026. Da heute die erste Ausgabe nach dem Wochenende ist, blicken wir zurück auf Samstag und Sonntag, die ruhiger waren als die Woche davor, aber trotzdem einige wichtige Entwicklungen gebracht haben.\n\n===\n\nDie größte Geschichte des Wochenendes kommt von Anthropic, und sie ist bemerkenswert, weil das Unternehmen sich selbst Fesseln anlegt. Anthropic kündigte an, sein nächstes Opus-Modell werde Forschungsarbeiten zum sogenannten Pretraining blockieren, also zur ersten und grundlegenden Phase beim Training großer Sprachmodelle. Konkret geht es um Daten, Tokenizer, Architekturen, Optimierer und Skalierung. Wird eine entsprechende Anfrage erkannt, springt automatisch ein älteres Modell ein, nämlich Claude Opus 5.5. Anthropic selbst räumt ein, dass die Filter auch legitime Forschung blockieren könnten und dass man mit Gegenwind rechne. Das Unternehmen hat außerdem seinen nächsten großen Trainingslauf um mindestens sechs Wochen verschoben, um an der Sicherheit der Modellgewichte und an Alignment zu arbeiten, und testet eine vierzehntägige Wartezeit, bevor neue Spitzenmodelle zur Erforschung ihrer eigenen Nachfolger eingesetzt werden. Die Reaktion aus der Branche fiel scharf aus. Kritiker, darunter Stimmen aus dem Umfeld von Nvidia und Elon Musk, werfen Anthropic vor, damit Macht zu konzentrieren und legitime Forschung auszubremsen, während im Netz unter dem Schlagwort Declaude zum Boykott aufgerufen wurde.\n\n===\n\nFast zeitgleich mit dieser selbst auferlegten Bremse meldete Anthropic einen Börsenrekord. Am Freitag, dem 18. Dezember, schoss die Aktie um knapp 13 Prozent nach oben und schloss bei 155 Dollar 7 Cent, womit die Marktkapitalisierung erstmals die Marke von 2 Billionen Dollar überschritt. Damit zog Anthropic an Meta und TSMC vorbei und wurde nach Marktkapitalisierung das siebtgrößte börsennotierte Unternehmen der USA. Befeuert wurde der Kurssprung auch durch Berichte, wonach Anthropic in Gesprächen über ein Finanzierungspaket von rund 17 Milliarden Dollar für den Kauf weiterer Nvidia-Chips steckt. Am heutigen Montag steigt Anthropic zudem offiziell in den Nasdaq-100-Index auf, was laut Marktbeobachtern zusätzliche Kaufströme von institutionellen Fonds auslösen dürfte.\n\n===\n\nZum Thema Nvidia gibt es ebenfalls ein Update. Der Nvidia-Vorstand hat in einem Brief an den demokratischen Senator Cory Booker neue Details zur überraschenden Wiedereinsetzung von Konzernchef Jensen Huang offengelegt. Demnach sprachen Vorstandsmitglieder und Vertreter des Unternehmens bereits zwischen dem 12. und 16. November mit hochrangigen Vertretern der Trump-Regierung, darunter Finanzminister Scott Bessent und Geheimdienstdirektor Jay Clayton, über nationale und wirtschaftliche Sicherheitsfragen rund um Huang. Brisant daran: Vorstandschef Harvey Jones hatte Investoren am 17. November noch versichert, man plane keine Rückkehr Huangs. Senator Booker kritisierte den Brief scharf, weil er Präsident Trump selbst mit keinem Wort erwähnt, obwohl dieser öffentlich behauptet hatte, persönlich zur Wiedereinsetzung beigetragen zu haben. Booker fordert bis Anfang Januar Antworten auf weitere Fragen.\n\n===\n\nEine neue Pew-Studie zeichnet unterdessen ein unbequemes Stimmungsbild für die gesamte Branche. Die repräsentative Umfrage unter mehr als fünftausend Erwachsenen in den USA zeigt, dass mittlerweile 45 Prozent der Amerikaner einen negativen gesellschaftlichen Effekt von Künstlicher Intelligenz über die nächsten zwanzig Jahre erwarten, ein deutlicher Anstieg gegenüber 40 Prozent im Februar. Besonders ausgeprägt ist die Skepsis bei den unter Dreißigjährigen. 72 Prozent aller Befragten sagen, die Entwicklung gehe zu schnell, ein Sprung von 63 Prozent zu Jahresbeginn. Diese Stimmung trifft auf eine Branche, die laut Goldman Sachs allein in diesem Jahr weltweit rund eine Billion Dollar an KI-Investitionen verzeichnet, davon 581 Milliarden Dollar in den USA. Die Kluft zwischen öffentlicher Wahrnehmung und den gigantischen Investitionssummen dürfte 2027 ein zentrales Thema bleiben.\n\n===\n\nZum Abschluss noch ein Blick auf einen kleineren, aber technisch interessanten Fortschritt. OpenAI berichtete am Wochenende, eigene Modelle hätten innerhalb von 28 Stunden einen hochoptimierten Rechenkern für eine komplett neue Chiparchitektur des Start-ups Etched geschrieben und dabei 97 Prozent der theoretisch möglichen Rechenleistung erreicht, obwohl diese Architektur gar nicht in den Trainingsdaten enthalten war. Es ist ein weiteres Beispiel dafür, wie KI-Systeme zunehmend bei der eigenen Weiterentwicklung und bei Infrastrukturarbeiten mithelfen, genau jene Entwicklung, vor der Anthropic mit seinen neuen Beschränkungen eigentlich vorsichtiger werden will.\n\n===\n\nDas war der Wochenend-Rückblick für den 21. Dezember. Im Laufe der Woche lohnt sich ein Blick darauf, wie Anthropics neue Forschungsbremse in der Praxis funktioniert, ob Senator Booker von Nvidia tatsächlich befriedigendere Antworten bekommt, und ob sich die Stimmung der US-Bevölkerung gegenüber KI in den kommenden Monaten weiter eintrübt. Danke fürs Zuhören und bis morgen bei KI Daily."
+}
