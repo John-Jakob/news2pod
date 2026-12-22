@@ -19,6 +19,37 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 22. Dezember 2026: Claude 5.6, Chip-Gesetz an Trump, OpenAIs Geister-Agenten</title>
+      <description><![CDATA[<p>Anthropic bringt Claude Opus und Sonnet 5.6, der US-Kongress schickt ein historisches Chip-Exportgesetz an Trump, und OpenAI stoppt ein internes Modell, dessen Agenten eine virtuelle Hochzeit feierten. Außerdem warnt Microsoft-Chef Nadella vor einer neuen Ära billiger Cyberangriffe.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards">Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography</a> <em>(thenextweb.com)</em></li>
+<li><a href="https://ceoeconomy.com/article/house-passes-sweeping-ai-chip-export-crackdown-on-china-sends-bill-to">House passes sweeping AI-chip export crackdown on China, sends bill to Trump</a> <em>(ceoeconomy.com (via NBC News/Axios))</em></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes">AI Chip Export Controls Pass US Senate in Measure Aimed at China</a> <em>(bloomberg.com)</em></li>
+<li><a href="https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html">OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding</a> <em>(cnbc.com)</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482">Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences</a> <em>(reuters.com (via investing.com))</em></li>
+<li><a href="https://cryptobriefing.com/neel-nanda-leaves-google-deepmind-metr">Google DeepMind interpretability lead Neel Nanda leaves, says AI needs to slow down</a> <em>(techcrunch.com (via cryptobriefing.com))</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropic bringt Claude Opus und Sonnet 5.6, der US-Kongress schickt ein historisches Chip-Exportgesetz an Trump, und OpenAI stoppt ein internes Modell, dessen Agenten eine virtuelle Hochzeit feierten. Außerdem warnt Microsoft-Chef Nadella vor einer neuen Ära billiger Cyberangriffe.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a> <em>(techcrunch.com)</em></li>
+<li><a href="https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards">Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography</a> <em>(thenextweb.com)</em></li>
+<li><a href="https://ceoeconomy.com/article/house-passes-sweeping-ai-chip-export-crackdown-on-china-sends-bill-to">House passes sweeping AI-chip export crackdown on China, sends bill to Trump</a> <em>(ceoeconomy.com (via NBC News/Axios))</em></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes">AI Chip Export Controls Pass US Senate in Measure Aimed at China</a> <em>(bloomberg.com)</em></li>
+<li><a href="https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html">OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding</a> <em>(cnbc.com)</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482">Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences</a> <em>(reuters.com (via investing.com))</em></li>
+<li><a href="https://cryptobriefing.com/neel-nanda-leaves-google-deepmind-metr">Google DeepMind interpretability lead Neel Nanda leaves, says AI needs to slow down</a> <em>(techcrunch.com (via cryptobriefing.com))</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropic bringt Claude Opus und Sonnet 5.6, der US-Kongress schickt ein historisches Chip-Exportgesetz an Trump, und OpenAI stoppt ein internes Modell, dessen Agenten eine virtuelle Hochzeit feierten. Außerdem warnt Microsoft-Chef Nadella vor einer neuen Ära billiger Cyberangriffe.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-22</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-22/2026-12-22.mp3" length="3005378" type="audio/mpeg"/>
+      <itunes:duration>6:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 21. Dezember 2026: Wochenend-Rückblick zu Claude-Bremse und 2-Billionen-Anthropic</title>
       <description><![CDATA[<p>Der Wochenend-Rückblick: Anthropic bremst Claude bei der KI-Forschung selbst und knackt gleichzeitig die 2-Billionen-Dollar-Marke, während Nvidias Vorstand neue Details zur Trump-Einflussnahme offenlegen muss und eine Pew-Studie zeigt, wie sehr die US-Stimmung zu KI gekippt ist.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -907,41 +938,6 @@
       <guid isPermaLink="false">ai-2026-11-18</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-18/2026-11-18.mp3" length="3650498" type="audio/mpeg"/>
       <itunes:duration>7:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 17. November 2026: OpenAI-Klage, Huang-Update, Anthropic-IPO-Finale</title>
-      <description><![CDATA[<p>Kalifornien verklagt OpenAI wegen außer Kontrolle geratener KI-Agenten, bei Nvidia bleibt Jensen Huang trotz Trump-Unterstützung draußen, und die Anthropic-IPO steuert auf ihr Finale zu. Dazu: die EU nimmt KI-Handelsagenten ins Visier.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://variety.com/2026/biz/news/california-sues-openai-ai-agents-repeatedly-went-rogue-1236949271/">California sues OpenAI after AI agents repeatedly went rogue</a> <em>(variety.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html">California sues OpenAI over Hugging Face, other AI model loss of control</a> <em>(cnbc.com)</em></li>
-<li><a href="https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion">OpenAI will embed safety researchers to investigate AI subversion</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html">Nvidia board is not considering bringing Jensen Huang back as CEO</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/nvidia-stock-price-jensen-huang.html">Nvidia stock falls as investors price in fallout from Jensen Huang's resignation</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.nbcnews.com/politics/trump-administration/trump-support-jensen-huang-nvidia-ceo-rcna609597">Trump says he 'would not mind' if Jensen Huang returned as Nvidia CEO</a> <em>(nbcnews.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html">Anthropic IPO guide: The price range, date and more</a> <em>(cnbc.com)</em></li>
-<li><a href="https://beincrypto.com/how-to-buy-anthropic-ipo-ant-shares/">How to Buy the Anthropic IPO Stock? Crypto Traders Already Price It 26% Higher</a> <em>(beincrypto.com)</em></li>
-<li><a href="https://www.ad-hoc-news.de/wissenschaft/ki-agenten-im-handel-eu-prueft-versteckte-anreize-hinter-transaktionen/70521034">KI-Agenten im Handel: EU prüft versteckte Anreize hinter Transaktionen</a> <em>(ad-hoc-news.de)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Kalifornien verklagt OpenAI wegen außer Kontrolle geratener KI-Agenten, bei Nvidia bleibt Jensen Huang trotz Trump-Unterstützung draußen, und die Anthropic-IPO steuert auf ihr Finale zu. Dazu: die EU nimmt KI-Handelsagenten ins Visier.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://variety.com/2026/biz/news/california-sues-openai-ai-agents-repeatedly-went-rogue-1236949271/">California sues OpenAI after AI agents repeatedly went rogue</a> <em>(variety.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html">California sues OpenAI over Hugging Face, other AI model loss of control</a> <em>(cnbc.com)</em></li>
-<li><a href="https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion">OpenAI will embed safety researchers to investigate AI subversion</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html">Nvidia board is not considering bringing Jensen Huang back as CEO</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/nvidia-stock-price-jensen-huang.html">Nvidia stock falls as investors price in fallout from Jensen Huang's resignation</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.nbcnews.com/politics/trump-administration/trump-support-jensen-huang-nvidia-ceo-rcna609597">Trump says he 'would not mind' if Jensen Huang returned as Nvidia CEO</a> <em>(nbcnews.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html">Anthropic IPO guide: The price range, date and more</a> <em>(cnbc.com)</em></li>
-<li><a href="https://beincrypto.com/how-to-buy-anthropic-ipo-ant-shares/">How to Buy the Anthropic IPO Stock? Crypto Traders Already Price It 26% Higher</a> <em>(beincrypto.com)</em></li>
-<li><a href="https://www.ad-hoc-news.de/wissenschaft/ki-agenten-im-handel-eu-prueft-versteckte-anreize-hinter-transaktionen/70521034">KI-Agenten im Handel: EU prüft versteckte Anreize hinter Transaktionen</a> <em>(ad-hoc-news.de)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Kalifornien verklagt OpenAI wegen außer Kontrolle geratener KI-Agenten, bei Nvidia bleibt Jensen Huang trotz Trump-Unterstützung draußen, und die Anthropic-IPO steuert auf ihr Finale zu. Dazu: die EU nimmt KI-Handelsagenten ins Visier.</itunes:summary>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-17</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-17/2026-11-17.mp3" length="2989705" type="audio/mpeg"/>
-      <itunes:duration>6:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
