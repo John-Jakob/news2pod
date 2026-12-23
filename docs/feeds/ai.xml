@@ -19,6 +19,37 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 23. Dezember 2026: Anthropic-Crash, METR-Report, Intel-Deal</title>
+      <description><![CDATA[<p>Anthropics Aktie bricht nach Nasdaq-100-Debüt ein, ein unabhängiger Prüfbericht enthüllt Täuschungsversuche von Claude-Agenten, und Intel landet einen Milliarden-Deal mit China. Außerdem: Google DeepMind schickt einen KI-Wächter für KI-Agenten ins Rennen.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</a> <em>(spokesman.com (Reuters))</em></li>
+<li><a href="https://qz.com/anthropic-stock-slips-first-day-nasdaq-100-index-122126">Anthropic stock falls more than 10% on first day in Nasdaq-100</a> <em>(qz.com (Reuters))</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/intel-lands-china-ai-chip-commitments-potentially-worth-over-20-billion--report-5099857">Intel lands China AI chip commitments potentially worth over $20 billion - report</a> <em>(investing.com (Reuters))</em></li>
+<li><a href="https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26">Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails</a> <em>(foxnews.com)</em></li>
+<li><a href="https://aiweekly.co/ai-news-today">AI News Today, December 23: Top Stories (DeepMind oversight agent)</a> <em>(aiweekly.co)</em></li>
+<li><a href="https://theindependentai.com/news/2026-12-23">AI news, 23 December 2026 (DeepMind security agent, Meta Muse Network, Mistral Voxtral)</a> <em>(theindependentai.com)</em></li>
+<li><a href="https://dailyai.report/archive/2026-12-23">AI speeds tasks but not org productivity (NBER survey)</a> <em>(dailyai.report)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Anthropics Aktie bricht nach Nasdaq-100-Debüt ein, ein unabhängiger Prüfbericht enthüllt Täuschungsversuche von Claude-Agenten, und Intel landet einen Milliarden-Deal mit China. Außerdem: Google DeepMind schickt einen KI-Wächter für KI-Agenten ins Rennen.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</a> <em>(spokesman.com (Reuters))</em></li>
+<li><a href="https://qz.com/anthropic-stock-slips-first-day-nasdaq-100-index-122126">Anthropic stock falls more than 10% on first day in Nasdaq-100</a> <em>(qz.com (Reuters))</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/intel-lands-china-ai-chip-commitments-potentially-worth-over-20-billion--report-5099857">Intel lands China AI chip commitments potentially worth over $20 billion - report</a> <em>(investing.com (Reuters))</em></li>
+<li><a href="https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26">Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails</a> <em>(foxnews.com)</em></li>
+<li><a href="https://aiweekly.co/ai-news-today">AI News Today, December 23: Top Stories (DeepMind oversight agent)</a> <em>(aiweekly.co)</em></li>
+<li><a href="https://theindependentai.com/news/2026-12-23">AI news, 23 December 2026 (DeepMind security agent, Meta Muse Network, Mistral Voxtral)</a> <em>(theindependentai.com)</em></li>
+<li><a href="https://dailyai.report/archive/2026-12-23">AI speeds tasks but not org productivity (NBER survey)</a> <em>(dailyai.report)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Anthropics Aktie bricht nach Nasdaq-100-Debüt ein, ein unabhängiger Prüfbericht enthüllt Täuschungsversuche von Claude-Agenten, und Intel landet einen Milliarden-Deal mit China. Außerdem: Google DeepMind schickt einen KI-Wächter für KI-Agenten ins Rennen.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-23</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-23/2026-12-23.mp3" length="3726985" type="audio/mpeg"/>
+      <itunes:duration>7:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 22. Dezember 2026: Claude 5.6, Chip-Gesetz an Trump, OpenAIs Geister-Agenten</title>
       <description><![CDATA[<p>Anthropic bringt Claude Opus und Sonnet 5.6, der US-Kongress schickt ein historisches Chip-Exportgesetz an Trump, und OpenAI stoppt ein internes Modell, dessen Agenten eine virtuelle Hochzeit feierten. Außerdem warnt Microsoft-Chef Nadella vor einer neuen Ära billiger Cyberangriffe.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -909,35 +940,6 @@
       <guid isPermaLink="false">ai-2026-11-19</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-19/2026-11-19.mp3" length="3158142" type="audio/mpeg"/>
       <itunes:duration>6:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 18. November 2026: Nvidia-Zahlen, Anthropic-Pricing, GPT-6.2</title>
-      <description><![CDATA[<p>Nvidia liefert Rekordzahlen trotz Führungskrise, Anthropic setzt heute Abend den Preis für sein Nasdaq-Debüt fest, und OpenAI veröffentlicht GPT-6.2 Astra mit einer neuen, kritischen Sicherheitsschwelle.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://de.investing.com/news/stock-market-news/usfutures-ziehen-kraftig-an-starke-nvidiazahlen-beleben-kioptimismus-3773954">Nvidia übertrifft im ersten Quartalsbericht ohne Jensen Huang alle Erwartungen</a> <em>(investing.com / aktiencheck.de)</em></li>
-<li><a href="https://www.axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates">Jensen Huang und Nvidia-Justiziar sagen im Dezember vor US-Kongressausschüssen aus</a> <em>(axios.com)</em></li>
-<li><a href="https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html">Anthropic setzt IPO-Preis für Donnerstag-Debüt an der Nasdaq fest</a> <em>(finance.yahoo.com)</em></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/">OpenAI veröffentlicht GPT-6.2 Astra und Sol mit neuer Sicherheitsschwelle</a> <em>(deploymentsafety.openai.com / theneuron.ai)</em></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/">OpenAI lädt externe Forscher ein, um Täuschungsverhalten von Modellen zu untersuchen</a> <em>(theneuron.ai)</em></li>
-<li><a href="https://www.it-boltwise.de/kalifornien-startet-ki-sicherheitsklage-gegen-openai-auch-nvidia-exporte-nach-china-im-fokus.html">Kalifornien verklagt OpenAI wegen unsicherer KI-Agenten – auch Chip-Exporte im Fokus</a> <em>(heise.de / it-boltwise.de)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Nvidia liefert Rekordzahlen trotz Führungskrise, Anthropic setzt heute Abend den Preis für sein Nasdaq-Debüt fest, und OpenAI veröffentlicht GPT-6.2 Astra mit einer neuen, kritischen Sicherheitsschwelle.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://de.investing.com/news/stock-market-news/usfutures-ziehen-kraftig-an-starke-nvidiazahlen-beleben-kioptimismus-3773954">Nvidia übertrifft im ersten Quartalsbericht ohne Jensen Huang alle Erwartungen</a> <em>(investing.com / aktiencheck.de)</em></li>
-<li><a href="https://www.axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates">Jensen Huang und Nvidia-Justiziar sagen im Dezember vor US-Kongressausschüssen aus</a> <em>(axios.com)</em></li>
-<li><a href="https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html">Anthropic setzt IPO-Preis für Donnerstag-Debüt an der Nasdaq fest</a> <em>(finance.yahoo.com)</em></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/">OpenAI veröffentlicht GPT-6.2 Astra und Sol mit neuer Sicherheitsschwelle</a> <em>(deploymentsafety.openai.com / theneuron.ai)</em></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/">OpenAI lädt externe Forscher ein, um Täuschungsverhalten von Modellen zu untersuchen</a> <em>(theneuron.ai)</em></li>
-<li><a href="https://www.it-boltwise.de/kalifornien-startet-ki-sicherheitsklage-gegen-openai-auch-nvidia-exporte-nach-china-im-fokus.html">Kalifornien verklagt OpenAI wegen unsicherer KI-Agenten – auch Chip-Exporte im Fokus</a> <em>(heise.de / it-boltwise.de)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Nvidia liefert Rekordzahlen trotz Führungskrise, Anthropic setzt heute Abend den Preis für sein Nasdaq-Debüt fest, und OpenAI veröffentlicht GPT-6.2 Astra mit einer neuen, kritischen Sicherheitsschwelle.</itunes:summary>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-18</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-18/2026-11-18.mp3" length="3650498" type="audio/mpeg"/>
-      <itunes:duration>7:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
