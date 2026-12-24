@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 24. Dezember 2026: Altmans Behörden-Plan, GLM-5.4 offen, Chip-Poker mit Trump",
+  "teaser": "Sam Altman will eine US-Bundesbehörde, die künftig sogar die Intelligenz von KI-Systemen begrenzen soll. Außerdem: Z.ai öffnet sein Flaggschiffmodell GLM-5.4, SK Hynix steckt zehn Milliarden Dollar in einen KI-Fonds, und Donald Trump zögert weiter beim Chip-Exportgesetz.",
+  "pubDate": "2026-12-24T06:00:00+01:00",
+  "duration_seconds": 368,
+  "size_bytes": 2945819,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-24/2026-12-24.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 189365,
+    "output_tokens": 6040
+  },
+  "sources": [
+    {
+      "headline": "Sam Altman proposes federal agency to cap AI intelligence relative to humans",
+      "source": "aninews.in",
+      "url": "https://www.aninews.in/news/world/us/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be-relative-to-humans16020261224045747",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Z.ai open-sources GLM-5.4, a Loop Transformer flagship model",
+      "source": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/GLM_(AI)",
+      "published": "2026-12-23/24"
+    },
+    {
+      "headline": "SK hynix to invest 13.4 trillion won in AI and semiconductor fund",
+      "source": "en.sedaily.com",
+      "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Trump reportedly warns AI chip export curbs risk 'large-scale trade war'",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "published": "2026-12-23"
+    },
+    {
+      "headline": "Trump leaves open whether he'll sign AI chip export control bill",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "published": "2026-12-22"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Thursday, 24. December 2026.\n\nHeute dreht sich vieles um die Frage, wer die Kontrolle über immer leistungsfähigere KI-Systeme behalten soll, und um das Tauziehen zwischen Washington und Peking beim Thema Chips. Dazu kommt Bewegung bei offenen Modellen aus China und eine milliardenschwere Wette eines südkoreanischen Speicherchip-Herstellers.\n===\nDen größten Wirbel hat erneut Sam Altman ausgelöst. Der OpenAI-Chef hat am Mittwoch gefordert, dass die US-Regierung eine eigene Bundesbehörde einrichtet, die die leistungsfähigsten KI-Systeme reguliert. \nAltman hat vorgeschlagen, eine neue US-Bundesbehörde zu schaffen, um die fortschrittlichsten KI-Systeme zu beaufsichtigen, und warnte, dass KI-Modelle einen Punkt erreicht hätten, an dem sie in bestimmten Bereichen klüger seien als Menschen.\n Konkret soll die Behörde \nsich auf die wenigen Unternehmen konzentrieren, die die fortschrittlichsten KI-Systeme entwickeln, Fähigkeitsgrenzen mit Sicherheitsanforderungen festlegen, Inspektionen durchführen und schließlich begrenzen, wie intelligent KI relativ zum Menschen werden darf.\n Altman selbst nannte den Moment dringend und schrieb, Modelle seien inzwischen in wichtigen Punkten klüger als Menschen, was die Aufmerksamkeit der Bundesregierung erfordere. Interessant ist, dass er dabei eine einheitliche Bundesregelung einer Vielzahl von Einzelstaatenregeln vorzieht. Kritiker merken allerdings an, dass es sich bislang nur um ein Prinzipienpapier handelt, nicht um ein konkretes Gesetzesvorhaben, und dass eine neue Behörde ohnehin den Kongress bräuchte.\n===\nParallel dazu hat das chinesische KI-Unternehmen Z.ai sein neues Flaggschiffmodell GLM-5.4 offen zugänglich gemacht. Es handelt sich laut Unternehmensangaben um das erste Modell auf Basis einer sogenannten Loop-Transformer-Architektur, bei der die mittleren Schichten des Modells pro Durchlauf zweimal durchlaufen werden, um mehr Tiefe aus denselben Parametern herauszuholen. Laut der technischen Beschreibung laufen \n28 Schichten des rund 750 Milliarden Parameter großen GLM-5-Basismodells für zwei Iterationen pro Vorwärtsdurchlauf, was die effektive Tiefe erhöht, ohne zusätzliche Parameter hinzuzufügen, allerdings auf Kosten von mehr Rechenleistung.\n Z.ai selbst wirbt damit, dass das Modell an die Leistung von Systemen mit zwei bis drei Billionen Parametern heranreicht, eine Einschätzung, die bislang nicht unabhängig überprüft wurde. Die Gewichte stehen seit Mittwoch auf Hugging Face zum Download bereit und lassen sich bereits mit gängigen Werkzeugen wie vLLM und SGLang lokal betreiben. Das zeigt erneut, wie schnell chinesische Anbieter bei offenen Modellen Tempo machen, während westliche Top-Anbieter ihre besten Systeme meist geschlossen halten.\n===\nAuf der Investitionsseite meldet der südkoreanische Speicherchip-Hersteller SK Hynix einen weiteren großen Schritt. Das Unternehmen teilte in einer Pflichtmitteilung mit, dass es \n10 Milliarden Dollar, umgerechnet rund 13,4 Billionen Won, in einen Fonds für Künstliche Intelligenz und Halbleiter investieren wird.\n Die Investition soll \nindirekt über die Gründung eines externen Fonds erfolgen,\n der von einem noch zu bestimmenden Vermögensverwalter geführt wird. Damit verdoppelt SK Hynix im Grunde sein KI-Engagement in diesem Jahr, denn \ndie beiden in diesem Jahr angekündigten KI-bezogenen Investitionszusagen summieren sich damit auf insgesamt 20 Milliarden Dollar, umgerechnet etwa 26,8 Billionen Won.\n Das Geld stammt aus den Rekordgewinnen, die der Speicherboom rund um KI-Rechenzentren dem Unternehmen beschert hat.\n===\nUnd dann ist da noch das ungelöste Ringen um das US-Chip-Exportgesetz, das wir hier bereits in den vergangenen Tagen verfolgt haben. Nachdem Kongress und Senat das Maßnahmenpaket einstimmig verabschiedet haben, liegt der Ball nun bei Präsident Trump. Neue Berichte zeigen, dass er weiterhin zögert. \nTrump hat demnach gewarnt, dass die neue Gesetzgebung zur Beschränkung des Exports fortschrittlicher KI-Chips nach China einen groß angelegten Handelskrieg auslösen könnte,\n wie das Wall Street Journal berichtete. Gleichzeitig \nbezeichnete Trump das Gesetz zunächst nur mit den Worten, man werde sehen, ob er es unterschreibe.\n China wiederum erwägt als Reaktion offenbar eigene Exportbeschränkungen bei seltenen Erden. Das zeigt, wie sehr sich der ursprünglich von Sicherheitsbedenken getriebene Chip-Streit inzwischen zu einem handfesten handelspolitischen Pokerspiel zwischen Washington und Peking entwickelt hat, mit der gesamten KI-Chip-Lieferkette als Faustpfand.\n===\nDas war's für heute. Zusammengefasst: Sam Altman will mit einer neuen Bundesbehörde die Entwicklung der mächtigsten KI-Systeme einhegen, China öffnet mit GLM-5.4 ein weiteres starkes Modell für alle, SK Hynix pumpt Milliarden in die nächste KI-Investitionsrunde, und in Washington bleibt offen, ob Trump das schärfere Chip-Exportgesetz unterschreibt oder riskiert, einen Handelskrieg mit Peking anzuheizen. Wir behalten das für euch im Blick. Schönen Tag und bis morgen bei KI Daily."
+}
