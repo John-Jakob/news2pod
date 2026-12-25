@@ -1,0 +1,40 @@
+{
+  "title": "KI Daily – 25. Dezember 2026: Chip-Gesetz, Oracle-Jobabbau, Apple-Sicherheitslücke",
+  "teaser": "Trump unterschreibt das Chip-Exportgesetz gegen China, Oracle erwägt einen massiven Stellenabbau zugunsten von KI-Rechenzentren, und OpenAI-Forscher helfen, eine gefährliche iPhone-Sicherheitslücke zu finden. Das und mehr im heutigen Briefing.",
+  "pubDate": "2026-12-25T06:00:00+01:00",
+  "duration_seconds": 367,
+  "size_bytes": 2942266,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-25/2026-12-25.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 212978,
+    "output_tokens": 5285
+  },
+  "sources": [
+    {
+      "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "source": "reuters.com (via Yahoo/Korea Times)",
+      "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Oracle leaders push to cut 41,000 jobs to fund AI data centers",
+      "source": "Business Insider (via mehrere Nachrichtenagenturen)",
+      "url": "https://www.indiatvnews.com/technology/news/oracle-layoffs-41000-jobs-at-risk-as-ai-spending-soars-employees-face-100-hour-workweeks-2026-12-24-1062710",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "source": "securityweek.com",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "published": "2026-12-23"
+    },
+    {
+      "headline": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "source": "cyberscoop.com",
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+      "published": "2026-12-24"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Freitag, den 25. Dezember 2026.\n\n===\n\nBeginnen wir mit einem echten Update zur Geschichte vom gestrigen Tag. Donald Trump hatte ja offengelassen, ob er das neue Chip-Exportkontrollgesetz gegen China unterschreibt. Jetzt ist die Entscheidung gefallen. Der US-Präsident erklärte am Donnerstag, er werde die Gesetzesverschärfung unterzeichnen, die den Zugang Chinas zu fortschrittlichen amerikanischen KI-Chips weiter einschränkt. Die Gesetzgebung verschärft die US-Exportkontrollen für fortschrittliche Chips und Chip-Fertigungsanlagen, inmitten verstärkter Kontrolle der China-Geschäfte des Branchenführers Nvidia. Peking reagierte prompt mit der Ankündigung von Gegenmaßnahmen. Reuters hatte bereits am Mittwoch berichtet, dass China weitreichende neue Beschränkungen für Exporte seltener Erden erwägt, einschließlich eines möglichen Totalverbots, sollte das Gesetz in Kraft treten. Bemerkenswert dabei: Trump selbst hatte dem Wall Street Journal noch am Dienstag gesagt, das Gesetz würde der US-Chipindustrie schaden und die Beziehungen zu China belasten. Die Unterzeichnung erfolgt zudem kurz nachdem Washington eine sechsmonatige Verlängerung des Handelswaffenstillstands mit China vereinbart hatte, wobei ein ranghoher Regierungsvertreter betonte, diese Verlängerung decke die Exportkontrollen nicht ab. Für die Chipindustrie und globale Lieferketten dürfte das der Beginn einer neuen Phase der Unsicherheit sein, denn amerikanische Hersteller sind in großem Maße von chinesischen Magneten aus seltenen Erden abhängig.\n\n===\n\nEin zweites großes Thema kommt aus der Unternehmenswelt. Laut einem Bericht von Business Insider erwägen einige Oracle-Führungskräfte, mehr als 41.000 Stellen zu streichen, um die globale Mitarbeiterzahl unter 100.000 zu drücken. Das wäre ein massiver Einschnitt gegenüber den rund 141.000 Beschäftigten Ende Mai 2026. Ziel ist es, Kapital für den Ausbau der KI-Infrastruktur des Unternehmens freizusetzen. Die betroffenen Stellen sollen vor allem Softwareentwickler, Ingenieure und Mitarbeiter im Rechenzentrumsbetrieb betreffen. Gleichzeitig will Oracle seine gesamte Rechenzentrumskapazität von derzeit etwa drei Gigawatt auf zehn Gigawatt bis Ende des Geschäftsjahres 2028 steigern. Berichten zufolge haben Mitarbeiter und Führungskräfte zuletzt Nachtschichten und Arbeitswochen von bis zu 100 Stunden erlebt, während das Unternehmen sein KI-Infrastrukturgeschäft beschleunigt. Oracle hat die Pläne bislang nicht offiziell bestätigt, doch das Beispiel zeigt exemplarisch ein Muster, das wir in den vergangenen Wochen bei mehreren Tech-Konzernen gesehen haben: Massive Investitionen in KI-Rechenzentren gehen Hand in Hand mit Sparmaßnahmen beim Personal.\n\n===\n\nKommen wir zu einem sicherheitsrelevanten Thema, das zeigt, wie KI-Modelle mittlerweile auch bei der Entdeckung von Schwachstellen eine Rolle spielen. Apple hat mit dem Update iOS und iPadOS 27.3.1 eine Zero-Day-Schwachstelle geschlossen, die nach Angaben des Unternehmens in einem äußerst ausgeklügelten Angriff gegen gezielt ausgewählte Personen ausgenutzt worden sein könnte. Die Lücke, bekannt als CVE-2026-145459, betrifft die MobileBackup-Komponente und ermöglicht durch eine manipulierte SQLite-Datenbank die Ausführung von beliebigem Code. Apple dankte dabei Maddie Stone von OpenAI und Bill Marczak vom Citizen Lab der Universität Toronto für die Meldung der Schwachstelle. Besonders interessant: Stone berichtete, dass OpenAIs neues Cybersicherheitsmodell GPT-6.2 Cyber bei der Untersuchung geholfen habe. Bei einer zweiten geschlossenen Lücke, einem Zertifikatsvalidierungsfehler in BoringSSL, wurden zudem Forscher von OpenAI Codex Security und von Anthropic Research als Melder genannt. Diese Episode unterstreicht einen Trend, den wir in den letzten Tagen verstärkt beobachten: KI-Unternehmen werden zunehmend selbst zu aktiven Akteuren in der Cybersicherheitsforschung, indem ihre Modelle helfen, gefährliche Schwachstellen aufzuspüren, bevor sie größeren Schaden anrichten können.\n\n===\n\nDas waren die wichtigsten Entwicklungen dieses Tages. Zusammengefasst zeigt sich ein Bild, das wir auch in den kommenden Tagen weiter verfolgen sollten: Die geopolitische Auseinandersetzung um Chip-Exporte zwischen Washington und Peking nimmt mit der angekündigten Unterschrift Trumps eine neue Dynamik an, während die Antwort Chinas bei seltenen Erden noch aussteht. Parallel zeigt der Fall Oracle, wie stark der Bau von KI-Rechenzentren inzwischen die Personalstrategien großer Technologiekonzerne prägt. Und die Vorfälle bei Apple erinnern daran, dass KI-Modelle längst nicht nur Chatbots antreiben, sondern auch im Hintergrund an der digitalen Sicherheitsinfrastruktur mitarbeiten. Wir bleiben für dich dran und melden uns morgen wieder mit dem nächsten KI Daily-Briefing. Bis dahin, einen schönen zweiten Weihnachtsfeiertag und alles Gute."
+}
