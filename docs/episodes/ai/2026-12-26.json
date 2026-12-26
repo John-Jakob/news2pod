@@ -1,0 +1,64 @@
+{
+  "title": "KI Daily – 26. Dezember 2026: New Yorks Rechenzentrums-Gesetz, Papst warnt vor KI, Cohere-Fusion",
+  "teaser": "New York bremst den Rechenzentrums-Boom per Gesetz, Papst Leo mahnt zu einem \"Weckruf\" bei Künstlicher Intelligenz, und Cohere schließt die Fusion mit Aleph Alpha ab. Außerdem: Claude Opus 5.6 an der Spitze der Intelligenz-Rangliste und Indiens Vorstoß zur KI-Regulierung.",
+  "pubDate": "2026-12-26T06:00:00+01:00",
+  "duration_seconds": 327,
+  "size_bytes": 2621274,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-26/2026-12-26.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 119081,
+    "output_tokens": 5141
+  },
+  "sources": [
+    {
+      "headline": "Hochul signs new data center protections into law",
+      "source": "abc7ny.com",
+      "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "New York enacts data-center rules and extends permitting pause",
+      "source": "ai.info",
+      "url": "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds",
+      "published": "2026-12-25"
+    },
+    {
+      "headline": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "source": "cnn.com",
+      "url": "https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "published": "2026-12-25"
+    },
+    {
+      "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "source": "yahoo.com (AFP)",
+      "url": "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html",
+      "published": "2026-12-25"
+    },
+    {
+      "headline": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+      "source": "thecanadianpressnews.ca",
+      "url": "https://www.thecanadianpressnews.ca/business/cohere-completes-merger-with-germanys-aleph-alpha-to-grow-sovereign-ai-capacity/article_61483e97-e7f0-5733-a921-9f90977f41b7.html",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Cohere closes Aleph Alpha merger, forms $35.7B sovereign AI group",
+      "source": "dealroom.co",
+      "url": "https://dealroom.co/news/184583-cohere-closes-aleph-alpha-merger-forms-35-7b-sovereign-ai-group/",
+      "published": "2026-12-24"
+    },
+    {
+      "headline": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "source": "artificialanalysis.ai (via GitHub AI news aggregator)",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-26"
+    },
+    {
+      "headline": "India seeks views on AI law and liability for autonomous agents",
+      "source": "ai.info",
+      "url": "https://ai.info/daily/2026-12-26",
+      "published": "2026-12-26"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Saturday, 26. December 2026.\n\nWir beginnen heute mit einer regulatorischen Entscheidung aus den USA, die für die gesamte KI-Infrastrukturbranche Signalwirkung hat. Die Gouverneurin des Bundesstaats New York, Kathy Hochul, hat kurz vor Weihnachten ein weitreichendes Gesetz unterschrieben, das den Bau großer Rechenzentren deutlich stärker reguliert. Das sogenannte Responsible Data Center Development Act verlängert eine bestehende Pause für den Bau sogenannter Hyperscale-Rechenzentren bis Ende 2027.\n\n===\n\nKonkret müssen Anlagen mit einer Leistung von mindestens zwanzig Megawatt künftig bis zum Jahr 2040 mindestens siebzig Prozent ihres Stroms aus erneuerbaren Quellen beziehen. Zusätzlich fallen bestimmte Steuervergünstigungen weg. Für besonders große Projekte ab 36 Megawatt gelten noch strengere Regeln: Betreiber müssen öffentliche Anhörungen in den betroffenen Gemeinden abhalten und rechtlich bindende Vereinbarungen über Investitionen in die lokale Infrastruktur treffen, bevor sie eine Umweltgenehmigung erhalten. Das Gesetz folgt auf eine Verordnung vom Juli 2026, mit der Hochul eine einjährige Pause für Hyperscale-Anlagen verhängt hatte, und reagiert auf wachsenden Widerstand von Anwohnern gegen den Boom der KI-Rechenzentren, der Stromnetze und Wasserressourcen vielerorts stark belastet.\n\n===\n\nZu Weihnachten hat sich auch Papst Leo XIV. deutlich zum Thema Künstliche Intelligenz geäußert. In seiner traditionellen Urbi-et-Orbi-Botschaft vom Petersplatz sagte er, die Welt brauche angesichts des technologischen Fortschritts und der Missachtung internationalen Rechts einen Weckruf. Wörtlich rief er dazu auf, aufzuwachen, aufzustehen und sich wieder bewusst zu machen, was es bedeutet, Mensch zu sein und menschlich zu handeln. Damit setzt der Papst ein Thema fort, das seit seiner Wahl im Mai 2025 zu den zentralen Anliegen seines Pontifikats gehört. Bereits im Frühjahr hatte er eine eigene Enzyklika zum Thema Künstliche Intelligenz veröffentlicht, in der er strenge ethische Grenzen für den Einsatz der Technologie forderte, insbesondere im militärischen Bereich.\n\n===\n\nAuf der Unternehmensseite gibt es eine bedeutende Konsolidierung im europäischen KI-Markt zu vermelden. Das kanadische Unternehmen Cohere hat seine Fusion mit dem deutschen KI-Labor Aleph Alpha offiziell abgeschlossen, nachdem alle nötigen behördlichen Genehmigungen vorlagen. Die Vereinbarung war bereits im April angekündigt und im September vertraglich besiegelt worden. Das neue, zusammengeschlossene Unternehmen tritt künftig weltweit unter der Marke Cohere auf, mit Standorten in Toronto und Berlin sowie einem Forschungszentrum in Heidelberg. Aleph Alphas bisheriger Co-Chef Ilhan Scheer wird Chief Operating Officer des neuen Unternehmens, Mitgründer Samuel Weinbach übernimmt die Rolle des Chief Research Officer. Die Fusion wird als Versuch verstanden, eine souveräne, transatlantische Alternative zu den großen amerikanischen und chinesischen KI-Anbietern zu schaffen, mit Blick auf regulierte Branchen und öffentliche Auftraggeber in Europa und Kanada.\n\n===\n\nAuf der Modellseite sorgt eine neue Rangliste für Gesprächsstoff. Laut der Plattform Artificial Analysis hat Anthropics Claude Opus 5.6 den ersten Platz im sogenannten Intelligence Index übernommen, einer vielbeachteten Bewertung, die verschiedene Sprachmodelle nach ihrer allgemeinen Leistungsfähigkeit vergleicht. Die neue Modellgeneration von Anthropic setzt sich damit an die Spitze eines Wettbewerbs, in dem zuletzt auch Google und OpenAI mit eigenen Spitzenmodellen um die Führungsposition konkurriert hatten.\n\n===\n\nZum Abschluss noch ein Blick auf die regulatorische Front in Asien. Indien hat eine öffentliche Konsultation zur Regulierung Künstlicher Intelligenz gestartet. Die Regierung in Neu-Delhi will unter anderem klären, ob das Land ein eigenes KI-Gesetz braucht und wie die Haftung für autonome KI-Agenten geregelt werden soll, die zunehmend selbstständig Entscheidungen treffen und Aufgaben ausführen. Damit reiht sich Indien in eine wachsende Zahl von Staaten ein, die nach konkreten rechtlichen Antworten auf die rasante Verbreitung autonomer KI-Systeme suchen.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Die Themen Rechenzentren-Regulierung, gesellschaftliche Debatten über das Tempo der KI-Entwicklung und die Konsolidierung der Anbieterlandschaft dürften uns auch in den kommenden Tagen weiter beschäftigen. Wir hören uns morgen wieder. Bis dahin, alles Gute."
+}
