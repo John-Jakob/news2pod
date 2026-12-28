@@ -19,6 +19,33 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 28. Dezember 2026: Wochenend-Rückblick zu Chip-Bill, China-Gesetz, Mistral-Hack</title>
+      <description><![CDATA[<p>Der Wochenend-Rückblick: Trump lässt das Chip-Exportgesetz ohne Unterschrift passieren, China bringt sein KI-Gesetz ins Parlament, Mistral meldet einen Cyberangriff und Nvidia-Chef Jensen Huang will mit eigenen KI-Modellen in die erste Liga.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.axios.com/2026/12/27/trump-chip-exports-china-bill">Trump says he'll let chip export bill 'move forward' but won't sign it</a> <em>(axios.com)</em></li>
+<li><a href="https://www.clickorlando.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/">Trump says he won't sign chips export control bill but it will become law without him</a> <em>(apnews.com (via clickorlando.com))</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235">China submits draft AI bill to top legislature for first review, Xinhua reports</a> <em>(reuters.com)</em></li>
+<li><a href="https://letsdatascience.com/news/mistral-ai-confirms-november-security-incident-in-vibe-sandb-6d999593">Mistral AI confirme avoir été victime d'une cyberattaque</a> <em>(bloomberg.com (via AFP))</em></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html">Jensen Huang: Nvidia Is Going to Be a 'Frontier AI Model Company'</a> <em>(finance.yahoo.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Der Wochenend-Rückblick: Trump lässt das Chip-Exportgesetz ohne Unterschrift passieren, China bringt sein KI-Gesetz ins Parlament, Mistral meldet einen Cyberangriff und Nvidia-Chef Jensen Huang will mit eigenen KI-Modellen in die erste Liga.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.axios.com/2026/12/27/trump-chip-exports-china-bill">Trump says he'll let chip export bill 'move forward' but won't sign it</a> <em>(axios.com)</em></li>
+<li><a href="https://www.clickorlando.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/">Trump says he won't sign chips export control bill but it will become law without him</a> <em>(apnews.com (via clickorlando.com))</em></li>
+<li><a href="https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235">China submits draft AI bill to top legislature for first review, Xinhua reports</a> <em>(reuters.com)</em></li>
+<li><a href="https://letsdatascience.com/news/mistral-ai-confirms-november-security-incident-in-vibe-sandb-6d999593">Mistral AI confirme avoir été victime d'une cyberattaque</a> <em>(bloomberg.com (via AFP))</em></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html">Jensen Huang: Nvidia Is Going to Be a 'Frontier AI Model Company'</a> <em>(finance.yahoo.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Der Wochenend-Rückblick: Trump lässt das Chip-Exportgesetz ohne Unterschrift passieren, China bringt sein KI-Gesetz ins Parlament, Mistral meldet einen Cyberangriff und Nvidia-Chef Jensen Huang will mit eigenen KI-Modellen in die erste Liga.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-28</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-28/2026-12-28.mp3" length="2552101" type="audio/mpeg"/>
+      <itunes:duration>5:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 26. Dezember 2026: New Yorks Rechenzentrums-Gesetz, Papst warnt vor KI, Cohere-Fusion</title>
       <description><![CDATA[<p>New York bremst den Rechenzentrums-Boom per Gesetz, Papst Leo mahnt zu einem "Weckruf" bei Künstlicher Intelligenz, und Cohere schließt die Fusion mit Aleph Alpha ab. Außerdem: Claude Opus 5.6 an der Spitze der Intelligenz-Rangliste und Indiens Vorstoß zur KI-Regulierung.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -901,37 +928,6 @@
       <guid isPermaLink="false">ai-2026-11-24</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-24/2026-11-24.mp3" length="3117809" type="audio/mpeg"/>
       <itunes:duration>6:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 23. November 2026: Wochenend-Rückblick zwischen Markt-Nerven und Riemann-Beweis</title>
-      <description><![CDATA[<p>Der Wochenend-Rückblick: Nvidia und die Asien-Börsen zittern weiter, ein Claude-gestützter Beweis der Riemann-Vermutung sorgt für Jubel und Streit, und Amazon sowie Databricks zeigen, dass trotz Crash-Stimmung Milliarden fließen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.nzz.ch/finanzen/anthropics-kursverluste-setzen-sich-in-asien-teilweise-fort-ld.10071986">Anthropics Kursverluste setzen sich in Asien teilweise fort – Nvidia-Aktie bricht binnen Woche um 23 Prozent ein</a> <em>(nzz.ch)</em></li>
-<li><a href="https://www.yahoo.com/news/science/articles/anthropic-mathematician-claims-claude-helped-190054374.html">Anthropic Mathematician Claims Claude Helped Prove 167-Year-Old Riemann Hypothesis</a> <em>(yahoo.com (AP))</em></li>
-<li><a href="https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/">The AI Riemann hypothesis proof is true, independent mathematicians confirm</a> <em>(scientificamerican.com)</em></li>
-<li><a href="https://kucoin.com/news/flash/anthropic-and-claude-s-riemann-hypothesis-proof-sparks-debate-over-validity">Anthropic and Claude's proof of the Riemann Hypothesis sparks debate over its validity</a> <em>(kucoin.com)</em></li>
-<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/amazon-nears-7-5-billion-purchase-of-ai-startup-decart/">Amazon Nears $7.5 Billion Deal for AI Startup Decart</a> <em>(pymnts.com (FT))</em></li>
-<li><a href="https://x.com/AGTPinsights/status/2124691694138339640">Databricks is in early talks to raise a Series N at a $225 billion valuation</a> <em>(x.com / WSJ)</em></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/trump-threatens-tax-us-companies-003837936.html">Trump threatens tax on U.S. companies building AI data centers overseas</a> <em>(yahoo.com (AP))</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Der Wochenend-Rückblick: Nvidia und die Asien-Börsen zittern weiter, ein Claude-gestützter Beweis der Riemann-Vermutung sorgt für Jubel und Streit, und Amazon sowie Databricks zeigen, dass trotz Crash-Stimmung Milliarden fließen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.nzz.ch/finanzen/anthropics-kursverluste-setzen-sich-in-asien-teilweise-fort-ld.10071986">Anthropics Kursverluste setzen sich in Asien teilweise fort – Nvidia-Aktie bricht binnen Woche um 23 Prozent ein</a> <em>(nzz.ch)</em></li>
-<li><a href="https://www.yahoo.com/news/science/articles/anthropic-mathematician-claims-claude-helped-190054374.html">Anthropic Mathematician Claims Claude Helped Prove 167-Year-Old Riemann Hypothesis</a> <em>(yahoo.com (AP))</em></li>
-<li><a href="https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/">The AI Riemann hypothesis proof is true, independent mathematicians confirm</a> <em>(scientificamerican.com)</em></li>
-<li><a href="https://kucoin.com/news/flash/anthropic-and-claude-s-riemann-hypothesis-proof-sparks-debate-over-validity">Anthropic and Claude's proof of the Riemann Hypothesis sparks debate over its validity</a> <em>(kucoin.com)</em></li>
-<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/amazon-nears-7-5-billion-purchase-of-ai-startup-decart/">Amazon Nears $7.5 Billion Deal for AI Startup Decart</a> <em>(pymnts.com (FT))</em></li>
-<li><a href="https://x.com/AGTPinsights/status/2124691694138339640">Databricks is in early talks to raise a Series N at a $225 billion valuation</a> <em>(x.com / WSJ)</em></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/trump-threatens-tax-us-companies-003837936.html">Trump threatens tax on U.S. companies building AI data centers overseas</a> <em>(yahoo.com (AP))</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Der Wochenend-Rückblick: Nvidia und die Asien-Börsen zittern weiter, ein Claude-gestützter Beweis der Riemann-Vermutung sorgt für Jubel und Streit, und Amazon sowie Databricks zeigen, dass trotz Crash-Stimmung Milliarden fließen.</itunes:summary>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-23</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-23/2026-11-23.mp3" length="2772993" type="audio/mpeg"/>
-      <itunes:duration>5:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

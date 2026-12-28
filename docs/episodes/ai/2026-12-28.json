@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 28. Dezember 2026: Wochenend-Rückblick zu Chip-Bill, China-Gesetz, Mistral-Hack",
+  "teaser": "Der Wochenend-Rückblick: Trump lässt das Chip-Exportgesetz ohne Unterschrift passieren, China bringt sein KI-Gesetz ins Parlament, Mistral meldet einen Cyberangriff und Nvidia-Chef Jensen Huang will mit eigenen KI-Modellen in die erste Liga.",
+  "pubDate": "2026-12-28T06:00:00+01:00",
+  "duration_seconds": 318,
+  "size_bytes": 2552101,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-28/2026-12-28.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 197081,
+    "output_tokens": 4707
+  },
+  "sources": [
+    {
+      "headline": "Trump says he'll let chip export bill 'move forward' but won't sign it",
+      "source": "axios.com",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "published": "2026-12-27"
+    },
+    {
+      "headline": "Trump says he won't sign chips export control bill but it will become law without him",
+      "source": "apnews.com (via clickorlando.com)",
+      "url": "https://www.clickorlando.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+      "published": "2026-12-27"
+    },
+    {
+      "headline": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "source": "reuters.com",
+      "url": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
+      "published": "2026-12-28"
+    },
+    {
+      "headline": "Mistral AI confirme avoir été victime d'une cyberattaque",
+      "source": "bloomberg.com (via AFP)",
+      "url": "https://letsdatascience.com/news/mistral-ai-confirms-november-security-incident-in-vibe-sandb-6d999593",
+      "published": "2026-12-27"
+    },
+    {
+      "headline": "Jensen Huang: Nvidia Is Going to Be a 'Frontier AI Model Company'",
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
+      "published": "2026-12-27"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Montag, den 28. Dezember 2026. Da heute die erste Ausgabe nach dem Wochenende ist, blicken wir diesmal auf die wichtigsten Entwicklungen von Samstag und Sonntag zurück.\n\n===\n\nDie größte Überraschung kam aus Florida. Donald Trump hatte zuletzt noch angekündigt, das neue Gesetz zur Verschärfung der Chip-Exportkontrollen gegenüber China zu unterschreiben. Am Sonntag vollzog er dann eine Kehrtwende. Trump erklärte, er werde den sogenannten Export Controls Modernization Act nicht unterschreiben, weil das Gesetz unnötig sei und der Beziehung zu China massiv schade. Gleichzeitig deutete er an, kein Veto einzulegen, wodurch das Gesetz ohne seine Unterschrift in Kraft treten kann. Das wäre erst das dritte Mal in seinen beiden Amtszeiten, dass ein Gesetz ohne sein Signum rechtskräftig wird. Der Kongress hatte die Vorlage, die schärfere Exportregeln für fortschrittliche KI-Chips und Chip-Fertigungsanlagen vorsieht, zuvor mit breiter überparteilicher Mehrheit verabschiedet. Peking hatte die Pläne bereits scharf kritisiert und mit Gegenmaßnahmen gedroht, was den Handelsstreit zwischen den beiden Ländern weiter anheizen dürfte.\n\n===\n\nAuch aus Peking selbst gibt es Neues zur Regulierung. Das chinesische Gesetz zur künstlichen Intelligenz wurde am Montag dem Ständigen Ausschuss des Nationalen Volkskongresses zur ersten Lesung vorgelegt, wie die Nachrichtenagentur Xinhua berichtete. Der Entwurf umfasst sechs Kapitel und einundachtzig Artikel und sieht ein abgestuftes Aufsichtssystem vor, das klare rechtliche Haftung für Unternehmen festlegt, die ihren Sicherheitspflichten nicht nachkommen. Zudem soll ein nationaler Koordinationsmechanismus für KI geschaffen werden. Das Gesetz ist damit noch nicht verabschiedet, die Beratungen laufen bis Donnerstag. Peking positioniert sich damit als dritter großer Regulierungsblock neben der Europäischen Union und den USA, allerdings mit einem deutlich stärkeren Fokus auf staatliche Koordination der KI-Entwicklung.\n\n===\n\nSicherheitsthema Nummer eins am Wochenende war ein Vorfall beim französischen KI-Unternehmen Mistral. Laut einem von Bloomberg zitierten Bericht der Nachrichtenagentur AFP bestätigte Mistral, dass unbekannte Dritte unautorisierten Zugriff auf eine begrenzte Anzahl von sogenannten Vibe-Sandboxes erhalten haben, also temporäre Cloud-Arbeitsbereiche, die von den Programmier- und Arbeitsassistenten Vibe Code und Vibe Work genutzt werden. Betroffen waren Sandboxes, die am 3. und 4. November angelegt wurden. Potenziell einsehbar waren Quellcode aus GitHub-Repositories, hochgeladene Dateien sowie Sitzungsverläufe und darin enthaltene Zugangsdaten. Mistral erklärte, der Angriff sei innerhalb weniger Stunden eingedämmt worden, kann aber nicht mit Sicherheit sagen, welche Daten tatsächlich kopiert wurden. Nutzer, die in diesem Zeitfenster mit Vibe gearbeitet haben, sollten ihre Zugangsschlüssel vorsorglich erneuern.\n\n===\n\nZum Abschluss ein Blick auf Nvidia. Firmenchef Jensen Huang hat in einem Podcast-Gespräch, das über das Wochenende weiter für Gesprächsstoff sorgte, angekündigt, dass Nvidia künftig selbst als sogenanntes Frontier-AI-Model-Unternehmen auftreten will. Huang sagte, Nvidia sei mit Ausnahme von Sprachmodellen bereits an der Spitze in Bereichen wie physischer KI, Robotik, autonomem Fahren und Biologie, und verwies auf die offenen Modellfamilien Cosmos, Groot, Alpamayo und BioNeMo. Beim Sprachmodell Nemotron soll die nächste Version das Unternehmen näher an die Spitze bringen, während Partner wie Mistral, Perplexity und Cognition die Modelle für spezialisierte Anwendungen weitertrainieren. Nvidia rechnet nicht damit, die großen Allzweckmodelle von OpenAI, Anthropic, Google oder xAI zu überholen, will aber in der Breite mitmischen. Parallel berichtete die New York Times, dass SpaceX inzwischen Nvidias größter Einzelkunde ist und im kommenden Jahr Chips im Wert von rund zweihundertfünfzig Milliarden Dollar kaufen soll, was Nvidia zugleich zu einem engen Partner und einem möglichen Konkurrenten im Modellgeschäft macht.\n\n===\n\nDas war dein KI Daily-Wochenendrückblick. Besonders spannend bleibt diese Woche, ob das amerikanische Chip-Exportgesetz tatsächlich ohne Trumps Unterschrift in Kraft tritt und wie Peking auf die eigene Gesetzesinitiative reagiert. Wir halten dich auf dem Laufenden. Bis morgen, und einen guten Start in die Woche."
+}
