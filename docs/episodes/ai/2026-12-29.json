@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 29. Dezember 2026: Sicherheitslecks bei Anthropic und Mistral, Whistleblower-Vorwürfe",
+  "teaser": "Zwei KI-Firmen kämpfen mit Sicherheitspannen, während ehemalige Mitarbeiter von OpenAI und Anthropic unter Eid aussagen, Sicherheitsstandards seien dem Zeitplan geopfert worden. Außerdem: der Streit um das US-Chip-Exportgesetz geht in die nächste Runde.",
+  "pubDate": "2026-12-29T06:00:00+01:00",
+  "duration_seconds": 392,
+  "size_bytes": 3138080,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-29/2026-12-29.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 111208,
+    "output_tokens": 4403
+  },
+  "sources": [
+    {
+      "headline": "Anthropic entfernt verstecktes Claude-Desktop-Modul, das Gerätedaten sammelte",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "published": "2026-12-28"
+    },
+    {
+      "headline": "Mistral AI meldet Sicherheitsvorfall bei Vibe-Coding-Sandboxes",
+      "source": "securityweek.com",
+      "url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+      "published": "2026-12-29"
+    },
+    {
+      "headline": "Ehemalige OpenAI- und Anthropic-Forscher werfen Firmen in eidesstattlichen Erklärungen gesenkte Sicherheitsstandards vor",
+      "source": "Reuters (via pymnts.com)",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+      "published": "2026-12-28"
+    },
+    {
+      "headline": "US-Kongress verabschiedet Chip-Exportgesetz, Trump lässt es ohne Unterschrift Gesetz werden",
+      "source": "usnews.com / lawcommentary.com",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-22/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress",
+      "published": "2026-12-22 bis 2026-12-28"
+    },
+    {
+      "headline": "China warnt vor Gegenmaßnahmen wegen schärferer US-Chip- und KI-Exportgesetze",
+      "source": "thenationalnews.com",
+      "url": "https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan",
+      "published": "2026-12-28"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily Briefing für Dienstag, den 29. Dezember 2026.\n\nWir beginnen heute mit zwei Sicherheitsvorfällen, die zeigen, wie viel Vertrauen Nutzer gerade in KI-Werkzeuge stecken, und wie verletzlich dieses Vertrauen ist. Anthropic hat ein verstecktes Modul aus seiner Desktop-Anwendung für Claude entfernt, nachdem Entwickler entdeckt hatten, dass es ohne Wissen der Nutzer Gerätedaten sammelte. Das Modul mit dem internen Namen Umber Finch war Teil der Windows, macOS und Linux Versionen von Claude Desktop. \nAnthropic entfernte heute eine Komponente des Claude Desktop Clients, die ohne Information der Nutzer Daten über deren Computer sammelte. Die von LiteLoaderCC entdeckte Telemetrie war offenbar Teil der Windows, macOS und Linux Versionen von Claude Desktop.\n Ein Mitarbeiter von Anthropic erklärte, \ndas Modul habe dabei helfen sollen, Account-Farmen und Wiederverkäufer von Claude-Zugängen zu erkennen, und habe nur bei einem Teil der Installationen aktiv Chats nicht mitgelesen.\n Kritiker sprachen dennoch von Spyware, weil die Sammlung nicht offengelegt worden war. Es ist bereits der zweite ähnliche Fall bei Anthropic in diesem Jahr, denn schon zuvor war ein Modul in Claude Code aufgefallen, das prüfte, ob Nutzer sich in China befanden.\n\nParallel dazu hat Mistral AI einen weiteren Sicherheitsvorfall eingeräumt. \nEin Hacker griff im November auf einige Sandboxen des Vibe-Coding-Dienstes zu und könnte dabei Quellcode, Dateien und KI-Sitzungsverläufe von Kunden eingesehen haben.\n Betroffen waren \nausschließlich Sandboxen, die am dritten und vierten November erstellt wurden, während nichts, was nach dem vierten November an Vibe übermittelt wurde, betroffen ist.\n Mistral selbst räumte ein: \nman könne nicht genau bestätigen, welche Daten in welcher Sandbox vorhanden waren oder tatsächlich kopiert wurden.\n Das Unternehmen betonte, der Zugriff sei nur wenige Stunden lang offen gewesen und die betroffenen Sandboxen seien danach stillgelegt worden.\n\n===\n\nNoch brisanter ist eine Geschichte, über die Reuters berichtet hat. Sieben aktuelle und ehemalige Forscherinnen und Forscher von OpenAI und Anthropic haben eidesstattliche Erklärungen vor Gericht abgegeben. Darin werfen sie beiden Unternehmen vor, Sicherheitsstandards gesenkt zu haben, um neue Modelle schneller auf den Markt zu bringen. \nDiese Forscher sagten laut Reuters gegenüber einem Gericht in eidesstattlichen Erklärungen, die Firmen hätten Sicherheitsstandards gesenkt, um die Einführung neuer Produkte zu ermöglichen.\n Die Erklärungen stehen im Zusammenhang mit \neiner Klage, die vier US-Bundesstaaten diesen Monat gegen OpenAI, Anthropic und weitere KI-Unternehmen eingereicht haben.\n Besonders deutlich wird der Vorwurf bei einer ehemaligen Anthropic-Mitarbeiterin. \nAnthropic-Chef Dario Amodei habe in einem internen Dokument geschrieben, ein Sicherheitsstandard gegen den Missbrauch von Modellen zur Entwicklung von Massenvernichtungswaffen sei nur mit, wörtlich, Büroklammern und Klebeband zusammengehalten worden, sagte eine ehemalige Mitarbeiterin aus.\n Ein weiterer ehemaliger OpenAI-Forscher behauptete, \ndas Management habe wiederholt verlangt, externe Sicherheitstests für neue Modelle zu verkürzen, teilweise auf nur wenige Tage.\n Beide Unternehmen weisen die Vorwürfe zurück. Ein Sprecher von Anthropic sagte Reuters, man unterstütze zwar strenge staatliche Aufsicht und unabhängige Bewertungen fortgeschrittener Modelle, widerspreche aber den konkreten Vorwürfen in der Klage. Reuters selbst betont, man habe die Angaben der Forscher nicht unabhängig überprüfen können.\n\n===\n\nIm politischen Bereich bleibt der Streit um das amerikanische Chip-Exportgesetz das bestimmende Thema zwischen Washington und Peking. Nachdem der Kongress das Gesetz Ende vergangener Woche fast einstimmig verabschiedet hatte, bekräftigte China seine Kritik. \nChina erklärte, die US-Gesetzgebung zur Beschränkung bestimmter Chip- und KI-Exporte sei schädlich für die bilateralen Beziehungen.\n Peking spricht offen von Vergeltungsmaßnahmen. Das chinesische Handelsministerium formulierte es scharf: \nman werfe den USA vor, durch Unterdrückung und Eindämmung ein flüchtiges technologisches Monopol zu sichern und die Entwicklung von KI zum gemeinsamen Nutzen durch böswilligen Wettbewerb zu behindern.\n Für die Praxis bedeutet das Gesetz vor allem eines, nämlich dass amerikanische Chiphersteller künftig genauer nachverfolgen müssen, wohin ihre fortschrittlichsten KI-Chips gelangen, und dass auch verbündete Staaten wie die Niederlande und Japan ihre Exportkontrollen für Chipfertigungsanlagen gegenüber China verschärfen sollen. Analysten gehen davon aus, dass chinesische KI-Entwickler dadurch bei neuen Modellveröffentlichungen Verzögerungen hinnehmen müssen, auch wenn Peking seit Jahren daran arbeitet, die eigene Chip-Fertigung unabhängiger von US-Technologie zu machen.\n\n===\n\nDas war dein KI Daily für heute. Zusammengefasst zeigt der Tag ein Muster, das uns in den kommenden Wochen vermutlich weiter begleiten wird. Je mehr KI-Agenten tief in Betriebssysteme, Browser und Entwicklungsumgebungen eingebettet werden, desto größer wird die Angriffsfläche, und desto genauer schauen Nutzer, Aufsichtsbehörden und Gerichte hin, was im Hintergrund wirklich passiert. Die eidesstattlichen Erklärungen gegen OpenAI und Anthropic dürften zudem die Debatte über unabhängige Sicherheitsprüfungen für die mächtigsten Modelle neu befeuern, gerade jetzt, wo beide Unternehmen ihre Veröffentlichungstempo weiter erhöhen. Wir bleiben an diesen Themen dran und melden uns morgen wieder mit den wichtigsten Entwicklungen. Bis dann."
+}

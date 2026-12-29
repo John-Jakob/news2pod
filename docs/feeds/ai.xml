@@ -19,6 +19,33 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 29. Dezember 2026: Sicherheitslecks bei Anthropic und Mistral, Whistleblower-Vorwürfe</title>
+      <description><![CDATA[<p>Zwei KI-Firmen kämpfen mit Sicherheitspannen, während ehemalige Mitarbeiter von OpenAI und Anthropic unter Eid aussagen, Sicherheitsstandards seien dem Zeitplan geopfert worden. Außerdem: der Streit um das US-Chip-Exportgesetz geht in die nächste Runde.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/">Anthropic entfernt verstecktes Claude-Desktop-Modul, das Gerätedaten sammelte</a> <em>(siliconangle.com)</em></li>
+<li><a href="https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users">Mistral AI meldet Sicherheitsvorfall bei Vibe-Coding-Sandboxes</a> <em>(securityweek.com)</em></li>
+<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/">Ehemalige OpenAI- und Anthropic-Forscher werfen Firmen in eidesstattlichen Erklärungen gesenkte Sicherheitsstandards vor</a> <em>(Reuters (via pymnts.com))</em></li>
+<li><a href="https://www.usnews.com/news/business/articles/2026-12-22/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress">US-Kongress verabschiedet Chip-Exportgesetz, Trump lässt es ohne Unterschrift Gesetz werden</a> <em>(usnews.com / lawcommentary.com)</em></li>
+<li><a href="https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan">China warnt vor Gegenmaßnahmen wegen schärferer US-Chip- und KI-Exportgesetze</a> <em>(thenationalnews.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Zwei KI-Firmen kämpfen mit Sicherheitspannen, während ehemalige Mitarbeiter von OpenAI und Anthropic unter Eid aussagen, Sicherheitsstandards seien dem Zeitplan geopfert worden. Außerdem: der Streit um das US-Chip-Exportgesetz geht in die nächste Runde.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/">Anthropic entfernt verstecktes Claude-Desktop-Modul, das Gerätedaten sammelte</a> <em>(siliconangle.com)</em></li>
+<li><a href="https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users">Mistral AI meldet Sicherheitsvorfall bei Vibe-Coding-Sandboxes</a> <em>(securityweek.com)</em></li>
+<li><a href="https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/">Ehemalige OpenAI- und Anthropic-Forscher werfen Firmen in eidesstattlichen Erklärungen gesenkte Sicherheitsstandards vor</a> <em>(Reuters (via pymnts.com))</em></li>
+<li><a href="https://www.usnews.com/news/business/articles/2026-12-22/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress">US-Kongress verabschiedet Chip-Exportgesetz, Trump lässt es ohne Unterschrift Gesetz werden</a> <em>(usnews.com / lawcommentary.com)</em></li>
+<li><a href="https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan">China warnt vor Gegenmaßnahmen wegen schärferer US-Chip- und KI-Exportgesetze</a> <em>(thenationalnews.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Zwei KI-Firmen kämpfen mit Sicherheitspannen, während ehemalige Mitarbeiter von OpenAI und Anthropic unter Eid aussagen, Sicherheitsstandards seien dem Zeitplan geopfert worden. Außerdem: der Streit um das US-Chip-Exportgesetz geht in die nächste Runde.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-29</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-29/2026-12-29.mp3" length="3138080" type="audio/mpeg"/>
+      <itunes:duration>6:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 28. Dezember 2026: Wochenend-Rückblick zu Chip-Bill, China-Gesetz, Mistral-Hack</title>
       <description><![CDATA[<p>Der Wochenend-Rückblick: Trump lässt das Chip-Exportgesetz ohne Unterschrift passieren, China bringt sein KI-Gesetz ins Parlament, Mistral meldet einen Cyberangriff und Nvidia-Chef Jensen Huang will mit eigenen KI-Modellen in die erste Liga.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -895,39 +922,6 @@
       <guid isPermaLink="false">ai-2026-11-25</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-25/2026-11-25.mp3" length="3442563" type="audio/mpeg"/>
       <itunes:duration>7:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 24. November 2026: Huang zurück, Markt-Rallye, Grok-Klagen</title>
-      <description><![CDATA[<p>Jensen Huang kehrt überraschend als Nvidia-Chef zurück und löst die größte Tagesrallye seit Jahren aus. Außerdem: OpenAI schlägt branchenweite Entwicklungsgrenzen vor, und zwei US-Bundesstaaten verklagen Musks Grok wegen sexualisierter Deepfakes.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director</a> <em>(sec.gov)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html">Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31%</a> <em>(cnbc.com)</em></li>
-<li><a href="https://thestandard.com.hk/news/article/349420/Morning-Recap-November-24-2026">Trump intervened in Nvidia reinstatement, seeing Huang as key to US open-weight AI, sources say</a> <em>(thestandard.com.hk)</em></li>
-<li><a href="https://en.people.cn/n3/2026/1124/c90000-20522345.html">U.S. stocks surge as Nvidia's Huang reinstatement reignites AI trade</a> <em>(en.people.cn (Xinhua))</em></li>
-<li><a href="https://thestreet.com/technology/openai-pitches-an-industry-brake-after-anthropics-ipo">OpenAI pitches an industry brake days after Anthropic's IPO</a> <em>(thestreet.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html">SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims</a> <em>(cnbc.com)</em></li>
-<li><a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco introduce Shirudo</a> <em>(openai.com)</em></li>
-<li><a href="https://bloomberg.com/news/articles/2026-11-23/anthropic-shares-churn-defying-ai-trade-rally-on-huang-s-return">Anthropic Shares Fluctuate as AI Sector Rallies on Nvidia CEO Return</a> <em>(bloomberg.com)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Jensen Huang kehrt überraschend als Nvidia-Chef zurück und löst die größte Tagesrallye seit Jahren aus. Außerdem: OpenAI schlägt branchenweite Entwicklungsgrenzen vor, und zwei US-Bundesstaaten verklagen Musks Grok wegen sexualisierter Deepfakes.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director</a> <em>(sec.gov)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html">Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31%</a> <em>(cnbc.com)</em></li>
-<li><a href="https://thestandard.com.hk/news/article/349420/Morning-Recap-November-24-2026">Trump intervened in Nvidia reinstatement, seeing Huang as key to US open-weight AI, sources say</a> <em>(thestandard.com.hk)</em></li>
-<li><a href="https://en.people.cn/n3/2026/1124/c90000-20522345.html">U.S. stocks surge as Nvidia's Huang reinstatement reignites AI trade</a> <em>(en.people.cn (Xinhua))</em></li>
-<li><a href="https://thestreet.com/technology/openai-pitches-an-industry-brake-after-anthropics-ipo">OpenAI pitches an industry brake days after Anthropic's IPO</a> <em>(thestreet.com)</em></li>
-<li><a href="https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html">SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims</a> <em>(cnbc.com)</em></li>
-<li><a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco introduce Shirudo</a> <em>(openai.com)</em></li>
-<li><a href="https://bloomberg.com/news/articles/2026-11-23/anthropic-shares-churn-defying-ai-trade-rally-on-huang-s-return">Anthropic Shares Fluctuate as AI Sector Rallies on Nvidia CEO Return</a> <em>(bloomberg.com)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Jensen Huang kehrt überraschend als Nvidia-Chef zurück und löst die größte Tagesrallye seit Jahren aus. Außerdem: OpenAI schlägt branchenweite Entwicklungsgrenzen vor, und zwei US-Bundesstaaten verklagen Musks Grok wegen sexualisierter Deepfakes.</itunes:summary>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-24</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-24/2026-11-24.mp3" length="3117809" type="audio/mpeg"/>
-      <itunes:duration>6:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
