@@ -19,6 +19,35 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 30. Dezember 2026: Gemini-Quellcode gestohlen, Metas KI-Chef in der Kritik</title>
+      <description><![CDATA[<p>Google meldet den Diebstahl von Gemini-Modellcode und zieht das FBI hinzu, während ein Zitat von Metas KI-Chef Alexandr Wang für Aufsehen sorgt. Außerdem: Google schließt sich Anthropic und OpenAI bei neuen Kryptografie-Schutzmaßnahmen an.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.reuters.com">Google says hacker stole code of two Gemini AI models in data breach</a> <em>(reuters.com)</em></li>
+<li><a href="https://www.ynetnews.com/business/article/b1xwl5wmxg">FBI investigates theft of Google's advanced Gemini AI model code</a> <em>(ft.com (via ynetnews.com))</em></li>
+<li><a href="https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html">Google follows Anthropic in blocking AI from breaking 'widely used cryptography'</a> <em>(finance.yahoo.com)</em></li>
+<li><a href="https://ca.finance.yahoo.com/news/meta-ai-chief-said-ai-214014446.html">Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT</a> <em>(nytimes.com (via finance.yahoo.com))</em></li>
+<li><a href="https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html">Daily News Coverage: December 30, 2026 — Gemini Code Theft, Singapore Breach &amp; AI Security Deals</a> <em>(thecodew.com)</em></li>
+<li><a href="https://xda-developers.com/openai-takes-potshots-at-anthropic-on-x-followed-by-a-new-reset-for-chatgpt-users">OpenAI takes potshots at Anthropic on X, followed by a new reset for ChatGPT users</a> <em>(xda-developers.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Google meldet den Diebstahl von Gemini-Modellcode und zieht das FBI hinzu, während ein Zitat von Metas KI-Chef Alexandr Wang für Aufsehen sorgt. Außerdem: Google schließt sich Anthropic und OpenAI bei neuen Kryptografie-Schutzmaßnahmen an.</p>
+<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.reuters.com">Google says hacker stole code of two Gemini AI models in data breach</a> <em>(reuters.com)</em></li>
+<li><a href="https://www.ynetnews.com/business/article/b1xwl5wmxg">FBI investigates theft of Google's advanced Gemini AI model code</a> <em>(ft.com (via ynetnews.com))</em></li>
+<li><a href="https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html">Google follows Anthropic in blocking AI from breaking 'widely used cryptography'</a> <em>(finance.yahoo.com)</em></li>
+<li><a href="https://ca.finance.yahoo.com/news/meta-ai-chief-said-ai-214014446.html">Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT</a> <em>(nytimes.com (via finance.yahoo.com))</em></li>
+<li><a href="https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html">Daily News Coverage: December 30, 2026 — Gemini Code Theft, Singapore Breach &amp; AI Security Deals</a> <em>(thecodew.com)</em></li>
+<li><a href="https://xda-developers.com/openai-takes-potshots-at-anthropic-on-x-followed-by-a-new-reset-for-chatgpt-users">OpenAI takes potshots at Anthropic on X, followed by a new reset for ChatGPT users</a> <em>(xda-developers.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary>Google meldet den Diebstahl von Gemini-Modellcode und zieht das FBI hinzu, während ein Zitat von Metas KI-Chef Alexandr Wang für Aufsehen sorgt. Außerdem: Google schließt sich Anthropic und OpenAI bei neuen Kryptografie-Schutzmaßnahmen an.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2026-12-30</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-30/2026-12-30.mp3" length="2710090" type="audio/mpeg"/>
+      <itunes:duration>5:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 29. Dezember 2026: Sicherheitslecks bei Anthropic und Mistral, Whistleblower-Vorwürfe</title>
       <description><![CDATA[<p>Zwei KI-Firmen kämpfen mit Sicherheitspannen, während ehemalige Mitarbeiter von OpenAI und Anthropic unter Eid aussagen, Sicherheitsstandards seien dem Zeitplan geopfert worden. Außerdem: der Streit um das US-Chip-Exportgesetz geht in die nächste Runde.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -891,37 +920,6 @@
       <guid isPermaLink="false">ai-2026-11-26</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-26/2026-11-26.mp3" length="2974867" type="audio/mpeg"/>
       <itunes:duration>6:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 25. November 2026: Angst vor den eigenen Modellen</title>
-      <description><![CDATA[<p>Mitarbeiter von Anthropic und OpenAI warnen vor ihren eigenen unveröffentlichten KI-Modellen, Anthropic rutscht unter den Börsenstart-Preis, Amazon kauft sich für 7,5 Milliarden Dollar bei Decart ein, und OpenAI lässt GPT-6 Proteine designen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://qz.com/anthropic-openai-employees-warn-unreleased-ai-models-unsafe-112426">Anthropic and OpenAI employees warn their best AI models are too unsafe to release</a> <em>(qz.com)</em></li>
-<li><a href="https://finance.yahoo.com/markets/stocks/articles/anthropic-falls-below-ipo-price-122810237.html">Anthropic Falls Below IPO Price. The Threat Wasn't Nvidia, It Came From Inside</a> <em>(finance.yahoo.com)</em></li>
-<li><a href="https://www.huffpost.com/entry/ap-financial-markets-nvidia-stock-market_n_6b05f9c8e4b03d22835f5187">Drops for Nvidia, Anthropic and other AI stocks drag the markets back down</a> <em>(apnews.com (via huffpost.com))</em></li>
-<li><a href="https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/">Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://www.unite.ai/openai-reports-gpt-6-designs-proteins-with-reasoning-and-code/">OpenAI Reports GPT-6 Designs Proteins With Reasoning and Code</a> <em>(unite.ai)</em></li>
-<li><a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a> <em>(simonwillison.net)</em></li>
-<li><a href="https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-november-25-2026-1aid">Digital Duty of Care Set to Pass Today Amid Scrutiny of AI Companion Apps</a> <em>(dev.to (Australia AI Briefing, citing InnovationAus/ABC News))</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Mitarbeiter von Anthropic und OpenAI warnen vor ihren eigenen unveröffentlichten KI-Modellen, Anthropic rutscht unter den Börsenstart-Preis, Amazon kauft sich für 7,5 Milliarden Dollar bei Decart ein, und OpenAI lässt GPT-6 Proteine designen.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://qz.com/anthropic-openai-employees-warn-unreleased-ai-models-unsafe-112426">Anthropic and OpenAI employees warn their best AI models are too unsafe to release</a> <em>(qz.com)</em></li>
-<li><a href="https://finance.yahoo.com/markets/stocks/articles/anthropic-falls-below-ipo-price-122810237.html">Anthropic Falls Below IPO Price. The Threat Wasn't Nvidia, It Came From Inside</a> <em>(finance.yahoo.com)</em></li>
-<li><a href="https://www.huffpost.com/entry/ap-financial-markets-nvidia-stock-market_n_6b05f9c8e4b03d22835f5187">Drops for Nvidia, Anthropic and other AI stocks drag the markets back down</a> <em>(apnews.com (via huffpost.com))</em></li>
-<li><a href="https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/">Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia</a> <em>(techcrunch.com)</em></li>
-<li><a href="https://www.unite.ai/openai-reports-gpt-6-designs-proteins-with-reasoning-and-code/">OpenAI Reports GPT-6 Designs Proteins With Reasoning and Code</a> <em>(unite.ai)</em></li>
-<li><a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a> <em>(simonwillison.net)</em></li>
-<li><a href="https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-november-25-2026-1aid">Digital Duty of Care Set to Pass Today Amid Scrutiny of AI Companion Apps</a> <em>(dev.to (Australia AI Briefing, citing InnovationAus/ABC News))</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Mitarbeiter von Anthropic und OpenAI warnen vor ihren eigenen unveröffentlichten KI-Modellen, Anthropic rutscht unter den Börsenstart-Preis, Amazon kauft sich für 7,5 Milliarden Dollar bei Decart ein, und OpenAI lässt GPT-6 Proteine designen.</itunes:summary>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-25</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-25/2026-11-25.mp3" length="3442563" type="audio/mpeg"/>
-      <itunes:duration>7:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

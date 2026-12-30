@@ -1,0 +1,52 @@
+{
+  "title": "KI Daily – 30. Dezember 2026: Gemini-Quellcode gestohlen, Metas KI-Chef in der Kritik",
+  "teaser": "Google meldet den Diebstahl von Gemini-Modellcode und zieht das FBI hinzu, während ein Zitat von Metas KI-Chef Alexandr Wang für Aufsehen sorgt. Außerdem: Google schließt sich Anthropic und OpenAI bei neuen Kryptografie-Schutzmaßnahmen an.",
+  "pubDate": "2026-12-30T06:00:00+01:00",
+  "duration_seconds": 338,
+  "size_bytes": 2710090,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-30/2026-12-30.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 121164,
+    "output_tokens": 4744
+  },
+  "sources": [
+    {
+      "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+      "source": "reuters.com",
+      "url": "https://www.reuters.com",
+      "published": "2026-12-29"
+    },
+    {
+      "headline": "FBI investigates theft of Google's advanced Gemini AI model code",
+      "source": "ft.com (via ynetnews.com)",
+      "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
+      "published": "2026-12-30"
+    },
+    {
+      "headline": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+      "published": "2026-12-28"
+    },
+    {
+      "headline": "Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT",
+      "source": "nytimes.com (via finance.yahoo.com)",
+      "url": "https://ca.finance.yahoo.com/news/meta-ai-chief-said-ai-214014446.html",
+      "published": "2026-12-29"
+    },
+    {
+      "headline": "Daily News Coverage: December 30, 2026 — Gemini Code Theft, Singapore Breach & AI Security Deals",
+      "source": "thecodew.com",
+      "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-30-2026.html",
+      "published": "2026-12-30"
+    },
+    {
+      "headline": "OpenAI takes potshots at Anthropic on X, followed by a new reset for ChatGPT users",
+      "source": "xda-developers.com",
+      "url": "https://xda-developers.com/openai-takes-potshots-at-anthropic-on-x-followed-by-a-new-reset-for-chatgpt-users",
+      "published": "2026-12-30"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Mittwoch, 30. Dezember 2026.\n\nWir starten mit der größten Sicherheitsstory der KI-Branche seit langem. Google hat bestätigt, dass ein Hacker Quellcode aus zwei seiner fortschrittlichsten Gemini-Modelle gestohlen hat. Laut Reuters nutzte der Angreifer eine Schwachstelle rund um ein Mitarbeiter-Zugangsdatum, um sich zwischen dem vierundzwanzigsten und fünfundzwanzigsten Dezember Zugriff auf eine Cloud-Testumgebung zu verschaffen. Betroffen waren die Modelle Gemini vier Hydrogen und Gemini vier Carbon, wobei Carbon laut Google das leistungsfähigste Modell mit besonders starken Fähigkeiten in Cybersicherheit, Programmierung und wissenschaftlichem Denken ist. Die Financial Times berichtet, dass Google den Vorfall dem FBI gemeldet hat und mit den Ermittlern zusammenarbeitet, auch wenn die Behörde selbst die Existenz einer Untersuchung weder bestätigt noch dementiert. Eine ehemalige leitende FBI-Beamtin sagte der Financial Times, Länder wie China oder Russland kämen am ehesten als Empfänger des gestohlenen Codes infrage. Experten betonen allerdings, dass es schwierig wäre, die Modelle allein aus dem gestohlenen Code zu rekonstruieren, solange die eigentlichen Modellgewichte nicht ebenfalls kompromittiert wurden. Cybersicherheitsexperten bezeichnen dies als den ersten öffentlich bekannt gewordenen Diebstahl von KI-Modellcode bei einem großen amerikanischen Technologiekonzern. Der Vorfall reiht sich ein in eine Serie von Sicherheitsvorfällen der vergangenen Tage, nach dem Hack bei Mistral AI, und wirft erneut die Frage auf, wie gut führende KI-Labore ihr geistiges Eigentum tatsächlich schützen können.\n\n===\n\nParallel dazu zieht Google bei einem anderen sicherheitsrelevanten Thema nach. Google DeepMind hat am Wochenende bestätigt, dass es Schutzmaßnahmen für seine neuesten Gemini-Modelle Carbon und Neon einführt, um zu verhindern, dass die Systeme zum Brechen weit verbreiteter Verschlüsselung eingesetzt werden. Damit folgt Google auf Anthropic, das ein entsprechendes Verbot bereits am achten Dezember eingeführt hatte, und auf OpenAI, das neun Tage später nachzog. Google DeepMind erklärte, die Nutzung von KI für Kryptoanalyse beschleunige das Risiko, weit verbreitete Verschlüsselungsverfahren zu brechen, rapide. Defensive Cybersicherheitsarbeit bleibt laut Google weiterhin möglich. Hintergrund ist, dass Forscher bei Anthropic und OpenAI unabhängig voneinander Schwächen in Verschlüsselungsverfahren entdeckt haben, die einen Teil der Internetkommunikation absichern. Die zeitliche Nähe der drei Ankündigungen zeigt, wie sehr sich die großen Anbieter inzwischen auf gemeinsame Sicherheitsstandards verständigen, auch wenn sie sich im Wettbewerb um die besten Modelle weiterhin scharf bekämpfen.\n\n===\n\nFür Gesprächsstoff abseits der Technik sorgt unterdessen Metas Chief AI Officer Alexandr Wang. Die New York Times veröffentlichte eine Audioaufnahme einer privaten Veranstaltung mit Silicon-Valley-Gründern, auf der Wang sagte, künstliche Intelligenz werde darin, Geld zu verdienen und Unternehmen aufzubauen, eindeutig besser sein als Menschen. In der Aufnahme bezeichnete er Menschen zudem abwertend als dumm und nutzte dabei eine beleidigende Formulierung gegenüber Menschen mit geistiger Behinderung. Wang entschuldigte sich anschließend öffentlich für die Wortwahl, bestand aber darauf, dass seine Aussagen aus dem Zusammenhang gerissen worden seien, und betonte, er nehme die Risiken von KI ernst. Bemerkenswert ist der Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der wiederholt betont hat, führende KI-Labore sollten menschliche Arbeitskräfte stärken statt sie zu ersetzen. Der Vorfall dürfte die Debatte über die tatsächlichen internen Einschätzungen der KI-Industrie zur Zukunft der Arbeit neu befeuern.\n\n===\n\nZum Abschluss noch ein kurzes Update zur Geschichte rund um die versteckte Datensammel-Funktion in der Claude-Desktop-App, über die wir gestern berichtet hatten. OpenAI hat die Gelegenheit genutzt, um öffentlich über Anthropic zu spotten. Ein OpenAI-Mitarbeiter scherzte auf der Plattform X, man denke ebenfalls über Spyware nach, kündigte stattdessen aber einen kostenlosen Daten-Reset für ChatGPT-Nutzer an. Der Schlagabtausch zeigt, wie unmittelbar die Konkurrenz zwischen OpenAI, Anthropic und Google inzwischen auch öffentlich ausgetragen wird, insbesondere wenn es um das Vertrauen der Nutzer in den Umgang mit ihren Daten geht.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Im Blick behalten solltest du vor allem, wie sich die Ermittlungen rund um den Gemini-Hack weiterentwickeln und ob weitere Details zum Umfang des Datendiebstahls bekannt werden. Wir melden uns morgen wieder mit den wichtigsten Entwicklungen aus der Welt der künstlichen Intelligenz. Bis dahin, alles Gute."
+}
