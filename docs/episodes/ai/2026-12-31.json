@@ -1,0 +1,46 @@
+{
+  "title": "KI Daily – 31. Dezember 2026: Musk vs. Anthropic, Hacker-Nachbeben, Metas KI-Chef entschuldigt sich",
+  "teaser": "Elon Musk streitet mit Anthropic über abtrainierte Claude-Daten bei SpaceX und Tesla, Anthropic wehrt Hackerangriffe nach dem Google-Datenleck ab, und Metas KI-Chef Alexandr Wang entschuldigt sich für abfällige Kommentare über Menschen. Das und mehr im Jahresend-Briefing von KI Daily.",
+  "pubDate": "2026-12-31T06:00:00+01:00",
+  "duration_seconds": 392,
+  "size_bytes": 3143723,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2026-12-31/2026-12-31.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 110922,
+    "output_tokens": 4251
+  },
+  "sources": [
+    {
+      "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "source": "reuters.com (via tradingview.com)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4850LM:0-musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute/",
+      "published": "2026-12-30"
+    },
+    {
+      "headline": "SpaceX covertly used Anthropic's Claude to train Grok, NYT reports",
+      "source": "clashreport.com (NYT/Reuters)",
+      "url": "https://clashreport.com/world/articles/anthropic-cut-off-spacex-and-tesla-from-ai-models-over-grok-training-nyt-says-r270mwc0uii",
+      "published": "2026-12-30"
+    },
+    {
+      "headline": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "source": "reuters.com (via thestar.com.my)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says",
+      "published": "2026-12-31"
+    },
+    {
+      "headline": "Meta AI chief apologizes for leaked remarks on humans ('Humans are so stupid')",
+      "source": "macrumors.com",
+      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+      "published": "2026-12-30"
+    },
+    {
+      "headline": "Meta AI chief apologizes for using a slur at private event",
+      "source": "pbs.org (AP)",
+      "url": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
+      "published": "2026-12-30"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Donnerstag, einunddreißigsten Dezember zweitausendsechsundzwanzig, dem letzten Tag des Jahres.\n\n===\n\nDie größte Geschichte des Tages dreht sich um Elon Musk und Anthropic. Die New York Times berichtete, SpaceX-Ingenieure hätten über mehr als ein Jahr hinweg heimlich Ausgaben von Anthropics Claude-Modell genutzt, um den eigenen Chatbot Grok zu trainieren, und dabei immer wieder neue Umgehungswege gefunden, wenn der Zugang gesperrt wurde. \nFür mehr als ein Jahr nutzte SpaceX Anthropic-Modelle, um Grok zu verbessern, und fand dabei jedes Mal neue Umgehungen, wenn Anthropic den Zugang sperrte.\n Laut Bericht wurden Mitarbeiter von SpaceX und Tesla im November informiert, dass ihr Zugang sofort deaktiviert werde, nachdem Anthropic-Führungskräfte bei SpaceX interveniert hatten. \nAnthropics Führungskräfte hatten das Problem bei den Chefs von SpaceX angesprochen, woraufhin SpaceX den Zugang für die eigenen Mitarbeiter sperrte und auch Teslas Ingenieure den Claude-Zugang verloren, den sie wenige Tage später zurückerhielten.\n Musk selbst stellte die Darstellung öffentlich infrage. \nMusk sagte, er habe den Zugang zu Anthropics KI-Modellen bei SpaceX und Tesla kurzzeitig wegen eines Streits über \"verunreinigte Daten\" gekappt\n, und schrieb auf der Plattform X sinngemäß, nicht Anthropic habe sein Unternehmen abgeschnitten, sondern er selbst habe Anthropic abgeschnitten. Die Marktreaktion blieb nicht aus: \nDie Aktien von SpaceX fielen um mehr als drei Prozent, während Anthropic um etwa ein Prozent zulegte.\n Wer hier wen zuerst blockiert hat, bleibt also umstritten, doch klar ist, dass das Vertrauen zwischen zwei der größten Namen der Branche spürbar gelitten hat.\n\n===\n\nDirekt im Anschluss an den Datendiebstahl bei Google meldet sich nun auch Anthropic zu Wort. Reuters berichtet unter Berufung auf eine mit der Sache vertraute Person, dass auch Anthropic Ziel von Einbruchsversuchen wurde. \nAnthropic entdeckte und vereitelte Versuche, in seine Systeme einzudringen, die den von Google am Dienstag offengelegten ähnelten, was darauf hindeutet, dass die Bemühungen, sensible KI-Daten zu stehlen, breiter angelegt waren als bisher bekannt.\n Im Gegensatz zu Google blieb bei Anthropic offenbar alles unversehrt. \nAnthropic hatte keinen Hinweis darauf, dass etwas gestohlen wurde, und das Unternehmen stellte keine Auswirkungen auf Quellcode, Kunden- oder Mitarbeiterdaten, Modelle oder Modellgewichte fest.\n Anthropic-Chef Dario Amodei nutzte den Vorfall für einen branchenweiten Appell. \nAmodei sagte, Anthropic habe in den vergangenen Monaten einige seiner besten technischen Mitarbeiter in den Sicherheitsbereich verlagert und plane, diese Anstrengungen im Januar zu verstärken, und rief die KI-Branche dazu auf, die Sicherheitsinvestitionen deutlich zu erhöhen, selbst wenn dies die Modellentwicklung verlangsame.\n Es bleibt unklar, ob derselbe Akteur hinter beiden Vorfällen steckt, doch der Fall zeigt, wie sehr Quellcode und Modellgewichte mittlerweile als strategisches Gut gelten, das offenbar systematisch ins Visier genommen wird.\n\n===\n\nEin weiteres großes Thema heute ist eine peinliche Panne für Meta. Die New York Times veröffentlichte Auszüge einer fünfundvierzigminütigen Tonaufnahme von Metas Chief AI Officer Alexandr Wang, der bei einem privaten Gründertreffen im Sommer abfällig über Menschen sprach. Laut Berichten sagte Wang demnach, Künstliche Intelligenz werde besser darin sein, Geld zu verdienen und Unternehmen aufzubauen als Menschen, und nutzte dabei eine beleidigende Formulierung für Menschen mit Lernschwierigkeiten. \nWang sagte den versammelten Unternehmern, man werde alle erkennen, dass die KI offensichtlich besser darin sein werde, Geld zu verdienen als sie, und ergänzte, Menschen seien so dumm, KI werde definitiv besser darin sein, Unternehmen aufzubauen als Menschen.\n Wang entschuldigte sich anschließend öffentlich auf X für seine Wortwahl, bezeichnete die Zitate aber als aus dem Zusammenhang gerissen. \nNach der Veröffentlichung des Times-Artikels entschuldigte sich Wang am Dienstag in einem Beitrag auf der Plattform X und schrieb, er entschuldige sich für die Sprache, die er bei einer privaten Veranstaltung im letzten Sommer benutzt habe.\n Brisant ist dabei vor allem der Widerspruch zur öffentlichen Linie seines Chefs Mark Zuckerberg, der Künstliche Intelligenz stets als demokratisierende Kraft darstellt, \nwährend Wangs Ansichten unter KI-Forschern und Führungskräften zwar nicht ungewöhnlich seien, aber deutlich düsterer ausfielen als das Bild, das Meta und Mark Zuckerberg öffentlich zeichnen.\n\n\n===\n\nDamit reiht sich die Episode ein in eine Serie von Vertrauenskrisen, die derzeit die gesamte Branche begleiten: gestohlener Code bei Google, abgewehrte Angriffe bei Anthropic, ein Sicherheitsvorfall bei Mistral und nun interne Widersprüche zwischen öffentlicher Kommunikation und privaten Aussagen führender KI-Manager. Diese Häufung dürfte den Ruf nach strengerer Aufsicht und mehr Transparenz in der Branche weiter befeuern, ein Thema, das uns voraussichtlich auch ins neue Jahr begleiten wird.\n\n===\n\nDas war dein KI Daily-Briefing zum Jahresausklang zweitausendsechsundzwanzig. Wir beobachten weiter, wie sich der Streit zwischen Musk und Anthropic entwickelt, ob weitere Details zum Google-Datenleck bekannt werden und wie Meta mit den Nachwehen der Wang-Aufnahme umgeht. Vielen Dank fürs Zuhören, einen guten Rutsch ins neue Jahr, und bis morgen bei KI Daily."
+}
