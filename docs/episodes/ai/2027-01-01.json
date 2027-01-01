@@ -1,0 +1,58 @@
+{
+  "title": "KI Daily – 1. Januar 2027: Claude-Tracker-Skandal, Grok 5 startet, neues Mega-Modell",
+  "teaser": "",
+  "pubDate": "2027-01-01T06:00:00+01:00",
+  "duration_seconds": 400,
+  "size_bytes": 3204536,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2027-01-01/2027-01-01.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 122895,
+    "output_tokens": 5543
+  },
+  "sources": [
+    {
+      "headline": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+      "source": "tomshardware.com",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "published": "2026-12-31"
+    },
+    {
+      "headline": "Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate",
+      "source": "finance.biggo.com",
+      "url": "https://finance.biggo.com/news/f9ac3953-54cf-4bdc-9de6-b364a07af87d",
+      "published": "2026-12-31/2027-01-01"
+    },
+    {
+      "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "bleepingcomputer.com",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+      "published": "2026-12-31"
+    },
+    {
+      "headline": "Grok 5 Training Started December 12, Musk Confirms on New Year's Eve",
+      "source": "basenor.com",
+      "url": "https://www.basenor.com/blogs/news/grok-5-training-started-december-12-musk-confirms-on-new-years-eve",
+      "published": "2026-12-31"
+    },
+    {
+      "headline": "River AI Releases River-1-Base, a 2.66T Open-Weight Model",
+      "source": "implicator.ai",
+      "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/",
+      "published": "2026-12-31/2027-01-01"
+    },
+    {
+      "headline": "Colorado Repeals and Replaces the Colorado AI Act",
+      "source": "gtlaw.com",
+      "url": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act",
+      "published": "2027-01-01 (effective date)"
+    },
+    {
+      "headline": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "source": "tamilguardian.com",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "published": "2027-01-01"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für den Freitag, 1. Januar 2027. Ich wünsche dir ein gutes neues Jahr, und wir starten direkt mit einem dicken Brocken aus der Anthropic-Welt.\n===\nUpdate zu den Sicherheitsproblemen bei Anthropic. Nach dem Fall des versteckten Überwachungsmoduls Umber Finch Ende Dezember ist nun ein zweites, separates Tracking-System aufgetaucht. Der KI-Forscher David Bellamy hat Cache-Dateien aus der Mac-Version von Claude Desktop veröffentlicht, die zeigen sollen, dass die App Klartext-Titel privater Chats, Konto-Kennungen und rund fünfundsiebzig Geräte- und Browser-Fingerprint-Daten an den Betrugserkennungs-Dienstleister Sift gesendet hat, getarnt über eine Anthropic-Subdomain. \nDavid Bellamy, an AI Research Scientist, discovered that Claude Desktop on macOS sent private data, including plaintext chat titles, chat URLs, timestamped activity, device fingerprints, and user account IDs, to Sift, a third-party fraud-prevention service. Anthropic lists Sift on its official subprocessor list, though the scope of user data shared with the company was previously unknown.\n Ein weiterer Entwickler bestätigte die Funde unabhängig, auch auf Windows-Systemen. Die Folgen waren unmittelbar spürbar: \nAnthropic-Aktien fielen am Donnerstag um mehr als sieben Prozent, was rund 144 Milliarden Dollar an Marktwert kostete\n, nachdem bereits am Vortag Nutzer wegen des Umber-Finch-Vorfalls eine Sammelklage in San Francisco eingereicht hatten.\n===\nIm Zusammenhang mit der Google-Hacking-Geschichte, über die wir bereits berichtet haben, gibt es ebenfalls ein Update. Anthropic-Chef Dario Amodei hat die zuvor gemeldeten, erfolglosen Angriffsversuche gegen sein Unternehmen nun öffentlich bestätigt. \nAmodei bestätigte die Angriffe und warnte, die KI-Branche müsse ihre Cybersicherheits-Verteidigung deutlich verstärken, selbst wenn das zulasten der Modellentwicklung gehe. Er kündigte an, seit Monaten Top-Mitarbeiter aus der KI-Entwicklung in den Sicherheitsbereich zu verschieben und diese Bemühungen im Januar zu beschleunigen, mit Sicherheit als oberster Priorität für 2027.\n Zudem unterstützt er laut Bericht Gesetzesvorhaben, die verfügbare Rechenkapazitäten für Forschung an erreichte Sicherheitsstandards koppeln sollen.\n===\nBei xAI, inzwischen unter dem Namen SpaceX Super Intelligence firmierend, ist das nächste Grok-Modell angekommen. \nxAI released Grok 5 in beta on 31 December 2026. Es ist ein 1,8 Billionen Parameter großer Looped-Transformer, der auf Programmierung, Ingenieurwesen und Wissensarbeit zielt.\n Elon Musk bestätigte dabei, \ndass das Training erst am 12. Dezember begonnen habe, womit das Modell in rund neunzehn Tagen vom Trainingsstart zur öffentlichen Beta kam\n. Laut Unternehmensangaben \nübertrifft Grok 5 auf realen SpaceX- und Tesla-Ingenieursbenchmarks alle öffentlich verfügbaren Modelle, und auf Indizes wie Artificial Analysis gehört es zu den stärksten Modellen überhaupt.\n Der Zugang bleibt vorerst auf Ultra-Abonnenten und ausgewählte Bewerber beschränkt.\n===\nEin ganz anderes Kaliber kommt von einem Vier-Personen-Startup. River AI, geleitet von xAI-Mitgründer Igor Babuschkin, hat mit River-1-Base ein gewaltiges offenes Sprachmodell veröffentlicht. \nRiver AI sagt, vier Menschen hätten das 2,66-Billionen-Parameter-Modell gebaut, die Trainingskosten beziffert das Unternehmen auf etwa 7,5 Millionen Dollar, entstanden in rund 60 Tagen.\n Nach eigenen Angaben \nschlägt es bei Programmier- und Mathematikaufgaben das Basis-Modell von DeepSeeks V4 Pro, wobei am Donnerstag noch keine unabhängigen Benchmarks vorlagen.\n Die Gewichte stehen auf Hugging Face zur Verfügung und erlauben laut Bericht auch kommerzielle Nutzung.\n===\nAuf regulatorischer Seite beginnt das neue Jahr mit mehreren Gesetzen, die in amerikanischen Bundesstaaten nun greifen. In Colorado \ntritt das überarbeitete Colorado AI Act am 1. Januar 2027 in Kraft und zielt auf automatisierte Entscheidungsfindung bei folgenreichen Entscheidungen ab\n. Ergänzend gilt ab heute auch ein separates Chatbot-Gesetz, das unter anderem \nAltersschätzung, Schutzmaßnahmen für Minderjährige, eine Pflicht zur Offenlegung, dass man mit einer KI spricht, sowie Protokolle bei Selbstgefährdung vorschreibt.\n Auch Kalifornien lässt heute neue Vorschriften zur Kennzeichnung von KI-Herkunft auf Plattformen wirksam werden. Ein regulatorischer Flickenteppich, der zeigt, wie unterschiedlich US-Bundesstaaten das Thema angehen, während es auf Bundesebene weiter an einheitlichen Regeln fehlt.\n===\nZum Abschluss ein gesellschaftlich beunruhigender Fund aus Sri Lanka. Investigative Recherchen haben eine sogenannte Akademie aufgedeckt, die gezielt Hunderte Menschen darin schult, mit KI-generierten Inhalten rassistischen Hass gegen Minderheiten zu verbreiten und diesen massenhaft auf britischen Social-Media-Plattformen zu platzieren. Der Fall zeigt einmal mehr, wie generative KI-Werkzeuge für grenzüberschreitende, organisierte Desinformationskampagnen missbraucht werden können, ein Thema, das Plattformen und Aufsichtsbehörden in diesem Jahr vermutlich weiter beschäftigen wird.\n===\nDas war's für heute. Wir behalten im Blick, wie die Sift-Affäre bei Anthropic sich weiterentwickelt, ob Grok 5 bald für mehr Nutzer geöffnet wird, und wie River AI mit seinem Mega-Modell die Open-Source-Szene aufmischt. Bis morgen bei KI Daily, bleib neugierig."
+}

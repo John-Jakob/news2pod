@@ -19,6 +19,35 @@
       <itunes:email>chat@hh3.info</itunes:email>
     </itunes:owner>
     <item>
+      <title>KI Daily – 1. Januar 2027: Claude-Tracker-Skandal, Grok 5 startet, neues Mega-Modell</title>
+      <description><![CDATA[<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</a> <em>(tomshardware.com)</em></li>
+<li><a href="https://finance.biggo.com/news/f9ac3953-54cf-4bdc-9de6-b364a07af87d">Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate</a> <em>(finance.biggo.com)</em></li>
+<li><a href="https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach">Anthropic confirms failed cyberattacks amid Google AI breach</a> <em>(bleepingcomputer.com)</em></li>
+<li><a href="https://www.basenor.com/blogs/news/grok-5-training-started-december-12-musk-confirms-on-new-years-eve">Grok 5 Training Started December 12, Musk Confirms on New Year's Eve</a> <em>(basenor.com)</em></li>
+<li><a href="https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/">River AI Releases River-1-Base, a 2.66T Open-Weight Model</a> <em>(implicator.ai)</em></li>
+<li><a href="https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act">Colorado Repeals and Replaces the Colorado AI Act</a> <em>(gtlaw.com)</em></li>
+<li><a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite">Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</a> <em>(tamilguardian.com)</em></li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p><strong>Heutige Quellen:</strong></p>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</a> <em>(tomshardware.com)</em></li>
+<li><a href="https://finance.biggo.com/news/f9ac3953-54cf-4bdc-9de6-b364a07af87d">Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate</a> <em>(finance.biggo.com)</em></li>
+<li><a href="https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach">Anthropic confirms failed cyberattacks amid Google AI breach</a> <em>(bleepingcomputer.com)</em></li>
+<li><a href="https://www.basenor.com/blogs/news/grok-5-training-started-december-12-musk-confirms-on-new-years-eve">Grok 5 Training Started December 12, Musk Confirms on New Year's Eve</a> <em>(basenor.com)</em></li>
+<li><a href="https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/">River AI Releases River-1-Base, a 2.66T Open-Weight Model</a> <em>(implicator.ai)</em></li>
+<li><a href="https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act">Colorado Repeals and Replaces the Colorado AI Act</a> <em>(gtlaw.com)</em></li>
+<li><a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite">Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</a> <em>(tamilguardian.com)</em></li>
+</ul>]]></content:encoded>
+      <itunes:summary></itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0100</pubDate>
+      <guid isPermaLink="false">ai-2027-01-01</guid>
+      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2027-01-01/2027-01-01.mp3" length="3204536" type="audio/mpeg"/>
+      <itunes:duration>6:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>KI Daily – 31. Dezember 2026: Musk vs. Anthropic, Hacker-Nachbeben, Metas KI-Chef entschuldigt sich</title>
       <description><![CDATA[<p>Elon Musk streitet mit Anthropic über abtrainierte Claude-Daten bei SpaceX und Tesla, Anthropic wehrt Hackerangriffe nach dem Google-Datenleck ab, und Metas KI-Chef Alexandr Wang entschuldigt sich für abfällige Kommentare über Menschen. Das und mehr im Jahresend-Briefing von KI Daily.</p>
 <p><strong>Heutige Quellen:</strong></p>
@@ -885,39 +914,6 @@
       <guid isPermaLink="false">ai-2026-11-28</guid>
       <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-28/2026-11-28.mp3" length="2164235" type="audio/mpeg"/>
       <itunes:duration>4:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>KI Daily – 27. November 2026: Chip-Stopp, Satelliten und ein neues Gesetz</title>
-      <description><![CDATA[<p>Nvidia stoppt Chiplieferungen nach Südostasien, die FCC erlaubt SpaceX eine Million Rechenzentrum-Satelliten im Orbit, und Australien hat sein Digital Duty of Care-Gesetz tatsächlich verabschiedet. Außerdem: Streit um Jensen Huang und ein chinesisches Betriebssystem für KI-Agenten.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries">Nvidia pauses server chip shipments to four Southeast Asian countries</a> <em>(semafor.com)</em></li>
-<li><a href="https://globetv.app/news/singapore-engages-local-firms-after-nvidia-pauses-chip-shipments-to-southeast-asia-6b09014b02329">Singapore engages local firms after Nvidia pauses chip shipments to Southeast Asia</a> <em>(globetv.app (citing WSJ/TechCrunch))</em></li>
-<li><a href="https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html">SpaceX wins FCC approval to deploy 1 million orbital data center satellites</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.tbsnews.net/worldbiz/usa/us-authorises-spacex-deploy-1-million-satellites-data-centres-space-1615466">US authorises SpaceX to deploy 1 million satellites for data centres in space</a> <em>(reuters.com (via tbsnews.net))</em></li>
-<li><a href="https://www.fastcompany.com/91648939/digital-duty-care-act-passes-australia-opposition-says-law-authoritarian">Digital Duty of Care Act passes in Australia</a> <em>(fastcompany.com)</em></li>
-<li><a href="https://pivotnews.ai/five/australia-s-parliament-passes-online-duty-of-care-law">Australia's Parliament passes online duty of care law covering AI chatbots</a> <em>(pivotnews.ai (citing MediaNama))</em></li>
-<li><a href="https://aiweekly.co/">AI News Today - Schumer accuses Jensen Huang of violating export control law</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai">China Hedge Fund Star Builds Operating System Kernel for AI</a> <em>(bloomberg.com)</em></li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>Nvidia stoppt Chiplieferungen nach Südostasien, die FCC erlaubt SpaceX eine Million Rechenzentrum-Satelliten im Orbit, und Australien hat sein Digital Duty of Care-Gesetz tatsächlich verabschiedet. Außerdem: Streit um Jensen Huang und ein chinesisches Betriebssystem für KI-Agenten.</p>
-<p><strong>Heutige Quellen:</strong></p>
-<ul>
-<li><a href="https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries">Nvidia pauses server chip shipments to four Southeast Asian countries</a> <em>(semafor.com)</em></li>
-<li><a href="https://globetv.app/news/singapore-engages-local-firms-after-nvidia-pauses-chip-shipments-to-southeast-asia-6b09014b02329">Singapore engages local firms after Nvidia pauses chip shipments to Southeast Asia</a> <em>(globetv.app (citing WSJ/TechCrunch))</em></li>
-<li><a href="https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html">SpaceX wins FCC approval to deploy 1 million orbital data center satellites</a> <em>(cnbc.com)</em></li>
-<li><a href="https://www.tbsnews.net/worldbiz/usa/us-authorises-spacex-deploy-1-million-satellites-data-centres-space-1615466">US authorises SpaceX to deploy 1 million satellites for data centres in space</a> <em>(reuters.com (via tbsnews.net))</em></li>
-<li><a href="https://www.fastcompany.com/91648939/digital-duty-care-act-passes-australia-opposition-says-law-authoritarian">Digital Duty of Care Act passes in Australia</a> <em>(fastcompany.com)</em></li>
-<li><a href="https://pivotnews.ai/five/australia-s-parliament-passes-online-duty-of-care-law">Australia's Parliament passes online duty of care law covering AI chatbots</a> <em>(pivotnews.ai (citing MediaNama))</em></li>
-<li><a href="https://aiweekly.co/">AI News Today - Schumer accuses Jensen Huang of violating export control law</a> <em>(aiweekly.co)</em></li>
-<li><a href="https://bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai">China Hedge Fund Star Builds Operating System Kernel for AI</a> <em>(bloomberg.com)</em></li>
-</ul>]]></content:encoded>
-      <itunes:summary>Nvidia stoppt Chiplieferungen nach Südostasien, die FCC erlaubt SpaceX eine Million Rechenzentrum-Satelliten im Orbit, und Australien hat sein Digital Duty of Care-Gesetz tatsächlich verabschiedet. Außerdem: Streit um Jensen Huang und ein chinesisches Betriebssystem für KI-Agenten.</itunes:summary>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
-      <guid isPermaLink="false">ai-2026-11-27</guid>
-      <enclosure url="https://github.com/John-Jakob/news2pod/releases/download/ai-2026-11-27/2026-11-27.mp3" length="3241316" type="audio/mpeg"/>
-      <itunes:duration>6:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
