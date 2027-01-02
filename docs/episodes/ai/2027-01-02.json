@@ -1,0 +1,70 @@
+{
+  "title": "KI Daily – 2. Januar 2027: Chinas AI-Gesetz, Claude-Skandal weitet sich aus, US-Staaten ziehen nach",
+  "teaser": "China legt ein hartes KI-Gesetz mit Abschaltbefugnissen vor, Anthropic gerät wegen seines Datenschutz-Debakels weiter unter Druck, und in mehreren US-Bundesstaaten treten heute neue KI-Regeln in Kraft. Das KI Daily-Briefing für Samstag, den zweiten Januar.",
+  "pubDate": "2027-01-02T06:00:00+01:00",
+  "duration_seconds": 404,
+  "size_bytes": 3237345,
+  "mp3_url": "https://github.com/John-Jakob/news2pod/releases/download/ai-2027-01-02/2027-01-02.mp3",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 114507,
+    "output_tokens": 5236
+  },
+  "sources": [
+    {
+      "headline": "Anthropic admits sharing Claude chat titles, other details with fraud vendor Sift, apologizes",
+      "source": "interestingengineering.com",
+      "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift",
+      "published": "2027-01-01"
+    },
+    {
+      "headline": "Anthropic Says It Mistakenly Shared Claude Chat Titles With Sift",
+      "source": "iclarified.com",
+      "url": "https://www.iclarified.com/104865/anthropic-says-it-mistakenly-shared-claude-chat-titles-with-sift",
+      "published": "2027-01-02"
+    },
+    {
+      "headline": "Days after getting caught, Anthropic pulls the plug on Claude's secret system checks",
+      "source": "tech.yahoo.com (Digital Trends)",
+      "url": "https://tech.yahoo.com/ai/claude/articles/days-getting-caught-anthropic-pulls-124456886.html",
+      "published": "2027-01-01"
+    },
+    {
+      "headline": "Anthropic Shares Fall as Claude Privacy Claims Challenge Its Security Pledge",
+      "source": "journalarta.com",
+      "url": "https://journalarta.com/en/2027/01/02/anthropic-shares-fall-as-claude-privacy-claims-challenge-its-security-pledge/",
+      "published": "2027-01-02"
+    },
+    {
+      "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "source": "The Guardian (via tldrdailynews.com)",
+      "url": "https://tldrdailynews.com/news/business/technology-policy/china-drafts-ai-law-allowing-system-destruction-and-retaliation-against-foreign-curbs-unj4-3hntr",
+      "published": "2027-01-01/02"
+    },
+    {
+      "headline": "China Publishes 81-Article Draft AI Law With Powers to Shut Down Runaway Models",
+      "source": "clashreport.com",
+      "url": "https://clashreport.com/world/articles/china-publishes-81-article-draft-ai-law-with-powers-to-shut-down-runaway-models-8en5aj10gc6",
+      "published": "2027-01-01/02"
+    },
+    {
+      "headline": "Colorado's AI Decision-Making Law Takes Effect, Giving Consumers New Rights to Challenge Automated Decisions",
+      "source": "news.ssbcrack.com",
+      "url": "https://news.ssbcrack.com/colorado-ai-decision-making-law-human-review-january-2027/",
+      "published": "2027-01-01"
+    },
+    {
+      "headline": "State AI laws take effect in Colorado and New York",
+      "source": "theinference.org / The Verge",
+      "url": "https://theinference.org/article/state-ai-laws-take-effect-in-13-states-putting-labs-and-agent-vendors-on-a-72-hour-clock",
+      "published": "2027-01-01/02"
+    },
+    {
+      "headline": "River releases 2.66-trillion-parameter open-weight model",
+      "source": "ai.info",
+      "url": "https://ai.info/daily/2027-01-02",
+      "published": "2027-01-02"
+    }
+  ],
+  "script": "Guten Morgen. Hier ist dein KI Daily-Briefing für Samstag, den zweiten Januar zweitausendsiebenundzwanzig.\n\n===\n\nBeginnen wir in Peking, denn dort ist heute die vielleicht wichtigste regulatorische Meldung der letzten Tage aufgeschlagen. China hat den Entwurf seines ersten umfassenden KI-Gesetzes veröffentlicht, und der Ton ist deutlich schärfer als erwartet. Das Gesetz umfasst einundachtzig Artikel und gibt Behörden die Befugnis, KI-Systeme im Extremfall abzuschalten oder sogar zu zerstören, wenn diese außer Kontrolle geraten. \nDer Entwurf benennt extreme Risiken, darunter KI-Modelle, die sich der menschlichen Kontrolle entziehen, Menschen manipulieren, sowie die Verbreitung biologischer oder nuklearer Waffen und autonome Cyberangriffe.\n Verstöße können laut Entwurf \nmit Geldstrafen bis zu zehn Millionen Yuan geahndet werden\n. Bemerkenswert ist die internationale Reaktion: Der KI-Sicherheitsaktivist Nate Soares sagte gegenüber dem Guardian, \ndieses Gesetz sei zumindest ein Hinweis darauf, dass man mit China Verhandlungen über einen internationalen Vertrag aufnehmen sollte, den beide Länder verifizieren und durchsetzen könnten\n. Allerdings bleibt der Entwurf an einer Stelle hinter internationalen Forderungen zurück, denn er verzichtet \nauf eine verpflichtende unabhängige Sicherheitsprüfung vor der Veröffentlichung von Spitzenmodellen und setzt stattdessen auf unternehmenseigene Einschätzungen\n.\n\n===\n\nBei Anthropic wird der Datenschutz-Skandal rund um Claude inzwischen zur Dauerkrise. Zur Erinnerung, gestern wurde bekannt, dass Claude Desktop Chat-Titel an einen externen Tracker gesendet hat. Heute gibt es ein substanzielles Update, denn Anthropic selbst hat die Angelegenheit ausführlicher eingeräumt. Das Unternehmen bestätigt, dass Chat-, Projekt- und Artefakt-Titel an den Betrugspräventions-Anbieter Sift weitergegeben wurden, und zwar über einen deutlich längeren Zeitraum und auf mehr Produkten als zunächst bekannt. \nBetroffen waren Chat-Titel von Claude im Web und Claude Desktop über alle Abo-Pläne hinweg zwischen Juni zweitausendvierundzwanzig und Dezember zweitausendsechsundzwanzig, außerdem Claude Code im Web von Januar bis Mai zweitausendsechsundzwanzig, Claude Code auf Claude Desktop das ganze Jahr zweitausendsechsundzwanzig über, und Claude Duet im Web und auf dem Desktop von September bis Dezember.\n Brisant ist zudem, dass laut Anthropic einige Titel den exakten Wortlaut von Nutzereingaben enthalten konnten, und dass in begrenztem Umfang auch \nmobile Standortdaten an Sift übermittelt wurden\n. Vollständige Gesprächsinhalte seien laut Unternehmen aber nie geteilt worden. Parallel dazu hat Anthropic auf den zweiten Skandal der Woche reagiert und das umstrittene Geräte-Scan-Modul namens Umber Finch aus Claude Desktop entfernt. Das Unternehmen verspricht, bereits gesammelte Daten zu löschen, und betont, \nman habe weder Chats noch Dokumente noch irgendetwas Getipptes gelesen\n. Die Marktreaktion lässt nicht lange auf sich warten, denn laut einem Bericht vom zweiten Januar sind die Anthropic-Aktien nach den Vorwürfen um Claudes durchgesickerte private Chat-Titel gefallen, was die zuvor verkündete Sicherheits-Agenda des Unternehmens nun auf die Probe stellt.\n\n===\n\nWährend Anthropic mit seinem Datenschutzproblem kämpft, treten heute in den USA gleich mehrere neue KI-Gesetze in Kraft, die genau solche Fälle künftig regulieren sollen. In Colorado ist die überarbeitete Fassung des KI-Gesetzes wirksam geworden. Sie gibt Verbraucherinnen und Verbrauchern neue Rechte, wenn automatisierte Systeme über Jobs, Wohnungen, Kredite oder andere wesentliche Leistungen mitentscheiden. Allerdings kündigten die Behörden bereits eine Verschiebung der Durchsetzung an, denn \nhat das Colorado Department of Law die Ausführungsregeln erst am neunzehnten November verabschiedet, und laut offiziellem Register werden sie erst am vierzehnten Januar wirksam, auch wenn das Gesetz selbst bereits für Entscheidungen ab dem ersten Januar gilt\n. Parallel dazu ist in New York der sogenannte RAISE Act gestartet, der Entwickler besonders großer KI-Modelle künftig verpflichtet, \nsich bei einer neuen Landesbehörde zu registrieren, Offenlegungen einzureichen und kritische Sicherheitsvorfälle innerhalb von zweiundsiebzig Stunden zu melden, bei Strafen von einer Million Dollar und danach drei Millionen Dollar\n. Insgesamt treten damit zum Jahresbeginn laut einer Auswertung \nvierundvierzig neue KI-Gesetze in dreizehn Bundesstaaten in Kraft, wobei Kalifornien mit vierundzwanzig Gesetzen den größten Anteil stellt, gefolgt von New York mit vier und Colorado mit drei\n.\n\n===\n\nZum Abschluss ein kurzer Blick auf die Modell-Front, denn auch dort tut sich etwas. Das chinesische Start-up River AI hat offenbar ein neues offenes Modell mit der enormen Größe von zwei Billionen sechshundertsechzig Milliarden Parametern veröffentlicht, nachdem erst am Neujahrstag bereits ein anderer chinesischer Anbieter, China Telecom, ein Modell mit zweihundertfünfundachtzig Milliarden Parametern offengelegt hatte. Das unterstreicht, wie sehr sich das Rennen um offene Gewichtsmodelle gerade von den USA nach China verlagert.\n\n===\n\nDas war dein KI Daily-Briefing für heute. Zusammengefasst, Chinas neuer Gesetzesentwurf zeigt, dass auch Peking offenbar Respekt vor außer Kontrolle geratenden KI-Systemen entwickelt hat, während Anthropic mit zwei parallelen Datenschutzskandalen zu kämpfen hat, deren Ausmaß täglich wächst. Gleichzeitig wird deutlich, dass die regulatorische Lücke in den USA gerade auf Bundesstaatenebene geschlossen wird, noch bevor Washington ein bundesweites Gesetz vorlegt. Wir behalten vor allem im Auge, ob sich aus Chinas Vorstoß tatsächlich Gespräche über ein internationales Sicherheitsabkommen ergeben, und wie Anthropic auf den wachsenden Vertrauensverlust reagiert. Bis morgen, und einen guten Start ins Wochenende."
+}
